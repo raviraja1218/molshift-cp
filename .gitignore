@@ -1,0 +1,22 @@
+# data and derived artefacts
+data_raw
+artifacts/
+logs/
+checkpoints/
+results/figures/*.png
+
+# caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+mlruns/
+
+# environment
+.env
+*.egg-info/
+
+# never, under any circumstances
+venv/
+.venv/

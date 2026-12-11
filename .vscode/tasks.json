@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "phase1", "type": "shell", "command": "snakemake -c1 phase1" },
+    { "label": "phase2", "type": "shell", "command": "snakemake -c1 phase2" },
+    { "label": "phase3", "type": "shell", "command": "snakemake -c8 phase3" },
+    { "label": "phase4", "type": "shell", "command": "snakemake -c8 phase4" },
+    { "label": "phase5", "type": "shell", "command": "snakemake -c8 phase5" },
+    { "label": "phase6", "type": "shell", "command": "snakemake -c8 phase6" },
+    { "label": "phase7", "type": "shell", "command": "snakemake -c1 phase7" },
+    { "label": "phase8", "type": "shell", "command": "snakemake -c8 phase8" },
+    { "label": "phase9", "type": "shell", "command": "snakemake -c4 phase9" }
+  ]
+}

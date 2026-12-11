@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "/home/raviraja/miniconda3/envs/molshift/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "files.exclude": { "**/__pycache__": true },
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": ["tests"]
+}

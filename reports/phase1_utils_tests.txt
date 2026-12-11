@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.2.0, pluggy-1.7.0 -- /home/raviraja/miniconda3/envs/molshift/bin/python3.11
+cachedir: .pytest_cache
+rootdir: /home/raviraja/projects/molshift-cp
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.14.10, anyio-4.16.0
+collecting ... collected 15 items
+
+tests/test_phase1.py::test_root_resolves_to_project PASSED               [  6%]
+tests/test_phase1.py::test_dataset_symlink_resolves_and_is_readable PASSED [ 13%]
+tests/test_phase1.py::test_artifact_name_matches_the_convention PASSED   [ 20%]
+tests/test_phase1.py::test_sha256_is_stable_and_content_sensitive PASSED [ 26%]
+tests/test_phase1.py::test_sha256_handles_a_file_larger_than_one_chunk PASSED [ 33%]
+tests/test_phase1.py::test_env_hash_is_deterministic PASSED              [ 40%]
+tests/test_phase1.py::test_manifest_writes_hash_size_and_rowcount PASSED [ 46%]
+tests/test_phase1.py::test_manifest_verifies_clean PASSED                [ 53%]
+tests/test_phase1.py::test_manifest_detects_a_single_changed_byte PASSED [ 60%]
+tests/test_phase1.py::test_manifest_detects_a_deleted_artifact PASSED    [ 66%]
+tests/test_phase1.py::test_require_raises_rather_than_warning PASSED     [ 73%]
+tests/test_phase1.py::test_require_reports_a_missing_manifest PASSED     [ 80%]
+tests/test_phase1.py::test_seeding_makes_numpy_reproducible PASSED       [ 86%]
+tests/test_phase1.py::test_seeding_makes_torch_reproducible PASSED       [ 93%]
+tests/test_phase1.py::test_seed_record_names_what_it_set PASSED          [100%]
+
+============================== 15 passed in 1.57s ==============================

@@ -1,0 +1,11 @@
+MolShift-CP Phase 1.4 GPU check
+
+PASS  torch.cuda.is_available()      True
+PASS  device name contains 4050      NVIDIA GeForce RTX 4050 Laptop GPU
+PASS  total VRAM 5.0-6.5 GiB         6.00 GiB
+PASS  compute capability >= 8.0      8.9
+PASS  bf16 supported                 True
+PASS  GPU matmul matches CPU         max abs diff 6.10e-05
+PASS  peak allocation under 5.5 GiB  0.20 GiB
+
+VERDICT: PASS

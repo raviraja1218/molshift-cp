@@ -1,10 +1,10 @@
 {
   "artifacts": [
     {
-      "bytes": 14,
+      "bytes": 314,
       "path": "env/constraints.txt",
       "rows": null,
-      "sha256": "cb4c768c4b63fc20b154157c1985323973f5d1a5fc45a134beec628e0d803b97"
+      "sha256": "62fb33356d0f47b6677ed2c2be6211ec5f530e792290eab217e2b3052665e527"
     },
     {
       "bytes": 7609,
@@ -13,16 +13,16 @@
       "sha256": "f5a74b49603af116dcbb9290ba8f9749da496bfd38ddecd043a8dcb34c8405fd"
     },
     {
-      "bytes": 4921,
+      "bytes": 4339,
       "path": "env/requirements.txt",
       "rows": null,
-      "sha256": "6e5bb2472d056a1f4e6313d849eb783ca4e314fdca1572a6660de23f99f83f83"
+      "sha256": "f95ccafb071d1e1e9c0df683b3b098d833b1f91e55ccdf24817d85033f10be97"
     },
     {
       "bytes": 666,
       "path": "env/versions.txt",
       "rows": null,
-      "sha256": "dd4cab09ec73491a37ae25c063da20044e15257c533197af72e541d289aabed9"
+      "sha256": "ba558d29d1045dd0a92808d1f9ab23424a5fa219d614483009a03c470f39d251"
     },
     {
       "bytes": 396,
@@ -31,10 +31,10 @@
       "sha256": "9135f4a375a12a24aaa4eefc3e64d048a8479ce7cdce4afa835fbeeefb5a318f"
     },
     {
-      "bytes": 1669,
+      "bytes": 1600,
       "path": "reports/phase1_import_check.txt",
       "rows": null,
-      "sha256": "30cc072af048998d467fcec1b2a59c979be9c029cc64f1b6faf0ba9f42f2c7a8"
+      "sha256": "11866b71083aed102582a7eca828777819e48bd7956dbdc98c9e0ea669087117"
     },
     {
       "bytes": 1677,
@@ -44,15 +44,15 @@
     }
   ],
   "configs": [],
-  "env_hash": "5f7b81d18eea185446c3275f8fa1b91f043d7dfadbbc5c14a6beba01a968ebed",
-  "git_commit": "482b914d252e42d2fa971618a57fca9991d0b2fe-dirty",
+  "env_hash": "8887e1906a5e88f2da32afe05dcce3b8576a6133561e3de2a6be0cc94baa513b",
+  "git_commit": "70027d1830a5394684c4e8d40307901546cb86fa-dirty",
   "notes": {
-    "amended": "2026-12-11 - PyTDC added for Phase 2.1 acquisition; env hash changed",
-    "gpu_shared_with_windows_process": true,
+    "amended": "2026-12-11 - env damaged by PyTDC, restored from 482b914 pins, re-verified 19/19",
+    "known_defect": "PyTDC dependency tree still installed but unused; clean rebuild scheduled at Phase 2 gate",
     "python": "3.11 (plan specified 3.10; chemprop v2 requires >=3.11)",
     "torch_pin": "2.14.1+cu130 - 2.15.0+cu132 segfaults at CUDA init on driver 610.57.01",
     "usable_vram_gib": 5.3
   },
   "phase": 1,
-  "written": "2026-12-11T17:13:45+00:00"
+  "written": "2026-12-11T17:22:07+00:00"
 }

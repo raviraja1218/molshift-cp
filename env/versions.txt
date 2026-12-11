@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T14:26:50+00:00",
+  "timestamp": "2026-12-11T17:21:48+00:00",
   "python": "3.11.18",
   "python_executable": "/home/raviraja/miniconda3/envs/molshift/bin/python",
   "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
@@ -11,8 +11,8 @@
   "compute_capability": "8.9",
   "bf16_supported": true,
   "driver_and_cuda": "610.88, NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB",
-  "baseline_thermals": "73, 2520 MHz, 38.92 W",
-  "gpu_memory_used_by_others": "1180 MiB",
-  "matmul_4096_x10_seconds": 0.193,
+  "baseline_thermals": "76, 2520 MHz, 34.77 W",
+  "gpu_memory_used_by_others": "1178 MiB",
+  "matmul_4096_x10_seconds": 0.331,
   "peak_allocated_gib": 0.2
 }

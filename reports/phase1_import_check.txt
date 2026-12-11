@@ -1,25 +1,25 @@
 MolShift-CP Phase 1.3 import check
-generated: 2026-12-11T17:13:43+00:00
+generated: 2026-12-11T17:21:40+00:00
 python:    3.11.18  (/home/raviraja/miniconda3/envs/molshift/bin/python)
 
-FAIL      chemprop      installed=-              pinned=2.3.1          ImportError: libRDKitAbbreviations-20ea7b67.so.1: cannot ope
+FAIL      chemprop      installed=-              pinned=2.3.1          ModuleNotFoundError: No module named 'multiprocess'
 OK        crepes        installed=0.9.1          pinned=0.9.1          
 OK        lightning     installed=2.6.6          pinned=2.6.6          
 OK        mapie         installed=1.6.0          pinned=1.6.0          
 OK        matplotlib    installed=3.11.2         pinned=3.11.2         
 OK        mlflow        installed=3.18.1         pinned=3.18.1         
-OK        numpy         installed=1.26.4         pinned=1.26.4         
-OK        pandas        installed=2.3.3          pinned=2.3.3          
+OK        numpy         installed=2.4.6          pinned=2.4.6          
+OK        pandas        installed=3.1.2          pinned=3.1.2          
 OK        peft          installed=0.22.0         pinned=0.22.0         
-FAIL      pyarrow       installed=-              pinned=26.0.1         ImportError: pyarrow requires NumPy 2.0 or newer, found 1.26
-OK        rdkit         installed=2023.9.6       pinned=2023.9.6       
+OK        pyarrow       installed=26.0.1         pinned=26.0.1         
+OK        rdkit         installed=2026.9.2       pinned=2026.9.2       
 OK        scipy         installed=1.17.1         pinned=1.17.1         
 OK        seaborn       installed=0.13.2         pinned=0.13.2         
 OK        sklearn       installed=1.9.1          pinned=1.9.1          
 OK        snakemake     installed=9.27.2         pinned=9.27.2         
 OK        torch         installed=2.14.1+cu130   pinned=2.14.1+cu130   
-OK        transformers  installed=4.50.3         pinned=4.50.3         
-OK        umap          installed=0.5.12         pinned=0.5.12         
+OK        transformers  installed=5.27.0         pinned=5.27.0         
+OK        umap          installed=0.6.0          pinned=0.6.0          
 OK        xgboost       installed=3.2.0          pinned=3.2.0          
 
-17/19 packages verified by import
+18/19 packages verified by import

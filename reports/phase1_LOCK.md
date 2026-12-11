@@ -69,11 +69,32 @@ Every later phase. The environment hash above is written into every manifest, so
 phase whose inputs were produced under a different environment reports it at entry.
 Phase 2 begins with manifest.require(1).
 
-## Amendment, 2026-12-11
+## Amendment, 2026-12-11 - environment damaged and restored
 
-PyTDC installed for Phase 2.1 acquisition. The environment hash changed, so
-locks/phase1.lock.json was re-written against the updated env records rather than
-carrying an ENV drift flag forward. No Phase 1 conclusion changes: torch remains
-2.14.1+cu130, all imports verified, GPU check unchanged. Phase 1's artefacts are
-environment records, so re-locking them on a deliberate environment change is the
-correct procedure, not a workaround.
+PyTDC was installed into the project environment for Phase 2.1 acquisition. Its
+dependency tree downgraded numpy (2.4.6 -> 1.26.4), rdkit (2026.9.2 -> 2023.9.6),
+pandas, transformers, umap-learn and accelerate, breaking chemprop (RDKit shared
+library mismatch) and pyarrow (numpy 2.x required). env/constraints.txt pinned only
+torch, which survived; nothing else was protected.
+
+locks/phase1.lock.json was re-written against the damaged environment before the
+damage was noticed, and briefly recorded a broken state as verified. The environment
+was restored from the pinned requirements.txt committed at 482b914. During cleanup an
+over-broad uninstall also removed multiprocess and dill, which are chemprop
+dependencies rather than PyTDC-only, briefly breaking chemprop again; re-asserting the
+pins restored them. Restored state re-verified at 19/19 imports, GPU PASS, 15 tests.
+
+Known defect, scheduled: PyTDC's dependency tree (approximately 40 packages including
+tiledb, cellxgene-census, scanpy, datasets, s3fs) remains installed but unused, so
+env/requirements.txt lists packages this project does not use. To be cleared by a clean
+rebuild from env/environment.yml at the Phase 2 gate, which also exercises the rebuild
+claim this project makes about its own reproducibility.
+
+Rules adopted for the rest of the project:
+1. Acquisition tooling is never installed into the project environment. It goes in a
+   throwaway environment and only the resulting data files enter the store.
+2. env/constraints.txt pins the full verified set, not torch alone, and is regenerated
+   from a fresh pip freeze after any restore - never from a requirements file whose
+   state is unknown.
+3. After any install, run check_imports.py before anything else. A torch check alone
+   does not detect a broken environment.

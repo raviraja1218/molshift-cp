@@ -68,3 +68,12 @@ Empty suite: pytest reported "collected 0 items", exit code 5. Not a pass.
 Every later phase. The environment hash above is written into every manifest, so a
 phase whose inputs were produced under a different environment reports it at entry.
 Phase 2 begins with manifest.require(1).
+
+## Amendment, 2026-12-11
+
+PyTDC installed for Phase 2.1 acquisition. The environment hash changed, so
+locks/phase1.lock.json was re-written against the updated env records rather than
+carrying an ENV drift flag forward. No Phase 1 conclusion changes: torch remains
+2.14.1+cu130, all imports verified, GPU check unchanged. Phase 1's artefacts are
+environment records, so re-locking them on a deliberate environment change is the
+correct procedure, not a workaround.

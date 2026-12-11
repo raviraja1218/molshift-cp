@@ -7,16 +7,16 @@
       "sha256": "cb4c768c4b63fc20b154157c1985323973f5d1a5fc45a134beec628e0d803b97"
     },
     {
-      "bytes": 6134,
+      "bytes": 7609,
       "path": "env/environment.yml",
       "rows": null,
-      "sha256": "44263c13f0e5ba32033e8bd55f6025a15ee755ac57e812c5f9eff189d5d7c22d"
+      "sha256": "f5a74b49603af116dcbb9290ba8f9749da496bfd38ddecd043a8dcb34c8405fd"
     },
     {
-      "bytes": 3894,
+      "bytes": 4921,
       "path": "env/requirements.txt",
       "rows": null,
-      "sha256": "5ccd5da6592eefb7f26931d98c6a0a9811e042a17faae19d615c56538aa7817b"
+      "sha256": "6e5bb2472d056a1f4e6313d849eb783ca4e314fdca1572a6660de23f99f83f83"
     },
     {
       "bytes": 666,
@@ -31,10 +31,10 @@
       "sha256": "9135f4a375a12a24aaa4eefc3e64d048a8479ce7cdce4afa835fbeeefb5a318f"
     },
     {
-      "bytes": 1549,
+      "bytes": 1669,
       "path": "reports/phase1_import_check.txt",
       "rows": null,
-      "sha256": "e76e056bb0381905ef22b99f4e8442e843f79e56b51b3113ae50d549ad02f4d9"
+      "sha256": "30cc072af048998d467fcec1b2a59c979be9c029cc64f1b6faf0ba9f42f2c7a8"
     },
     {
       "bytes": 1677,
@@ -44,15 +44,15 @@
     }
   ],
   "configs": [],
-  "env_hash": "2d6065e4aabcd8ed966a9d8bd55225601fac5101c0e3b985311f69e09ebc1c4f",
-  "git_commit": "0ddcc1599214839b1dd6d6b943cd4df719de394f-dirty",
+  "env_hash": "5f7b81d18eea185446c3275f8fa1b91f043d7dfadbbc5c14a6beba01a968ebed",
+  "git_commit": "482b914d252e42d2fa971618a57fca9991d0b2fe-dirty",
   "notes": {
+    "amended": "2026-12-11 - PyTDC added for Phase 2.1 acquisition; env hash changed",
     "gpu_shared_with_windows_process": true,
     "python": "3.11 (plan specified 3.10; chemprop v2 requires >=3.11)",
     "torch_pin": "2.14.1+cu130 - 2.15.0+cu132 segfaults at CUDA init on driver 610.57.01",
-    "tree": "merged from the two plan documents; see Phase 1 plan Decision 2",
     "usable_vram_gib": 5.3
   },
   "phase": 1,
-  "written": "2026-12-11T14:30:07+00:00"
+  "written": "2026-12-11T17:13:45+00:00"
 }

@@ -18,6 +18,7 @@ cachetools==7.3.6
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
+chembl_structure_pipeline==1.2.4
 chemprop==2.3.1
 click==8.5.1
 cloudpickle==3.1.3

@@ -7,16 +7,16 @@
       "sha256": "e5484fbb220ed6a1d2fd9e89c1ba4ac75a84fe775b5e855ab23b7096f154a3ff"
     },
     {
-      "bytes": 7609,
+      "bytes": 6862,
       "path": "env/environment.yml",
       "rows": null,
-      "sha256": "f5a74b49603af116dcbb9290ba8f9749da496bfd38ddecd043a8dcb34c8405fd"
+      "sha256": "19a61d381309430fff87202f8778e654046606b59eba6d457ef1c9dd3580d3e0"
     },
     {
-      "bytes": 4373,
+      "bytes": 4406,
       "path": "env/requirements.txt",
       "rows": null,
-      "sha256": "a22c2fe70d5b5098a89430997d2b1fa07c60e64e5543983af0dac1e80706cf9e"
+      "sha256": "a5f694de1e082c51c7e344b8b6fe3fba7b5ec3f57432cb0b1aeedc4e37798f61"
     },
     {
       "bytes": 666,
@@ -34,7 +34,7 @@
       "bytes": 1549,
       "path": "reports/phase1_import_check.txt",
       "rows": null,
-      "sha256": "ea2b0cc3a7154d127221ee6b5cb0e5278538d45651fcc9afa30542333b5455f4"
+      "sha256": "70ba94cdca63de408d1b6bb70df1cc268f834ada74ab54aef0284c2f2490f9f1"
     },
     {
       "bytes": 1677,
@@ -44,15 +44,13 @@
     }
   ],
   "configs": [],
-  "env_hash": "a35867cb007bd8b82e59d994192ee5840485c1935b9dc33ead437cb7f49acd31",
-  "git_commit": "f27d606f3c838782c7125c8ef4f542be43aecd59-dirty",
+  "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
+  "git_commit": "50cbae1f472b969ce1c4fff1b30a78e264c169b3-dirty",
   "notes": {
-    "amended": "2026-12-11 - env damaged by PyTDC, fully restored, 19/19 verified",
-    "known_defect": "PyTDC dependency tree still present but unused; clean rebuild at Phase 2 gate",
-    "python": "3.11 (plan specified 3.10; chemprop v2 requires >=3.11)",
-    "torch_pin": "2.14.1+cu130 - 2.15.0+cu132 segfaults at CUDA init on driver 610.57.01",
-    "usable_vram_gib": 5.3
+    "amended": "2026-12-12 - chembl_structure_pipeline added for Phase 2.2 curation; 19/19 verified",
+    "known_defect": "PyTDC leftovers still present; clean rebuild at Phase 2 gate",
+    "torch_pin": "2.14.1+cu130 - 2.15.0+cu132 segfaults at CUDA init on driver 610.57.01"
   },
   "phase": 1,
-  "written": "2026-12-12T11:24:09+00:00"
+  "written": "2026-12-12T12:22:18+00:00"
 }

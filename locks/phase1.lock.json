@@ -1,10 +1,10 @@
 {
   "artifacts": [
     {
-      "bytes": 314,
+      "bytes": 348,
       "path": "env/constraints.txt",
       "rows": null,
-      "sha256": "62fb33356d0f47b6677ed2c2be6211ec5f530e792290eab217e2b3052665e527"
+      "sha256": "e5484fbb220ed6a1d2fd9e89c1ba4ac75a84fe775b5e855ab23b7096f154a3ff"
     },
     {
       "bytes": 7609,
@@ -13,10 +13,10 @@
       "sha256": "f5a74b49603af116dcbb9290ba8f9749da496bfd38ddecd043a8dcb34c8405fd"
     },
     {
-      "bytes": 4339,
+      "bytes": 4373,
       "path": "env/requirements.txt",
       "rows": null,
-      "sha256": "f95ccafb071d1e1e9c0df683b3b098d833b1f91e55ccdf24817d85033f10be97"
+      "sha256": "a22c2fe70d5b5098a89430997d2b1fa07c60e64e5543983af0dac1e80706cf9e"
     },
     {
       "bytes": 666,
@@ -31,10 +31,10 @@
       "sha256": "9135f4a375a12a24aaa4eefc3e64d048a8479ce7cdce4afa835fbeeefb5a318f"
     },
     {
-      "bytes": 1600,
+      "bytes": 1549,
       "path": "reports/phase1_import_check.txt",
       "rows": null,
-      "sha256": "11866b71083aed102582a7eca828777819e48bd7956dbdc98c9e0ea669087117"
+      "sha256": "ea2b0cc3a7154d127221ee6b5cb0e5278538d45651fcc9afa30542333b5455f4"
     },
     {
       "bytes": 1677,
@@ -44,15 +44,15 @@
     }
   ],
   "configs": [],
-  "env_hash": "8887e1906a5e88f2da32afe05dcce3b8576a6133561e3de2a6be0cc94baa513b",
-  "git_commit": "70027d1830a5394684c4e8d40307901546cb86fa-dirty",
+  "env_hash": "a35867cb007bd8b82e59d994192ee5840485c1935b9dc33ead437cb7f49acd31",
+  "git_commit": "f27d606f3c838782c7125c8ef4f542be43aecd59-dirty",
   "notes": {
-    "amended": "2026-12-11 - env damaged by PyTDC, restored from 482b914 pins, re-verified 19/19",
-    "known_defect": "PyTDC dependency tree still installed but unused; clean rebuild scheduled at Phase 2 gate",
+    "amended": "2026-12-11 - env damaged by PyTDC, fully restored, 19/19 verified",
+    "known_defect": "PyTDC dependency tree still present but unused; clean rebuild at Phase 2 gate",
     "python": "3.11 (plan specified 3.10; chemprop v2 requires >=3.11)",
     "torch_pin": "2.14.1+cu130 - 2.15.0+cu132 segfaults at CUDA init on driver 610.57.01",
     "usable_vram_gib": 5.3
   },
   "phase": 1,
-  "written": "2026-12-11T17:22:07+00:00"
+  "written": "2026-12-12T11:24:09+00:00"
 }

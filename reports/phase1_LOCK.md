@@ -98,3 +98,10 @@ Rules adopted for the rest of the project:
    state is unknown.
 3. After any install, run check_imports.py before anything else. A torch check alone
    does not detect a broken environment.
+
+### Restore completed
+
+multiprocess (a chemprop dependency absent from the original pin file by that name) was
+reinstalled and pinned. Final restored state: 19/19 imports verified, GPU PASS, 15 tests
+passing. env/constraints.txt now pins multiprocess and dill explicitly so the gap cannot
+recur.

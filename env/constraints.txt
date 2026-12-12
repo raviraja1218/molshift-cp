@@ -1,9 +1,11 @@
 accelerate==1.16.0
 chemprop==2.3.1
 crepes==0.9.1
+dill==0.4.1
 lightning==2.6.6
 matplotlib==3.11.2
 mlflow==3.18.1
+multiprocess==0.70.19
 numpy==2.4.6
 pandas==3.1.2
 peft==0.22.0

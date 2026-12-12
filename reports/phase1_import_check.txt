@@ -1,8 +1,8 @@
 MolShift-CP Phase 1.3 import check
-generated: 2026-12-11T17:21:40+00:00
+generated: 2026-12-12T11:23:45+00:00
 python:    3.11.18  (/home/raviraja/miniconda3/envs/molshift/bin/python)
 
-FAIL      chemprop      installed=-              pinned=2.3.1          ModuleNotFoundError: No module named 'multiprocess'
+OK        chemprop      installed=2.3.1          pinned=2.3.1          
 OK        crepes        installed=0.9.1          pinned=0.9.1          
 OK        lightning     installed=2.6.6          pinned=2.6.6          
 OK        mapie         installed=1.6.0          pinned=1.6.0          
@@ -22,4 +22,4 @@ OK        transformers  installed=5.27.0         pinned=5.27.0
 OK        umap          installed=0.6.0          pinned=0.6.0          
 OK        xgboost       installed=3.2.0          pinned=3.2.0          
 
-18/19 packages verified by import
+19/19 packages verified by import

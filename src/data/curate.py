@@ -1,0 +1,177 @@
+"""Phase 2 curation: ChEMBL activity records -> one curated table per endpoint.
+
+Stage order is fixed and every stage is counted. The structure standardisation is
+the published ChEMBL pipeline (Bento et al. 2020, J Cheminform 12:51) via
+chembl_structure_pipeline, plus one addition recorded in phase2_decisions.md:
+tautomer canonicalisation, which ChEMBL itself does not apply.
+"""
+from __future__ import annotations
+
+import sqlite3
+from dataclasses import dataclass, field
+
+import numpy as np
+import pandas as pd
+from chembl_structure_pipeline import standardizer
+from rdkit import Chem, RDLogger
+from rdkit.Chem.MolStandardize import rdMolStandardize
+
+RDLogger.DisableLog("rdApp.*")
+
+# the curated table schema, fixed here and never changed after the pilot
+SCHEMA = [
+    "endpoint_id", "source", "chembl_id", "source_record_id",
+    "smiles", "smiles_deposited", "inchikey",
+    "label", "n_records", "label_sd", "n_merged",
+    "year_first", "year_last", "assay_type", "task",
+]
+
+ACTIVITY_SQL = """
+SELECT act.molregno,
+       md.chembl_id              AS chembl_id,
+       act.pchembl_value         AS pchembl,
+       act.standard_type         AS assay_type,
+       act.assay_id,
+       a.doc_id,
+       d.year,
+       cs.canonical_smiles       AS smiles_deposited
+FROM activities act
+JOIN assays              a  ON a.assay_id  = act.assay_id
+JOIN target_dictionary   td ON td.tid      = a.tid
+JOIN docs                d  ON d.doc_id    = a.doc_id
+JOIN molecule_dictionary md ON md.molregno = act.molregno
+JOIN compound_structures cs ON cs.molregno = act.molregno
+WHERE td.chembl_id = ?
+  AND act.standard_type = ?
+  AND act.pchembl_value IS NOT NULL
+  AND act.standard_relation = '='
+  AND act.data_validity_comment IS NULL
+  AND COALESCE(act.potential_duplicate,0) = 0
+  AND a.confidence_score >= 8
+  AND a.assay_type = 'B'
+  AND td.target_type = 'SINGLE PROTEIN'
+  AND cs.canonical_smiles IS NOT NULL
+  AND d.year IS NOT NULL
+"""
+
+
+@dataclass
+class Counts:
+    """Every filtering decision, counted. Feeds curation_counts.csv."""
+    rows: list = field(default_factory=list)
+
+    def add(self, stage: str, n_in: int, n_out: int, note: str = "",
+            kind: str = "filter") -> None:
+        """kind: filter (records dropped) | aggregate (records collapsed) | sample."""
+        delta = n_in - n_out
+        self.rows.append(dict(stage=stage, kind=kind, n_in=n_in, n_out=n_out,
+                              removed=delta if kind == "filter" else 0,
+                              collapsed=delta if kind == "aggregate" else 0,
+                              note=note))
+
+    def frame(self, endpoint_id: str) -> pd.DataFrame:
+        df = pd.DataFrame(self.rows)
+        df.insert(0, "endpoint_id", endpoint_id)
+        return df
+
+
+def fetch_activities(db, target_chembl_id: str, assay_type: str) -> pd.DataFrame:
+    con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+    try:
+        return pd.read_sql_query(ACTIVITY_SQL, con, params=(target_chembl_id, assay_type))
+    finally:
+        con.close()
+
+
+def standardise(smiles: str) -> dict:
+    """Published ChEMBL pipeline, then tautomer canonicalisation.
+
+    Returns the SMILES after each stage so the pilot can show what changed.
+    """
+    out = {"parsed": None, "standardised": None, "parent": None,
+           "tautomer": None, "inchikey": None, "n_frags": None, "fail": None}
+
+    mol = Chem.MolFromSmiles(smiles)
+    if mol is None:
+        out["fail"] = "parse_fail"
+        return out
+    out["parsed"] = Chem.MolToSmiles(mol)
+
+    try:
+        std = standardizer.standardize_mol(mol)
+        out["standardised"] = Chem.MolToSmiles(std)
+    except Exception as exc:
+        out["fail"] = f"standardise_fail:{type(exc).__name__}"
+        return out
+
+    try:
+        parent, _ = standardizer.get_parent_mol(std)
+    except Exception as exc:
+        out["fail"] = f"parent_fail:{type(exc).__name__}"
+        return out
+    if parent is None or parent.GetNumAtoms() == 0:
+        out["fail"] = "empty_parent"
+        return out
+    out["parent"] = Chem.MolToSmiles(parent)
+    out["n_frags"] = len(Chem.GetMolFrags(parent))
+
+    try:
+        te = rdMolStandardize.TautomerEnumerator()
+        te.SetMaxTautomers(256)
+        canon = te.Canonicalize(parent)
+        out["tautomer"] = Chem.MolToSmiles(canon)
+        out["inchikey"] = Chem.MolToInchiKey(canon)
+    except Exception as exc:
+        out["fail"] = f"tautomer_fail:{type(exc).__name__}"
+        return out
+
+    if not out["inchikey"]:
+        out["fail"] = "inchikey_fail"
+    return out
+
+
+def aggregate_compound(g: pd.DataFrame) -> pd.Series:
+    """Median pChEMBL per compound, keeping the spread as per-molecule label noise.
+
+    year_first is the earliest document year: a compound exists from its first
+    disclosure, which is the right semantics for a prospective temporal split.
+    """
+    return pd.Series({
+        "label": g.pchembl.median(),
+        "n_records": len(g),
+        "label_sd": g.pchembl.std() if len(g) > 1 else 0.0,
+        "year_first": int(g.year.min()),
+        "year_last": int(g.year.max()),
+        "smiles_deposited": g.smiles_deposited.iloc[0],
+        "chembl_id": g.chembl_id.iloc[0],
+    })
+
+
+DEDUP_SELFTEST_CASES = [
+    # (name, smiles_a, smiles_b, should_merge, why)
+    ("salt_form", None, None, True,
+     "a hydrochloride must collapse onto its parent after salt stripping"),
+    ("tautomer_pair", "Oc1ccccn1", "O=c1cccc[nH]1", True,
+     "2-hydroxypyridine and 2-pyridone are the same compound"),
+    ("enantiomers", "C[C@H](N)C(=O)O", "C[C@@H](N)C(=O)O", False,
+     "enantiomers have different potencies and must stay separate"),
+]
+
+
+def dedup_selftest(parent_smiles: str) -> list[dict]:
+    """Prove the InChIKey dedup key fires when it should and not when it shouldn't.
+
+    Operates on throwaway structures only. Nothing here reaches a curated table,
+    so the no-synthetic-molecules rule is untouched.
+    """
+    results = []
+    for name, a, b, should_merge, why in DEDUP_SELFTEST_CASES:
+        if name == "salt_form":
+            a, b = parent_smiles, parent_smiles + ".Cl"
+        ka = standardise(a).get("inchikey")
+        kb = standardise(b).get("inchikey")
+        merged = (ka is not None) and (ka == kb)
+        results.append(dict(case=name, merged=merged, expected=should_merge,
+                            passed=(merged == should_merge),
+                            key_a=(ka or "")[:14], key_b=(kb or "")[:14], why=why))
+    return results

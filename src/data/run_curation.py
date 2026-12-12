@@ -17,10 +17,11 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from src.common import paths, seeds                                  # noqa: E402
-from src.data.curate import (SCHEMA, Counts, aggregate_compound,     # noqa: E402
-                             fetch_activities, standardise)
+from src.data.curate import (MIN_SHARED, OFFSET_MAX, SCHEMA, SPAN_MAX,  # noqa: E402
+                             Counts, aggregate_compound, fetch_activities,
+                             flag_assays, standardise)
 
-OUT = paths.PROCESSED / "v1"
+OUT = paths.PROCESSED / "v2"
 INTERIM = paths.ARTIFACTS / "interim" / "curation"
 
 
@@ -32,6 +33,18 @@ def _dedup(ok: pd.DataFrame, endpoint_id: str, source: str,
         if task == "classification" and g.label.nunique() > 1:
             conflicts += 1
             continue
+        ids = sorted({a for sset in g.assay_ids.fillna("")
+                      for a in str(sset).split("|") if a and a != "_single"})
+        if source == "tdc":
+            # one measurement per deposited structure, so the spread across the
+            # structures that merged IS the replicate noise
+            sd_within = float(g.label.std()) if len(g) > 1 else 0.0
+        else:
+            w = g.n_records.astype(float) - 1
+            v = g.label_sd_within_assay.astype(float) ** 2
+            m_ok = (w > 0) & np.isfinite(v)
+            sd_within = (float(np.sqrt((w[m_ok] * v[m_ok]).sum() / w[m_ok].sum()))
+                         if m_ok.any() else 0.0)
         rows.append({
             "endpoint_id": endpoint_id, "source": source,
             "chembl_id": g.chembl_id.iloc[0],
@@ -44,6 +57,11 @@ def _dedup(ok: pd.DataFrame, endpoint_id: str, source: str,
             "n_merged": len(g),
             "year_first": g.year_first.min(), "year_last": g.year_last.max(),
             "assay_type": assay_type, "task": task,
+            "n_assays": len(ids) if ids else int(g.n_assays.max()),
+            "assay_span": float(g.assay_span.max()),
+            "label_sd_within_assay": sd_within,
+            "assay_ids": "|".join(ids),
+            "censored": 0,          # refined by _mark_censored once the table exists
         })
     df = pd.DataFrame(rows)
     if len(df):
@@ -51,6 +69,31 @@ def _dedup(ok: pd.DataFrame, endpoint_id: str, source: str,
         df["year_last"] = df.year_last.astype("Int64")
         df = df[SCHEMA]
     return df, conflicts
+
+
+def _mark_censored(df: pd.DataFrame, task: str = "regression") -> pd.DataFrame:
+    """0 measured, -1 at the lower limit of quantitation, +1 at the upper.
+
+    Flagged where at least 1% of an endpoint's values sit exactly on an extreme,
+    which catches the two clearance assays and nothing else.
+    """
+    # Meaningless for a binary label: min is 0 and max is 1, both far above the
+    # 1% threshold, so every row would read as sitting on an assay limit.
+    if not len(df) or task == "classification":
+        if len(df):
+            df = df.copy()
+            df["censored"] = 0
+        return df
+    df = df.copy()
+    c = np.zeros(len(df), dtype=int)
+    thresh = max(1, 0.01 * len(df))
+    lo, hi = df.label.min(), df.label.max()
+    if (df.label == lo).sum() >= thresh:
+        c[(df.label == lo).values] = -1
+    if (df.label == hi).sum() >= thresh:
+        c[(df.label == hi).values] = 1
+    df["censored"] = c
+    return df
 
 
 def curate_chembl(row: dict) -> dict:
@@ -64,9 +107,28 @@ def curate_chembl(row: dict) -> dict:
     counts.add("1_raw_activity_records", len(raw), len(raw),
                f"{raw.molregno.nunique()} compounds", kind="filter")
 
-    agg = raw.groupby("molregno").apply(aggregate_compound, include_groups=False).reset_index()
-    counts.add("2_aggregate_records", len(raw), len(agg), "median pChEMBL per compound",
-               kind="aggregate")
+    bad, off, nshare = flag_assays(raw, key="molregno")
+    pd.DataFrame({"assay_chembl_id": off.index, "offset": off.round(3).values,
+                  "n_shared": nshare.reindex(off.index).values,
+                  "dropped": [a in bad for a in off.index]}
+                 ).to_csv(INTERIM / f"{eid}__assays.csv", index=False)
+    n_assay_total = int(raw.assay_chembl_id.nunique())
+    raw_kept = raw[~raw.assay_chembl_id.isin(bad)]
+    counts.add("1b_assay_offset_filter", len(raw), len(raw_kept),
+               f"{len(bad)} of {n_assay_total} assays dropped: |offset| > {OFFSET_MAX} "
+               f"log with >= {MIN_SHARED} shared compounds (whole-blood/cell-based "
+               f"formats and mutant constructs)")
+
+    agg = (raw_kept.groupby("molregno")
+                   .apply(aggregate_compound, include_groups=False).reset_index())
+    counts.add("2_aggregate_records", len(raw_kept), len(agg),
+               "median per assay, then median across assays", kind="aggregate")
+
+    narrow = agg[agg.assay_span <= SPAN_MAX]
+    counts.add("2b_assay_span_filter", len(agg), len(narrow),
+               f"retained assays still disagree by > {SPAN_MAX} log")
+    n_span_dropped = len(agg) - len(narrow)
+    agg = narrow.reset_index(drop=True)
 
     std = pd.DataFrame([standardise(s) for s in agg.smiles_deposited])
     work = pd.concat([agg.reset_index(drop=True), std], axis=1)
@@ -89,6 +151,7 @@ def curate_chembl(row: dict) -> dict:
     counts.add("7_inchikey_dedup", len(ok), len(final),
                f"{len(ok) - len(final)} merged, {conflicts} label conflicts", kind="aggregate")
 
+    final = _mark_censored(final)
     final.to_parquet(OUT / f"{eid}.parquet", index=False)
     counts.frame(eid).to_csv(INTERIM / f"{eid}__counts.csv", index=False)
     work.to_csv(INTERIM / f"{eid}__stages.csv.gz", index=False, compression="gzip")
@@ -98,6 +161,8 @@ def curate_chembl(row: dict) -> dict:
                 parse_fail=int((work.fail == "parse_fail").sum()),
                 std_fail=int(work.fail.notna().sum() - (work.fail == "parse_fail").sum()),
                 stereo_lost=lost, multi_frag=nfrag, conflicts=conflicts,
+                assays_total=n_assay_total, assays_dropped=len(bad),
+                span_dropped=n_span_dropped,
                 seconds=round(time.time() - t0, 1))
 
 
@@ -113,6 +178,8 @@ def curate_tdc(row: dict) -> dict:
         "molregno": src.Drug_ID.astype(str), "chembl_id": src.Drug_ID.astype(str),
         "smiles_deposited": src.Drug, "label": src.Y,
         "n_records": 1, "label_sd": 0.0,
+        "n_assays": 1, "assay_span": 0.0, "label_sd_within_assay": 0.0,
+        "assay_ids": "",
         "year_first": pd.NA, "year_last": pd.NA,
     })
     std = pd.DataFrame([standardise(s) for s in agg.smiles_deposited])
@@ -132,6 +199,7 @@ def curate_tdc(row: dict) -> dict:
     counts.add("5_inchikey_dedup", len(ok), len(final),
                f"{len(ok) - len(final)} merged, {conflicts} label conflicts", kind="aggregate")
 
+    final = _mark_censored(final, task)
     final.to_parquet(OUT / f"{eid}.parquet", index=False)
     counts.frame(eid).to_csv(INTERIM / f"{eid}__counts.csv", index=False)
 
@@ -204,6 +272,10 @@ def main() -> int:
     print(f"total parse failures:     {res.parse_fail.sum()}")
     print(f"total stereo losses:      {res.stereo_lost.sum()}   <- must be 0")
     print(f"total label conflicts:    {res.conflicts.sum()}")
+    for col, lab in (("assays_dropped", "assays dropped (offset)"),
+                     ("span_dropped",   "compounds dropped (span)")):
+        if col in res.columns:
+            print(f"{lab + ':':26}{int(res[col].fillna(0).sum())}")
     print(f"endpoints below 400:      {(res.n_final < 400).sum()}")
     if (res.n_final < 400).any():
         print(res[res.n_final < 400][["endpoint_id","n_pre_curation","n_final"]].to_string(index=False))

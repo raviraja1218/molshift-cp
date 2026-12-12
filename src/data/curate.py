@@ -34,6 +34,12 @@ SCHEMA = [
     "endpoint_id", "source", "chembl_id", "source_record_id",
     "smiles", "smiles_deposited", "inchikey",
     "label", "n_records", "label_sd", "n_merged",
+    # added at 2.4b, assay-aware aggregation. label_sd is now the spread ACROSS
+    # retained assay medians; label_sd_within_assay is the pooled spread INSIDE
+    # assays. v1 conflated them and the single number was dominated by assay
+    # heterogeneity (whole-blood vs biochemical, mutant vs wild-type construct)
+    # rather than by measurement error.
+    "n_assays", "assay_span", "label_sd_within_assay", "assay_ids",
     "year_first", "year_last", "assay_type", "task",
     # added at 2.4: 0 measured, -1 at lower limit of quantitation, +1 at upper.
     # Flagged where >=1% of an endpoint's values sit exactly on an extreme, which
@@ -47,6 +53,7 @@ SELECT act.molregno,
        act.pchembl_value         AS pchembl,
        act.standard_type         AS assay_type,
        act.assay_id,
+       a.chembl_id              AS assay_chembl_id,
        a.doc_id,
        d.year,
        cs.canonical_smiles       AS smiles_deposited
@@ -196,18 +203,90 @@ def standardise(smiles: str) -> dict:
     return out
 
 
+# --- assay-aware aggregation (2.4b) -----------------------------------------
+# v1 took the median over every activity record for a compound. 88% of the
+# high-variance within-document groups turned out to span more than one assay:
+# p38alpha measured in human whole blood against the same compound measured
+# biochemically (3.7 log units apart), EGFR wild-type against L858R/T790M
+# recombinant constructs. Averaging those is averaging an experiment's
+# independent variable. Worse for this project, assay formats came into fashion
+# at different times, so the resulting label error correlates with publication
+# year - the axis of the temporal split - and would confound H2.
+
+OFFSET_MAX = 1.0   # log units; |assay offset| above this is a different measurement
+MIN_SHARED = 5     # compounds an assay must share before its offset is estimable
+SPAN_MAX   = 1.0   # log units; compounds whose retained assays disagree more are dropped
+
+
+def assay_offsets(m: pd.DataFrame, key: str = "inchikey",
+                  n_iter: int = 6) -> pd.Series:
+    """Per-assay offset against the target consensus, by median polish.
+
+    m: one row per (inchikey, assay_chembl_id) with column `label`.
+    Median rather than mean at every step: the disagreements are large and
+    one-sided, so a whole-blood assay reporting three logs weaker would drag any
+    mean-based consensus toward itself and hide its own offset.
+    """
+    off = pd.Series(0.0, index=m.assay_chembl_id.unique())
+    for _ in range(n_iter):
+        cmpd = (m.assign(v=m.label - m.assay_chembl_id.map(off))
+                 .groupby(key).v.median())
+        off = (m.assign(v=m.label - m[key].map(cmpd))
+                .groupby("assay_chembl_id").v.median())
+    return off
+
+
+def flag_assays(df: pd.DataFrame, key: str = "inchikey",
+                offset_max: float = OFFSET_MAX, min_shared: int = MIN_SHARED):
+    """Assays whose systematic offset marks them as measuring something else.
+
+    Returns (bad_assay_ids, offsets, n_shared). Deliberately not keyword-based:
+    classifying assay descriptions is what made bao_format unusable at 2.1. An
+    offset is only actionable where the assay shares compounds with other assays,
+    otherwise it is unidentifiable from a compound effect.
+    """
+    m = (df.groupby([key, "assay_chembl_id"], as_index=False)
+           .pchembl.median().rename(columns={"pchembl": "label"}))
+    off = assay_offsets(m, key=key)
+    n_per_cmpd = m.groupby(key).assay_chembl_id.nunique()
+    shared = m[m[key].map(n_per_cmpd) > 1]
+    n_shared = (shared.groupby("assay_chembl_id")[key].nunique()
+                      .reindex(off.index).fillna(0).astype(int))
+    bad = set(off.index[(off.abs() > offset_max) & (n_shared >= min_shared)])
+    return bad, off, n_shared
+
+
 def aggregate_compound(g: pd.DataFrame) -> pd.Series:
-    """Median pChEMBL per compound, keeping the spread as per-molecule label noise.
+    """Assay-aware label for one compound.
+
+    Each assay is reduced to its own median first, then the label is the median
+    across assays, so one heavily-replicated assay cannot outvote the rest.
 
     year_first is the earliest document year: a compound exists from its first
     disclosure, which is the right semantics for a prospective temporal split.
     """
+    if "assay_chembl_id" not in g.columns:
+        g = g.assign(assay_chembl_id="_single")   # TDC: one measurement per structure
+
+    per = g.groupby("assay_chembl_id").pchembl
+    med = per.median()
+    w_stats = per.agg(["count", "var"])
+    w = w_stats["count"] - 1
+    ok = (w > 0) & np.isfinite(w_stats["var"])
+    sd_within = (float(np.sqrt((w[ok] * w_stats["var"][ok]).sum() / w[ok].sum()))
+                 if ok.any() else 0.0)
+
+    has_year = "year" in g.columns and g.year.notna().any()
     return pd.Series({
-        "label": g.pchembl.median(),
+        "label": med.median(),
         "n_records": len(g),
-        "label_sd": g.pchembl.std() if len(g) > 1 else 0.0,
-        "year_first": int(g.year.min()),
-        "year_last": int(g.year.max()),
+        "n_assays": int(med.size),
+        "label_sd": float(med.std()) if med.size > 1 else 0.0,
+        "label_sd_within_assay": sd_within,
+        "assay_span": float(med.max() - med.min()) if med.size > 1 else 0.0,
+        "assay_ids": "|".join(sorted(str(a) for a in med.index)),
+        "year_first": int(g.year.min()) if has_year else None,
+        "year_last": int(g.year.max()) if has_year else None,
         "smiles_deposited": g.smiles_deposited.iloc[0],
         "chembl_id": g.chembl_id.iloc[0],
     })

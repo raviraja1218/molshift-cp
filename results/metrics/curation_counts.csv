@@ -1,214 +1,274 @@
 endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
 CHEMBL1865_IC50,1_raw_activity_records,filter,5036,5036,0,0,4321 compounds
-CHEMBL1865_IC50,2_aggregate_records,aggregate,5036,4321,0,715,median pChEMBL per compound
-CHEMBL1865_IC50,3_rdkit_parse,filter,4321,4321,0,0,SMILES -> mol
-CHEMBL1865_IC50,4_standardise,filter,4321,4321,0,0,csp + tautomer canonicalisation
-CHEMBL1865_IC50,5_stereo_preserved,filter,4321,4321,0,0,"0 lost tetrahedral stereo; 5 tautomer steps skipped to protect it; 22 lost double-bond stereo (benign, bond order changed)"
-CHEMBL1865_IC50,6_fragment_check,filter,4321,4321,0,0,0 still multi-fragment
-CHEMBL1865_IC50,7_inchikey_dedup,aggregate,4321,4318,0,3,"3 merged, 0 label conflicts"
+CHEMBL1865_IC50,1b_assay_offset_filter,filter,5036,5036,0,0,0 of 627 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL1865_IC50,2_aggregate_records,aggregate,5036,4321,0,715,"median per assay, then median across assays"
+CHEMBL1865_IC50,2b_assay_span_filter,filter,4321,4263,58,0,retained assays still disagree by > 1.0 log
+CHEMBL1865_IC50,3_rdkit_parse,filter,4263,4263,0,0,SMILES -> mol
+CHEMBL1865_IC50,4_standardise,filter,4263,4263,0,0,csp + tautomer canonicalisation
+CHEMBL1865_IC50,5_stereo_preserved,filter,4263,4263,0,0,"0 lost tetrahedral stereo; 5 tautomer steps skipped to protect it; 20 lost double-bond stereo (benign, bond order changed)"
+CHEMBL1865_IC50,6_fragment_check,filter,4263,4263,0,0,0 still multi-fragment
+CHEMBL1865_IC50,7_inchikey_dedup,aggregate,4263,4261,0,2,"2 merged, 0 label conflicts"
 CHEMBL2039_IC50,1_raw_activity_records,filter,4483,4483,0,0,4061 compounds
-CHEMBL2039_IC50,2_aggregate_records,aggregate,4483,4061,0,422,median pChEMBL per compound
-CHEMBL2039_IC50,3_rdkit_parse,filter,4061,4061,0,0,SMILES -> mol
-CHEMBL2039_IC50,4_standardise,filter,4061,4060,1,0,csp + tautomer canonicalisation
-CHEMBL2039_IC50,5_stereo_preserved,filter,4060,4060,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 47 lost double-bond stereo (benign, bond order changed)"
-CHEMBL2039_IC50,6_fragment_check,filter,4060,4060,0,0,0 still multi-fragment
-CHEMBL2039_IC50,7_inchikey_dedup,aggregate,4060,4041,0,19,"19 merged, 0 label conflicts"
+CHEMBL2039_IC50,1b_assay_offset_filter,filter,4483,4474,9,0,1 of 453 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL2039_IC50,2_aggregate_records,aggregate,4474,4061,0,413,"median per assay, then median across assays"
+CHEMBL2039_IC50,2b_assay_span_filter,filter,4061,4018,43,0,retained assays still disagree by > 1.0 log
+CHEMBL2039_IC50,3_rdkit_parse,filter,4018,4018,0,0,SMILES -> mol
+CHEMBL2039_IC50,4_standardise,filter,4018,4018,0,0,csp + tautomer canonicalisation
+CHEMBL2039_IC50,5_stereo_preserved,filter,4018,4018,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 46 lost double-bond stereo (benign, bond order changed)"
+CHEMBL2039_IC50,6_fragment_check,filter,4018,4018,0,0,0 still multi-fragment
+CHEMBL2039_IC50,7_inchikey_dedup,aggregate,4018,4003,0,15,"15 merged, 0 label conflicts"
 CHEMBL203_IC50,1_raw_activity_records,filter,11016,11016,0,0,7423 compounds
-CHEMBL203_IC50,2_aggregate_records,aggregate,11016,7423,0,3593,median pChEMBL per compound
-CHEMBL203_IC50,3_rdkit_parse,filter,7423,7423,0,0,SMILES -> mol
-CHEMBL203_IC50,4_standardise,filter,7423,7423,0,0,csp + tautomer canonicalisation
-CHEMBL203_IC50,5_stereo_preserved,filter,7423,7423,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 58 lost double-bond stereo (benign, bond order changed)"
-CHEMBL203_IC50,6_fragment_check,filter,7423,7423,0,0,0 still multi-fragment
-CHEMBL203_IC50,7_inchikey_dedup,aggregate,7423,7372,0,51,"51 merged, 0 label conflicts"
+CHEMBL203_IC50,1b_assay_offset_filter,filter,11016,10563,453,0,43 of 1371 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL203_IC50,2_aggregate_records,aggregate,10563,7389,0,3174,"median per assay, then median across assays"
+CHEMBL203_IC50,2b_assay_span_filter,filter,7389,6807,582,0,retained assays still disagree by > 1.0 log
+CHEMBL203_IC50,3_rdkit_parse,filter,6807,6807,0,0,SMILES -> mol
+CHEMBL203_IC50,4_standardise,filter,6807,6807,0,0,csp + tautomer canonicalisation
+CHEMBL203_IC50,5_stereo_preserved,filter,6807,6807,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 47 lost double-bond stereo (benign, bond order changed)"
+CHEMBL203_IC50,6_fragment_check,filter,6807,6807,0,0,0 still multi-fragment
+CHEMBL203_IC50,7_inchikey_dedup,aggregate,6807,6765,0,42,"42 merged, 0 label conflicts"
 CHEMBL205_Ki,1_raw_activity_records,filter,7241,7241,0,0,6900 compounds
-CHEMBL205_Ki,2_aggregate_records,aggregate,7241,6900,0,341,median pChEMBL per compound
-CHEMBL205_Ki,3_rdkit_parse,filter,6900,6900,0,0,SMILES -> mol
-CHEMBL205_Ki,4_standardise,filter,6900,6899,1,0,csp + tautomer canonicalisation
-CHEMBL205_Ki,5_stereo_preserved,filter,6899,6899,0,0,"0 lost tetrahedral stereo; 20 tautomer steps skipped to protect it; 249 lost double-bond stereo (benign, bond order changed)"
-CHEMBL205_Ki,6_fragment_check,filter,6899,6899,0,0,0 still multi-fragment
-CHEMBL205_Ki,7_inchikey_dedup,aggregate,6899,6853,0,46,"46 merged, 0 label conflicts"
+CHEMBL205_Ki,1b_assay_offset_filter,filter,7241,7234,7,0,1 of 523 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL205_Ki,2_aggregate_records,aggregate,7234,6900,0,334,"median per assay, then median across assays"
+CHEMBL205_Ki,2b_assay_span_filter,filter,6900,6825,75,0,retained assays still disagree by > 1.0 log
+CHEMBL205_Ki,3_rdkit_parse,filter,6825,6825,0,0,SMILES -> mol
+CHEMBL205_Ki,4_standardise,filter,6825,6824,1,0,csp + tautomer canonicalisation
+CHEMBL205_Ki,5_stereo_preserved,filter,6824,6824,0,0,"0 lost tetrahedral stereo; 20 tautomer steps skipped to protect it; 246 lost double-bond stereo (benign, bond order changed)"
+CHEMBL205_Ki,6_fragment_check,filter,6824,6824,0,0,0 still multi-fragment
+CHEMBL205_Ki,7_inchikey_dedup,aggregate,6824,6785,0,39,"39 merged, 0 label conflicts"
 CHEMBL214_Ki,1_raw_activity_records,filter,4854,4854,0,0,4433 compounds
-CHEMBL214_Ki,2_aggregate_records,aggregate,4854,4433,0,421,median pChEMBL per compound
-CHEMBL214_Ki,3_rdkit_parse,filter,4433,4433,0,0,SMILES -> mol
-CHEMBL214_Ki,4_standardise,filter,4433,4433,0,0,csp + tautomer canonicalisation
-CHEMBL214_Ki,5_stereo_preserved,filter,4433,4433,0,0,"0 lost tetrahedral stereo; 27 tautomer steps skipped to protect it; 17 lost double-bond stereo (benign, bond order changed)"
-CHEMBL214_Ki,6_fragment_check,filter,4433,4433,0,0,0 still multi-fragment
-CHEMBL214_Ki,7_inchikey_dedup,aggregate,4433,4403,0,30,"30 merged, 0 label conflicts"
+CHEMBL214_Ki,1b_assay_offset_filter,filter,4854,4854,0,0,0 of 505 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL214_Ki,2_aggregate_records,aggregate,4854,4433,0,421,"median per assay, then median across assays"
+CHEMBL214_Ki,2b_assay_span_filter,filter,4433,4394,39,0,retained assays still disagree by > 1.0 log
+CHEMBL214_Ki,3_rdkit_parse,filter,4394,4394,0,0,SMILES -> mol
+CHEMBL214_Ki,4_standardise,filter,4394,4394,0,0,csp + tautomer canonicalisation
+CHEMBL214_Ki,5_stereo_preserved,filter,4394,4394,0,0,"0 lost tetrahedral stereo; 27 tautomer steps skipped to protect it; 17 lost double-bond stereo (benign, bond order changed)"
+CHEMBL214_Ki,6_fragment_check,filter,4394,4394,0,0,0 still multi-fragment
+CHEMBL214_Ki,7_inchikey_dedup,aggregate,4394,4367,0,27,"27 merged, 0 label conflicts"
 CHEMBL217_Ki,1_raw_activity_records,filter,8772,8772,0,0,6862 compounds
-CHEMBL217_Ki,2_aggregate_records,aggregate,8772,6862,0,1910,median pChEMBL per compound
-CHEMBL217_Ki,3_rdkit_parse,filter,6862,6862,0,0,SMILES -> mol
-CHEMBL217_Ki,4_standardise,filter,6862,6862,0,0,csp + tautomer canonicalisation
-CHEMBL217_Ki,5_stereo_preserved,filter,6862,6862,0,0,"0 lost tetrahedral stereo; 13 tautomer steps skipped to protect it; 6 lost double-bond stereo (benign, bond order changed)"
-CHEMBL217_Ki,6_fragment_check,filter,6862,6862,0,0,0 still multi-fragment
-CHEMBL217_Ki,7_inchikey_dedup,aggregate,6862,6821,0,41,"41 merged, 0 label conflicts"
+CHEMBL217_Ki,1b_assay_offset_filter,filter,8772,8687,85,0,6 of 805 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL217_Ki,2_aggregate_records,aggregate,8687,6851,0,1836,"median per assay, then median across assays"
+CHEMBL217_Ki,2b_assay_span_filter,filter,6851,6761,90,0,retained assays still disagree by > 1.0 log
+CHEMBL217_Ki,3_rdkit_parse,filter,6761,6761,0,0,SMILES -> mol
+CHEMBL217_Ki,4_standardise,filter,6761,6761,0,0,csp + tautomer canonicalisation
+CHEMBL217_Ki,5_stereo_preserved,filter,6761,6761,0,0,"0 lost tetrahedral stereo; 13 tautomer steps skipped to protect it; 6 lost double-bond stereo (benign, bond order changed)"
+CHEMBL217_Ki,6_fragment_check,filter,6761,6761,0,0,0 still multi-fragment
+CHEMBL217_Ki,7_inchikey_dedup,aggregate,6761,6730,0,31,"31 merged, 0 label conflicts"
 CHEMBL220_IC50,1_raw_activity_records,filter,6010,6010,0,0,5298 compounds
-CHEMBL220_IC50,2_aggregate_records,aggregate,6010,5298,0,712,median pChEMBL per compound
-CHEMBL220_IC50,3_rdkit_parse,filter,5298,5298,0,0,SMILES -> mol
-CHEMBL220_IC50,4_standardise,filter,5298,5297,1,0,csp + tautomer canonicalisation
-CHEMBL220_IC50,5_stereo_preserved,filter,5297,5297,0,0,"0 lost tetrahedral stereo; 5 tautomer steps skipped to protect it; 33 lost double-bond stereo (benign, bond order changed)"
-CHEMBL220_IC50,6_fragment_check,filter,5297,5297,0,0,0 still multi-fragment
-CHEMBL220_IC50,7_inchikey_dedup,aggregate,5297,5201,0,96,"96 merged, 0 label conflicts"
+CHEMBL220_IC50,1b_assay_offset_filter,filter,6010,5978,32,0,2 of 773 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL220_IC50,2_aggregate_records,aggregate,5978,5282,0,696,"median per assay, then median across assays"
+CHEMBL220_IC50,2b_assay_span_filter,filter,5282,5216,66,0,retained assays still disagree by > 1.0 log
+CHEMBL220_IC50,3_rdkit_parse,filter,5216,5216,0,0,SMILES -> mol
+CHEMBL220_IC50,4_standardise,filter,5216,5215,1,0,csp + tautomer canonicalisation
+CHEMBL220_IC50,5_stereo_preserved,filter,5215,5215,0,0,"0 lost tetrahedral stereo; 5 tautomer steps skipped to protect it; 33 lost double-bond stereo (benign, bond order changed)"
+CHEMBL220_IC50,6_fragment_check,filter,5215,5215,0,0,0 still multi-fragment
+CHEMBL220_IC50,7_inchikey_dedup,aggregate,5215,5135,0,80,"80 merged, 0 label conflicts"
 CHEMBL224_Ki,1_raw_activity_records,filter,4247,4247,0,0,3818 compounds
-CHEMBL224_Ki,2_aggregate_records,aggregate,4247,3818,0,429,median pChEMBL per compound
-CHEMBL224_Ki,3_rdkit_parse,filter,3818,3818,0,0,SMILES -> mol
-CHEMBL224_Ki,4_standardise,filter,3818,3818,0,0,csp + tautomer canonicalisation
-CHEMBL224_Ki,5_stereo_preserved,filter,3818,3818,0,0,"0 lost tetrahedral stereo; 9 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
-CHEMBL224_Ki,6_fragment_check,filter,3818,3818,0,0,0 still multi-fragment
-CHEMBL224_Ki,7_inchikey_dedup,aggregate,3818,3809,0,9,"9 merged, 0 label conflicts"
+CHEMBL224_Ki,1b_assay_offset_filter,filter,4247,4247,0,0,0 of 419 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL224_Ki,2_aggregate_records,aggregate,4247,3818,0,429,"median per assay, then median across assays"
+CHEMBL224_Ki,2b_assay_span_filter,filter,3818,3780,38,0,retained assays still disagree by > 1.0 log
+CHEMBL224_Ki,3_rdkit_parse,filter,3780,3780,0,0,SMILES -> mol
+CHEMBL224_Ki,4_standardise,filter,3780,3780,0,0,csp + tautomer canonicalisation
+CHEMBL224_Ki,5_stereo_preserved,filter,3780,3780,0,0,"0 lost tetrahedral stereo; 9 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
+CHEMBL224_Ki,6_fragment_check,filter,3780,3780,0,0,0 still multi-fragment
+CHEMBL224_Ki,7_inchikey_dedup,aggregate,3780,3772,0,8,"8 merged, 0 label conflicts"
 CHEMBL226_Ki,1_raw_activity_records,filter,4487,4487,0,0,4181 compounds
-CHEMBL226_Ki,2_aggregate_records,aggregate,4487,4181,0,306,median pChEMBL per compound
-CHEMBL226_Ki,3_rdkit_parse,filter,4181,4181,0,0,SMILES -> mol
-CHEMBL226_Ki,4_standardise,filter,4181,4181,0,0,csp + tautomer canonicalisation
-CHEMBL226_Ki,5_stereo_preserved,filter,4181,4181,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 13 lost double-bond stereo (benign, bond order changed)"
-CHEMBL226_Ki,6_fragment_check,filter,4181,4181,0,0,0 still multi-fragment
-CHEMBL226_Ki,7_inchikey_dedup,aggregate,4181,4169,0,12,"12 merged, 0 label conflicts"
+CHEMBL226_Ki,1b_assay_offset_filter,filter,4487,4487,0,0,0 of 487 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL226_Ki,2_aggregate_records,aggregate,4487,4181,0,306,"median per assay, then median across assays"
+CHEMBL226_Ki,2b_assay_span_filter,filter,4181,4133,48,0,retained assays still disagree by > 1.0 log
+CHEMBL226_Ki,3_rdkit_parse,filter,4133,4133,0,0,SMILES -> mol
+CHEMBL226_Ki,4_standardise,filter,4133,4133,0,0,csp + tautomer canonicalisation
+CHEMBL226_Ki,5_stereo_preserved,filter,4133,4133,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 13 lost double-bond stereo (benign, bond order changed)"
+CHEMBL226_Ki,6_fragment_check,filter,4133,4133,0,0,0 still multi-fragment
+CHEMBL226_Ki,7_inchikey_dedup,aggregate,4133,4121,0,12,"12 merged, 0 label conflicts"
 CHEMBL230_IC50,1_raw_activity_records,filter,5008,5008,0,0,3985 compounds
-CHEMBL230_IC50,2_aggregate_records,aggregate,5008,3985,0,1023,median pChEMBL per compound
-CHEMBL230_IC50,3_rdkit_parse,filter,3985,3985,0,0,SMILES -> mol
-CHEMBL230_IC50,4_standardise,filter,3985,3985,0,0,csp + tautomer canonicalisation
-CHEMBL230_IC50,5_stereo_preserved,filter,3985,3985,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 48 lost double-bond stereo (benign, bond order changed)"
-CHEMBL230_IC50,6_fragment_check,filter,3985,3985,0,0,0 still multi-fragment
-CHEMBL230_IC50,7_inchikey_dedup,aggregate,3985,3966,0,19,"19 merged, 0 label conflicts"
+CHEMBL230_IC50,1b_assay_offset_filter,filter,5008,4993,15,0,2 of 519 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL230_IC50,2_aggregate_records,aggregate,4993,3985,0,1008,"median per assay, then median across assays"
+CHEMBL230_IC50,2b_assay_span_filter,filter,3985,3846,139,0,retained assays still disagree by > 1.0 log
+CHEMBL230_IC50,3_rdkit_parse,filter,3846,3846,0,0,SMILES -> mol
+CHEMBL230_IC50,4_standardise,filter,3846,3846,0,0,csp + tautomer canonicalisation
+CHEMBL230_IC50,5_stereo_preserved,filter,3846,3846,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 48 lost double-bond stereo (benign, bond order changed)"
+CHEMBL230_IC50,6_fragment_check,filter,3846,3846,0,0,0 still multi-fragment
+CHEMBL230_IC50,7_inchikey_dedup,aggregate,3846,3833,0,13,"13 merged, 0 label conflicts"
 CHEMBL233_Ki,1_raw_activity_records,filter,4696,4696,0,0,4297 compounds
-CHEMBL233_Ki,2_aggregate_records,aggregate,4696,4297,0,399,median pChEMBL per compound
-CHEMBL233_Ki,3_rdkit_parse,filter,4297,4297,0,0,SMILES -> mol
-CHEMBL233_Ki,4_standardise,filter,4297,4297,0,0,csp + tautomer canonicalisation
-CHEMBL233_Ki,5_stereo_preserved,filter,4297,4297,0,0,"0 lost tetrahedral stereo; 4 tautomer steps skipped to protect it; 23 lost double-bond stereo (benign, bond order changed)"
-CHEMBL233_Ki,6_fragment_check,filter,4297,4297,0,0,0 still multi-fragment
-CHEMBL233_Ki,7_inchikey_dedup,aggregate,4297,4248,0,49,"49 merged, 0 label conflicts"
+CHEMBL233_Ki,1b_assay_offset_filter,filter,4696,4696,0,0,0 of 450 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL233_Ki,2_aggregate_records,aggregate,4696,4297,0,399,"median per assay, then median across assays"
+CHEMBL233_Ki,2b_assay_span_filter,filter,4297,4262,35,0,retained assays still disagree by > 1.0 log
+CHEMBL233_Ki,3_rdkit_parse,filter,4262,4262,0,0,SMILES -> mol
+CHEMBL233_Ki,4_standardise,filter,4262,4262,0,0,csp + tautomer canonicalisation
+CHEMBL233_Ki,5_stereo_preserved,filter,4262,4262,0,0,"0 lost tetrahedral stereo; 4 tautomer steps skipped to protect it; 23 lost double-bond stereo (benign, bond order changed)"
+CHEMBL233_Ki,6_fragment_check,filter,4262,4262,0,0,0 still multi-fragment
+CHEMBL233_Ki,7_inchikey_dedup,aggregate,4262,4214,0,48,"48 merged, 0 label conflicts"
 CHEMBL234_Ki,1_raw_activity_records,filter,5508,5508,0,0,4681 compounds
-CHEMBL234_Ki,2_aggregate_records,aggregate,5508,4681,0,827,median pChEMBL per compound
-CHEMBL234_Ki,3_rdkit_parse,filter,4681,4681,0,0,SMILES -> mol
-CHEMBL234_Ki,4_standardise,filter,4681,4681,0,0,csp + tautomer canonicalisation
-CHEMBL234_Ki,5_stereo_preserved,filter,4681,4681,0,0,"0 lost tetrahedral stereo; 3 tautomer steps skipped to protect it; 2 lost double-bond stereo (benign, bond order changed)"
-CHEMBL234_Ki,6_fragment_check,filter,4681,4681,0,0,0 still multi-fragment
-CHEMBL234_Ki,7_inchikey_dedup,aggregate,4681,4651,0,30,"30 merged, 0 label conflicts"
+CHEMBL234_Ki,1b_assay_offset_filter,filter,5508,5485,23,0,3 of 497 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL234_Ki,2_aggregate_records,aggregate,5485,4681,0,804,"median per assay, then median across assays"
+CHEMBL234_Ki,2b_assay_span_filter,filter,4681,4622,59,0,retained assays still disagree by > 1.0 log
+CHEMBL234_Ki,3_rdkit_parse,filter,4622,4622,0,0,SMILES -> mol
+CHEMBL234_Ki,4_standardise,filter,4622,4622,0,0,csp + tautomer canonicalisation
+CHEMBL234_Ki,5_stereo_preserved,filter,4622,4622,0,0,"0 lost tetrahedral stereo; 3 tautomer steps skipped to protect it; 2 lost double-bond stereo (benign, bond order changed)"
+CHEMBL234_Ki,6_fragment_check,filter,4622,4622,0,0,0 still multi-fragment
+CHEMBL234_Ki,7_inchikey_dedup,aggregate,4622,4599,0,23,"23 merged, 0 label conflicts"
 CHEMBL237_Ki,1_raw_activity_records,filter,3922,3922,0,0,3607 compounds
-CHEMBL237_Ki,2_aggregate_records,aggregate,3922,3607,0,315,median pChEMBL per compound
-CHEMBL237_Ki,3_rdkit_parse,filter,3607,3607,0,0,SMILES -> mol
-CHEMBL237_Ki,4_standardise,filter,3607,3607,0,0,csp + tautomer canonicalisation
-CHEMBL237_Ki,5_stereo_preserved,filter,3607,3607,0,0,"0 lost tetrahedral stereo; 1 tautomer steps skipped to protect it; 12 lost double-bond stereo (benign, bond order changed)"
-CHEMBL237_Ki,6_fragment_check,filter,3607,3607,0,0,0 still multi-fragment
-CHEMBL237_Ki,7_inchikey_dedup,aggregate,3607,3564,0,43,"43 merged, 0 label conflicts"
+CHEMBL237_Ki,1b_assay_offset_filter,filter,3922,3922,0,0,0 of 415 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL237_Ki,2_aggregate_records,aggregate,3922,3607,0,315,"median per assay, then median across assays"
+CHEMBL237_Ki,2b_assay_span_filter,filter,3607,3577,30,0,retained assays still disagree by > 1.0 log
+CHEMBL237_Ki,3_rdkit_parse,filter,3577,3577,0,0,SMILES -> mol
+CHEMBL237_Ki,4_standardise,filter,3577,3577,0,0,csp + tautomer canonicalisation
+CHEMBL237_Ki,5_stereo_preserved,filter,3577,3577,0,0,"0 lost tetrahedral stereo; 1 tautomer steps skipped to protect it; 12 lost double-bond stereo (benign, bond order changed)"
+CHEMBL237_Ki,6_fragment_check,filter,3577,3577,0,0,0 still multi-fragment
+CHEMBL237_Ki,7_inchikey_dedup,aggregate,3577,3537,0,40,"40 merged, 0 label conflicts"
 CHEMBL240_IC50,1_raw_activity_records,filter,7954,7954,0,0,7342 compounds
-CHEMBL240_IC50,2_aggregate_records,aggregate,7954,7342,0,612,median pChEMBL per compound
-CHEMBL240_IC50,3_rdkit_parse,filter,7342,7342,0,0,SMILES -> mol
-CHEMBL240_IC50,4_standardise,filter,7342,7342,0,0,csp + tautomer canonicalisation
-CHEMBL240_IC50,5_stereo_preserved,filter,7342,7342,0,0,"0 lost tetrahedral stereo; 4 tautomer steps skipped to protect it; 7 lost double-bond stereo (benign, bond order changed)"
-CHEMBL240_IC50,6_fragment_check,filter,7342,7342,0,0,0 still multi-fragment
-CHEMBL240_IC50,7_inchikey_dedup,aggregate,7342,7300,0,42,"42 merged, 0 label conflicts"
+CHEMBL240_IC50,1b_assay_offset_filter,filter,7954,7948,6,0,1 of 1299 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL240_IC50,2_aggregate_records,aggregate,7948,7342,0,606,"median per assay, then median across assays"
+CHEMBL240_IC50,2b_assay_span_filter,filter,7342,7294,48,0,retained assays still disagree by > 1.0 log
+CHEMBL240_IC50,3_rdkit_parse,filter,7294,7294,0,0,SMILES -> mol
+CHEMBL240_IC50,4_standardise,filter,7294,7294,0,0,csp + tautomer canonicalisation
+CHEMBL240_IC50,5_stereo_preserved,filter,7294,7294,0,0,"0 lost tetrahedral stereo; 4 tautomer steps skipped to protect it; 7 lost double-bond stereo (benign, bond order changed)"
+CHEMBL240_IC50,6_fragment_check,filter,7294,7294,0,0,0 still multi-fragment
+CHEMBL240_IC50,7_inchikey_dedup,aggregate,7294,7257,0,37,"37 merged, 0 label conflicts"
 CHEMBL244_Ki,1_raw_activity_records,filter,3749,3749,0,0,3613 compounds
-CHEMBL244_Ki,2_aggregate_records,aggregate,3749,3613,0,136,median pChEMBL per compound
-CHEMBL244_Ki,3_rdkit_parse,filter,3613,3613,0,0,SMILES -> mol
-CHEMBL244_Ki,4_standardise,filter,3613,3613,0,0,csp + tautomer canonicalisation
-CHEMBL244_Ki,5_stereo_preserved,filter,3613,3613,0,0,"0 lost tetrahedral stereo; 9 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
-CHEMBL244_Ki,6_fragment_check,filter,3613,3613,0,0,0 still multi-fragment
-CHEMBL244_Ki,7_inchikey_dedup,aggregate,3613,3587,0,26,"26 merged, 0 label conflicts"
+CHEMBL244_Ki,1b_assay_offset_filter,filter,3749,3749,0,0,0 of 265 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL244_Ki,2_aggregate_records,aggregate,3749,3613,0,136,"median per assay, then median across assays"
+CHEMBL244_Ki,2b_assay_span_filter,filter,3613,3602,11,0,retained assays still disagree by > 1.0 log
+CHEMBL244_Ki,3_rdkit_parse,filter,3602,3602,0,0,SMILES -> mol
+CHEMBL244_Ki,4_standardise,filter,3602,3602,0,0,csp + tautomer canonicalisation
+CHEMBL244_Ki,5_stereo_preserved,filter,3602,3602,0,0,"0 lost tetrahedral stereo; 9 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
+CHEMBL244_Ki,6_fragment_check,filter,3602,3602,0,0,0 still multi-fragment
+CHEMBL244_Ki,7_inchikey_dedup,aggregate,3602,3576,0,26,"26 merged, 0 label conflicts"
 CHEMBL251_Ki,1_raw_activity_records,filter,4881,4881,0,0,4541 compounds
-CHEMBL251_Ki,2_aggregate_records,aggregate,4881,4541,0,340,median pChEMBL per compound
-CHEMBL251_Ki,3_rdkit_parse,filter,4541,4541,0,0,SMILES -> mol
-CHEMBL251_Ki,4_standardise,filter,4541,4541,0,0,csp + tautomer canonicalisation
-CHEMBL251_Ki,5_stereo_preserved,filter,4541,4541,0,0,"0 lost tetrahedral stereo; 1 tautomer steps skipped to protect it; 11 lost double-bond stereo (benign, bond order changed)"
-CHEMBL251_Ki,6_fragment_check,filter,4541,4541,0,0,0 still multi-fragment
-CHEMBL251_Ki,7_inchikey_dedup,aggregate,4541,4526,0,15,"15 merged, 0 label conflicts"
+CHEMBL251_Ki,1b_assay_offset_filter,filter,4881,4881,0,0,0 of 503 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL251_Ki,2_aggregate_records,aggregate,4881,4541,0,340,"median per assay, then median across assays"
+CHEMBL251_Ki,2b_assay_span_filter,filter,4541,4510,31,0,retained assays still disagree by > 1.0 log
+CHEMBL251_Ki,3_rdkit_parse,filter,4510,4510,0,0,SMILES -> mol
+CHEMBL251_Ki,4_standardise,filter,4510,4510,0,0,csp + tautomer canonicalisation
+CHEMBL251_Ki,5_stereo_preserved,filter,4510,4510,0,0,"0 lost tetrahedral stereo; 1 tautomer steps skipped to protect it; 11 lost double-bond stereo (benign, bond order changed)"
+CHEMBL251_Ki,6_fragment_check,filter,4510,4510,0,0,0 still multi-fragment
+CHEMBL251_Ki,7_inchikey_dedup,aggregate,4510,4495,0,15,"15 merged, 0 label conflicts"
 CHEMBL253_Ki,1_raw_activity_records,filter,4458,4458,0,0,3875 compounds
-CHEMBL253_Ki,2_aggregate_records,aggregate,4458,3875,0,583,median pChEMBL per compound
-CHEMBL253_Ki,3_rdkit_parse,filter,3875,3875,0,0,SMILES -> mol
-CHEMBL253_Ki,4_standardise,filter,3875,3875,0,0,csp + tautomer canonicalisation
-CHEMBL253_Ki,5_stereo_preserved,filter,3875,3875,0,0,"0 lost tetrahedral stereo; 2 tautomer steps skipped to protect it; 17 lost double-bond stereo (benign, bond order changed)"
-CHEMBL253_Ki,6_fragment_check,filter,3875,3875,0,0,0 still multi-fragment
-CHEMBL253_Ki,7_inchikey_dedup,aggregate,3875,3858,0,17,"17 merged, 0 label conflicts"
+CHEMBL253_Ki,1b_assay_offset_filter,filter,4458,4451,7,0,1 of 352 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL253_Ki,2_aggregate_records,aggregate,4451,3875,0,576,"median per assay, then median across assays"
+CHEMBL253_Ki,2b_assay_span_filter,filter,3875,3855,20,0,retained assays still disagree by > 1.0 log
+CHEMBL253_Ki,3_rdkit_parse,filter,3855,3855,0,0,SMILES -> mol
+CHEMBL253_Ki,4_standardise,filter,3855,3855,0,0,csp + tautomer canonicalisation
+CHEMBL253_Ki,5_stereo_preserved,filter,3855,3855,0,0,"0 lost tetrahedral stereo; 2 tautomer steps skipped to protect it; 17 lost double-bond stereo (benign, bond order changed)"
+CHEMBL253_Ki,6_fragment_check,filter,3855,3855,0,0,0 still multi-fragment
+CHEMBL253_Ki,7_inchikey_dedup,aggregate,3855,3840,0,15,"15 merged, 0 label conflicts"
 CHEMBL260_IC50,1_raw_activity_records,filter,5030,5030,0,0,4140 compounds
-CHEMBL260_IC50,2_aggregate_records,aggregate,5030,4140,0,890,median pChEMBL per compound
-CHEMBL260_IC50,3_rdkit_parse,filter,4140,4140,0,0,SMILES -> mol
-CHEMBL260_IC50,4_standardise,filter,4140,4140,0,0,csp + tautomer canonicalisation
-CHEMBL260_IC50,5_stereo_preserved,filter,4140,4140,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 3 lost double-bond stereo (benign, bond order changed)"
-CHEMBL260_IC50,6_fragment_check,filter,4140,4140,0,0,0 still multi-fragment
-CHEMBL260_IC50,7_inchikey_dedup,aggregate,4140,4136,0,4,"4 merged, 0 label conflicts"
+CHEMBL260_IC50,1b_assay_offset_filter,filter,5030,4917,113,0,5 of 392 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL260_IC50,2_aggregate_records,aggregate,4917,4139,0,778,"median per assay, then median across assays"
+CHEMBL260_IC50,2b_assay_span_filter,filter,4139,3944,195,0,retained assays still disagree by > 1.0 log
+CHEMBL260_IC50,3_rdkit_parse,filter,3944,3944,0,0,SMILES -> mol
+CHEMBL260_IC50,4_standardise,filter,3944,3944,0,0,csp + tautomer canonicalisation
+CHEMBL260_IC50,5_stereo_preserved,filter,3944,3944,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 3 lost double-bond stereo (benign, bond order changed)"
+CHEMBL260_IC50,6_fragment_check,filter,3944,3944,0,0,0 still multi-fragment
+CHEMBL260_IC50,7_inchikey_dedup,aggregate,3944,3940,0,4,"4 merged, 0 label conflicts"
 CHEMBL261_Ki,1_raw_activity_records,filter,6606,6606,0,0,6398 compounds
-CHEMBL261_Ki,2_aggregate_records,aggregate,6606,6398,0,208,median pChEMBL per compound
-CHEMBL261_Ki,3_rdkit_parse,filter,6398,6398,0,0,SMILES -> mol
-CHEMBL261_Ki,4_standardise,filter,6398,6397,1,0,csp + tautomer canonicalisation
-CHEMBL261_Ki,5_stereo_preserved,filter,6397,6397,0,0,"0 lost tetrahedral stereo; 19 tautomer steps skipped to protect it; 233 lost double-bond stereo (benign, bond order changed)"
-CHEMBL261_Ki,6_fragment_check,filter,6397,6397,0,0,0 still multi-fragment
-CHEMBL261_Ki,7_inchikey_dedup,aggregate,6397,6357,0,40,"40 merged, 0 label conflicts"
+CHEMBL261_Ki,1b_assay_offset_filter,filter,6606,6606,0,0,0 of 454 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL261_Ki,2_aggregate_records,aggregate,6606,6398,0,208,"median per assay, then median across assays"
+CHEMBL261_Ki,2b_assay_span_filter,filter,6398,6351,47,0,retained assays still disagree by > 1.0 log
+CHEMBL261_Ki,3_rdkit_parse,filter,6351,6351,0,0,SMILES -> mol
+CHEMBL261_Ki,4_standardise,filter,6351,6350,1,0,csp + tautomer canonicalisation
+CHEMBL261_Ki,5_stereo_preserved,filter,6350,6350,0,0,"0 lost tetrahedral stereo; 19 tautomer steps skipped to protect it; 233 lost double-bond stereo (benign, bond order changed)"
+CHEMBL261_Ki,6_fragment_check,filter,6350,6350,0,0,0 still multi-fragment
+CHEMBL261_Ki,7_inchikey_dedup,aggregate,6350,6314,0,36,"36 merged, 0 label conflicts"
 CHEMBL279_IC50,1_raw_activity_records,filter,10042,10042,0,0,8305 compounds
-CHEMBL279_IC50,2_aggregate_records,aggregate,10042,8305,0,1737,median pChEMBL per compound
-CHEMBL279_IC50,3_rdkit_parse,filter,8305,8305,0,0,SMILES -> mol
-CHEMBL279_IC50,4_standardise,filter,8305,8305,0,0,csp + tautomer canonicalisation
-CHEMBL279_IC50,5_stereo_preserved,filter,8305,8305,0,0,"0 lost tetrahedral stereo; 7 tautomer steps skipped to protect it; 303 lost double-bond stereo (benign, bond order changed)"
-CHEMBL279_IC50,6_fragment_check,filter,8305,8305,0,0,0 still multi-fragment
-CHEMBL279_IC50,7_inchikey_dedup,aggregate,8305,8234,0,71,"71 merged, 0 label conflicts"
+CHEMBL279_IC50,1b_assay_offset_filter,filter,10042,10011,31,0,3 of 898 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL279_IC50,2_aggregate_records,aggregate,10011,8305,0,1706,"median per assay, then median across assays"
+CHEMBL279_IC50,2b_assay_span_filter,filter,8305,7784,521,0,retained assays still disagree by > 1.0 log
+CHEMBL279_IC50,3_rdkit_parse,filter,7784,7784,0,0,SMILES -> mol
+CHEMBL279_IC50,4_standardise,filter,7784,7784,0,0,csp + tautomer canonicalisation
+CHEMBL279_IC50,5_stereo_preserved,filter,7784,7784,0,0,"0 lost tetrahedral stereo; 6 tautomer steps skipped to protect it; 293 lost double-bond stereo (benign, bond order changed)"
+CHEMBL279_IC50,6_fragment_check,filter,7784,7784,0,0,0 still multi-fragment
+CHEMBL279_IC50,7_inchikey_dedup,aggregate,7784,7752,0,32,"32 merged, 0 label conflicts"
 CHEMBL2835_IC50,1_raw_activity_records,filter,4287,4287,0,0,3950 compounds
-CHEMBL2835_IC50,2_aggregate_records,aggregate,4287,3950,0,337,median pChEMBL per compound
-CHEMBL2835_IC50,3_rdkit_parse,filter,3950,3950,0,0,SMILES -> mol
-CHEMBL2835_IC50,4_standardise,filter,3950,3950,0,0,csp + tautomer canonicalisation
-CHEMBL2835_IC50,5_stereo_preserved,filter,3950,3950,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 3 lost double-bond stereo (benign, bond order changed)"
-CHEMBL2835_IC50,6_fragment_check,filter,3950,3950,0,0,0 still multi-fragment
-CHEMBL2835_IC50,7_inchikey_dedup,aggregate,3950,3945,0,5,"5 merged, 0 label conflicts"
+CHEMBL2835_IC50,1b_assay_offset_filter,filter,4287,4248,39,0,3 of 243 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL2835_IC50,2_aggregate_records,aggregate,4248,3950,0,298,"median per assay, then median across assays"
+CHEMBL2835_IC50,2b_assay_span_filter,filter,3950,3889,61,0,retained assays still disagree by > 1.0 log
+CHEMBL2835_IC50,3_rdkit_parse,filter,3889,3889,0,0,SMILES -> mol
+CHEMBL2835_IC50,4_standardise,filter,3889,3889,0,0,csp + tautomer canonicalisation
+CHEMBL2835_IC50,5_stereo_preserved,filter,3889,3889,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 3 lost double-bond stereo (benign, bond order changed)"
+CHEMBL2835_IC50,6_fragment_check,filter,3889,3889,0,0,0 still multi-fragment
+CHEMBL2835_IC50,7_inchikey_dedup,aggregate,3889,3886,0,3,"3 merged, 0 label conflicts"
 CHEMBL2842_IC50,1_raw_activity_records,filter,4314,4314,0,0,3995 compounds
-CHEMBL2842_IC50,2_aggregate_records,aggregate,4314,3995,0,319,median pChEMBL per compound
-CHEMBL2842_IC50,3_rdkit_parse,filter,3995,3995,0,0,SMILES -> mol
-CHEMBL2842_IC50,4_standardise,filter,3995,3993,2,0,csp + tautomer canonicalisation
-CHEMBL2842_IC50,5_stereo_preserved,filter,3993,3993,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 34 lost double-bond stereo (benign, bond order changed)"
-CHEMBL2842_IC50,6_fragment_check,filter,3993,3993,0,0,0 still multi-fragment
-CHEMBL2842_IC50,7_inchikey_dedup,aggregate,3993,3993,0,0,"0 merged, 0 label conflicts"
+CHEMBL2842_IC50,1b_assay_offset_filter,filter,4314,4286,28,0,1 of 238 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL2842_IC50,2_aggregate_records,aggregate,4286,3995,0,291,"median per assay, then median across assays"
+CHEMBL2842_IC50,2b_assay_span_filter,filter,3995,3962,33,0,retained assays still disagree by > 1.0 log
+CHEMBL2842_IC50,3_rdkit_parse,filter,3962,3962,0,0,SMILES -> mol
+CHEMBL2842_IC50,4_standardise,filter,3962,3960,2,0,csp + tautomer canonicalisation
+CHEMBL2842_IC50,5_stereo_preserved,filter,3960,3960,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 34 lost double-bond stereo (benign, bond order changed)"
+CHEMBL2842_IC50,6_fragment_check,filter,3960,3960,0,0,0 still multi-fragment
+CHEMBL2842_IC50,7_inchikey_dedup,aggregate,3960,3960,0,0,"0 merged, 0 label conflicts"
 CHEMBL284_IC50,1_raw_activity_records,filter,4058,4058,0,0,3708 compounds
-CHEMBL284_IC50,2_aggregate_records,aggregate,4058,3708,0,350,median pChEMBL per compound
-CHEMBL284_IC50,3_rdkit_parse,filter,3708,3708,0,0,SMILES -> mol
-CHEMBL284_IC50,4_standardise,filter,3708,3708,0,0,csp + tautomer canonicalisation
-CHEMBL284_IC50,5_stereo_preserved,filter,3708,3708,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
-CHEMBL284_IC50,6_fragment_check,filter,3708,3708,0,0,0 still multi-fragment
-CHEMBL284_IC50,7_inchikey_dedup,aggregate,3708,3677,0,31,"31 merged, 0 label conflicts"
+CHEMBL284_IC50,1b_assay_offset_filter,filter,4058,4052,6,0,1 of 293 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL284_IC50,2_aggregate_records,aggregate,4052,3708,0,344,"median per assay, then median across assays"
+CHEMBL284_IC50,2b_assay_span_filter,filter,3708,3671,37,0,retained assays still disagree by > 1.0 log
+CHEMBL284_IC50,3_rdkit_parse,filter,3671,3671,0,0,SMILES -> mol
+CHEMBL284_IC50,4_standardise,filter,3671,3671,0,0,csp + tautomer canonicalisation
+CHEMBL284_IC50,5_stereo_preserved,filter,3671,3671,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
+CHEMBL284_IC50,6_fragment_check,filter,3671,3671,0,0,0 still multi-fragment
+CHEMBL284_IC50,7_inchikey_dedup,aggregate,3671,3646,0,25,"25 merged, 0 label conflicts"
 CHEMBL2971_IC50,1_raw_activity_records,filter,5756,5756,0,0,5131 compounds
-CHEMBL2971_IC50,2_aggregate_records,aggregate,5756,5131,0,625,median pChEMBL per compound
-CHEMBL2971_IC50,3_rdkit_parse,filter,5131,5131,0,0,SMILES -> mol
-CHEMBL2971_IC50,4_standardise,filter,5131,5131,0,0,csp + tautomer canonicalisation
-CHEMBL2971_IC50,5_stereo_preserved,filter,5131,5131,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 10 lost double-bond stereo (benign, bond order changed)"
-CHEMBL2971_IC50,6_fragment_check,filter,5131,5131,0,0,0 still multi-fragment
-CHEMBL2971_IC50,7_inchikey_dedup,aggregate,5131,5124,0,7,"7 merged, 0 label conflicts"
+CHEMBL2971_IC50,1b_assay_offset_filter,filter,5756,5574,182,0,15 of 398 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL2971_IC50,2_aggregate_records,aggregate,5574,5110,0,464,"median per assay, then median across assays"
+CHEMBL2971_IC50,2b_assay_span_filter,filter,5110,4968,142,0,retained assays still disagree by > 1.0 log
+CHEMBL2971_IC50,3_rdkit_parse,filter,4968,4968,0,0,SMILES -> mol
+CHEMBL2971_IC50,4_standardise,filter,4968,4968,0,0,csp + tautomer canonicalisation
+CHEMBL2971_IC50,5_stereo_preserved,filter,4968,4968,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 9 lost double-bond stereo (benign, bond order changed)"
+CHEMBL2971_IC50,6_fragment_check,filter,4968,4968,0,0,0 still multi-fragment
+CHEMBL2971_IC50,7_inchikey_dedup,aggregate,4968,4963,0,5,"5 merged, 0 label conflicts"
 CHEMBL325_IC50,1_raw_activity_records,filter,6901,6901,0,0,6156 compounds
-CHEMBL325_IC50,2_aggregate_records,aggregate,6901,6156,0,745,median pChEMBL per compound
-CHEMBL325_IC50,3_rdkit_parse,filter,6156,6156,0,0,SMILES -> mol
-CHEMBL325_IC50,4_standardise,filter,6156,6156,0,0,csp + tautomer canonicalisation
-CHEMBL325_IC50,5_stereo_preserved,filter,6156,6156,0,0,"0 lost tetrahedral stereo; 6 tautomer steps skipped to protect it; 41 lost double-bond stereo (benign, bond order changed)"
-CHEMBL325_IC50,6_fragment_check,filter,6156,6156,0,0,0 still multi-fragment
-CHEMBL325_IC50,7_inchikey_dedup,aggregate,6156,6153,0,3,"3 merged, 0 label conflicts"
+CHEMBL325_IC50,1b_assay_offset_filter,filter,6901,6863,38,0,2 of 782 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL325_IC50,2_aggregate_records,aggregate,6863,6156,0,707,"median per assay, then median across assays"
+CHEMBL325_IC50,2b_assay_span_filter,filter,6156,6096,60,0,retained assays still disagree by > 1.0 log
+CHEMBL325_IC50,3_rdkit_parse,filter,6096,6096,0,0,SMILES -> mol
+CHEMBL325_IC50,4_standardise,filter,6096,6096,0,0,csp + tautomer canonicalisation
+CHEMBL325_IC50,5_stereo_preserved,filter,6096,6096,0,0,"0 lost tetrahedral stereo; 6 tautomer steps skipped to protect it; 37 lost double-bond stereo (benign, bond order changed)"
+CHEMBL325_IC50,6_fragment_check,filter,6096,6096,0,0,0 still multi-fragment
+CHEMBL325_IC50,7_inchikey_dedup,aggregate,6096,6093,0,3,"3 merged, 0 label conflicts"
 CHEMBL4005_IC50,1_raw_activity_records,filter,5648,5648,0,0,5158 compounds
-CHEMBL4005_IC50,2_aggregate_records,aggregate,5648,5158,0,490,median pChEMBL per compound
-CHEMBL4005_IC50,3_rdkit_parse,filter,5158,5158,0,0,SMILES -> mol
-CHEMBL4005_IC50,4_standardise,filter,5158,5158,0,0,csp + tautomer canonicalisation
-CHEMBL4005_IC50,5_stereo_preserved,filter,5158,5158,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 37 lost double-bond stereo (benign, bond order changed)"
-CHEMBL4005_IC50,6_fragment_check,filter,5158,5158,0,0,0 still multi-fragment
-CHEMBL4005_IC50,7_inchikey_dedup,aggregate,5158,5155,0,3,"3 merged, 0 label conflicts"
+CHEMBL4005_IC50,1b_assay_offset_filter,filter,5648,5627,21,0,1 of 455 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL4005_IC50,2_aggregate_records,aggregate,5627,5152,0,475,"median per assay, then median across assays"
+CHEMBL4005_IC50,2b_assay_span_filter,filter,5152,5054,98,0,retained assays still disagree by > 1.0 log
+CHEMBL4005_IC50,3_rdkit_parse,filter,5054,5054,0,0,SMILES -> mol
+CHEMBL4005_IC50,4_standardise,filter,5054,5054,0,0,csp + tautomer canonicalisation
+CHEMBL4005_IC50,5_stereo_preserved,filter,5054,5054,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 37 lost double-bond stereo (benign, bond order changed)"
+CHEMBL4005_IC50,6_fragment_check,filter,5054,5054,0,0,0 still multi-fragment
+CHEMBL4005_IC50,7_inchikey_dedup,aggregate,5054,5053,0,1,"1 merged, 0 label conflicts"
 CHEMBL4296_IC50,1_raw_activity_records,filter,7034,7034,0,0,5821 compounds
-CHEMBL4296_IC50,2_aggregate_records,aggregate,7034,5821,0,1213,median pChEMBL per compound
-CHEMBL4296_IC50,3_rdkit_parse,filter,5821,5821,0,0,SMILES -> mol
-CHEMBL4296_IC50,4_standardise,filter,5821,5821,0,0,csp + tautomer canonicalisation
-CHEMBL4296_IC50,5_stereo_preserved,filter,5821,5821,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
-CHEMBL4296_IC50,6_fragment_check,filter,5821,5821,0,0,0 still multi-fragment
-CHEMBL4296_IC50,7_inchikey_dedup,aggregate,5821,5819,0,2,"2 merged, 0 label conflicts"
+CHEMBL4296_IC50,1b_assay_offset_filter,filter,7034,7006,28,0,1 of 204 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL4296_IC50,2_aggregate_records,aggregate,7006,5821,0,1185,"median per assay, then median across assays"
+CHEMBL4296_IC50,2b_assay_span_filter,filter,5821,5556,265,0,retained assays still disagree by > 1.0 log
+CHEMBL4296_IC50,3_rdkit_parse,filter,5556,5556,0,0,SMILES -> mol
+CHEMBL4296_IC50,4_standardise,filter,5556,5556,0,0,csp + tautomer canonicalisation
+CHEMBL4296_IC50,5_stereo_preserved,filter,5556,5556,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 1 lost double-bond stereo (benign, bond order changed)"
+CHEMBL4296_IC50,6_fragment_check,filter,5556,5556,0,0,0 still multi-fragment
+CHEMBL4296_IC50,7_inchikey_dedup,aggregate,5556,5554,0,2,"2 merged, 0 label conflicts"
 CHEMBL4409_IC50,1_raw_activity_records,filter,3784,3784,0,0,3575 compounds
-CHEMBL4409_IC50,2_aggregate_records,aggregate,3784,3575,0,209,median pChEMBL per compound
-CHEMBL4409_IC50,3_rdkit_parse,filter,3575,3575,0,0,SMILES -> mol
-CHEMBL4409_IC50,4_standardise,filter,3575,3575,0,0,csp + tautomer canonicalisation
-CHEMBL4409_IC50,5_stereo_preserved,filter,3575,3575,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 0 lost double-bond stereo (benign, bond order changed)"
-CHEMBL4409_IC50,6_fragment_check,filter,3575,3575,0,0,0 still multi-fragment
-CHEMBL4409_IC50,7_inchikey_dedup,aggregate,3575,3568,0,7,"7 merged, 0 label conflicts"
+CHEMBL4409_IC50,1b_assay_offset_filter,filter,3784,3777,7,0,1 of 149 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL4409_IC50,2_aggregate_records,aggregate,3777,3574,0,203,"median per assay, then median across assays"
+CHEMBL4409_IC50,2b_assay_span_filter,filter,3574,3566,8,0,retained assays still disagree by > 1.0 log
+CHEMBL4409_IC50,3_rdkit_parse,filter,3566,3566,0,0,SMILES -> mol
+CHEMBL4409_IC50,4_standardise,filter,3566,3566,0,0,csp + tautomer canonicalisation
+CHEMBL4409_IC50,5_stereo_preserved,filter,3566,3566,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 0 lost double-bond stereo (benign, bond order changed)"
+CHEMBL4409_IC50,6_fragment_check,filter,3566,3566,0,0,0 still multi-fragment
+CHEMBL4409_IC50,7_inchikey_dedup,aggregate,3566,3560,0,6,"6 merged, 0 label conflicts"
 CHEMBL4822_IC50,1_raw_activity_records,filter,8982,8982,0,0,6818 compounds
-CHEMBL4822_IC50,2_aggregate_records,aggregate,8982,6818,0,2164,median pChEMBL per compound
-CHEMBL4822_IC50,3_rdkit_parse,filter,6818,6818,0,0,SMILES -> mol
-CHEMBL4822_IC50,4_standardise,filter,6818,6818,0,0,csp + tautomer canonicalisation
-CHEMBL4822_IC50,5_stereo_preserved,filter,6818,6818,0,0,"0 lost tetrahedral stereo; 2 tautomer steps skipped to protect it; 18 lost double-bond stereo (benign, bond order changed)"
-CHEMBL4822_IC50,6_fragment_check,filter,6818,6818,0,0,0 still multi-fragment
-CHEMBL4822_IC50,7_inchikey_dedup,aggregate,6818,6785,0,33,"33 merged, 0 label conflicts"
+CHEMBL4822_IC50,1b_assay_offset_filter,filter,8982,8927,55,0,4 of 601 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL4822_IC50,2_aggregate_records,aggregate,8927,6818,0,2109,"median per assay, then median across assays"
+CHEMBL4822_IC50,2b_assay_span_filter,filter,6818,6426,392,0,retained assays still disagree by > 1.0 log
+CHEMBL4822_IC50,3_rdkit_parse,filter,6426,6426,0,0,SMILES -> mol
+CHEMBL4822_IC50,4_standardise,filter,6426,6426,0,0,csp + tautomer canonicalisation
+CHEMBL4822_IC50,5_stereo_preserved,filter,6426,6426,0,0,"0 lost tetrahedral stereo; 2 tautomer steps skipped to protect it; 18 lost double-bond stereo (benign, bond order changed)"
+CHEMBL4822_IC50,6_fragment_check,filter,6426,6426,0,0,0 still multi-fragment
+CHEMBL4822_IC50,7_inchikey_dedup,aggregate,6426,6399,0,27,"27 merged, 0 label conflicts"
 CHEMBL5145_IC50,1_raw_activity_records,filter,5353,5353,0,0,4031 compounds
-CHEMBL5145_IC50,2_aggregate_records,aggregate,5353,4031,0,1322,median pChEMBL per compound
-CHEMBL5145_IC50,3_rdkit_parse,filter,4031,4031,0,0,SMILES -> mol
-CHEMBL5145_IC50,4_standardise,filter,4031,4031,0,0,csp + tautomer canonicalisation
-CHEMBL5145_IC50,5_stereo_preserved,filter,4031,4031,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 2 lost double-bond stereo (benign, bond order changed)"
-CHEMBL5145_IC50,6_fragment_check,filter,4031,4031,0,0,0 still multi-fragment
-CHEMBL5145_IC50,7_inchikey_dedup,aggregate,4031,4025,0,6,"6 merged, 0 label conflicts"
+CHEMBL5145_IC50,1b_assay_offset_filter,filter,5353,5189,164,0,8 of 389 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL5145_IC50,2_aggregate_records,aggregate,5189,4009,0,1180,"median per assay, then median across assays"
+CHEMBL5145_IC50,2b_assay_span_filter,filter,4009,3711,298,0,retained assays still disagree by > 1.0 log
+CHEMBL5145_IC50,3_rdkit_parse,filter,3711,3711,0,0,SMILES -> mol
+CHEMBL5145_IC50,4_standardise,filter,3711,3711,0,0,csp + tautomer canonicalisation
+CHEMBL5145_IC50,5_stereo_preserved,filter,3711,3711,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 2 lost double-bond stereo (benign, bond order changed)"
+CHEMBL5145_IC50,6_fragment_check,filter,3711,3711,0,0,0 still multi-fragment
+CHEMBL5145_IC50,7_inchikey_dedup,aggregate,3711,3709,0,2,"2 merged, 0 label conflicts"
 ames,1_raw_records,filter,7278,7278,0,0,TDC export
 ames,2_rdkit_parse,filter,7278,7278,0,0,SMILES -> mol
 ames,3_standardise,filter,7278,7278,0,0,csp + tautomer canonicalisation

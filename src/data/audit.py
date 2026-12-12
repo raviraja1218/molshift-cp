@@ -10,6 +10,7 @@ import sys
 from multiprocessing import Pool
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 from rdkit import Chem, RDLogger
 
@@ -71,7 +72,73 @@ def audit_one(path_str: str) -> dict:
         year_max=(int(df.year_last.max()) if df.year_last.notna().any() else None),
         n_merged_rows=int((df.n_merged > 1).sum()),
         multi_record_rows=int((df.n_records > 1).sum()),
+        # --- 2.4b invariants on the assay-aware columns ---
+        span_violations=int((df.assay_span > 1.0 + 1e-9).sum()),
+        assay_ids_mismatch=int((
+            df.assay_ids.fillna("").apply(lambda x: len([t for t in x.split("|") if t]))
+            != df.n_assays).sum()) if df.source.iloc[0] == "chembl35" else 0,
+        censored_domain_bad=int((~df.censored.isin([-1, 0, 1])).sum()),
+        sd_null=int(df.label_sd.isna().sum() + df.label_sd_within_assay.isna().sum()),
+        sd_negative=int((df.label_sd < 0).sum() + (df.label_sd_within_assay < 0).sum()),
+        multi_assay_rows=int((df.n_assays > 1).sum()),
     )
+
+
+OFFSET_SQL = """
+SELECT act.molregno, a.chembl_id AS assay_chembl_id, act.pchembl_value AS pchembl
+FROM activities act
+JOIN assays              a  ON a.assay_id  = act.assay_id
+JOIN target_dictionary   td ON td.tid      = a.tid
+JOIN docs                d  ON d.doc_id    = a.doc_id
+JOIN compound_structures cs ON cs.molregno = act.molregno
+WHERE td.chembl_id = ? AND act.standard_type = ?
+  AND act.pchembl_value IS NOT NULL AND act.standard_relation = '='
+  AND act.data_validity_comment IS NULL
+  AND COALESCE(act.potential_duplicate,0) = 0
+  AND a.confidence_score >= 8 AND a.assay_type = 'B'
+  AND td.target_type = 'SINGLE PROTEIN'
+  AND cs.canonical_smiles IS NOT NULL AND d.year IS NOT NULL
+"""
+
+
+def independent_assay_check(endpoint_id: str) -> dict:
+    """Re-derive the excluded assay set from the database and prove none survived.
+
+    The rule is reimplemented here rather than imported from src.data.curate, so a
+    transcription error in either copy shows up as a disagreement instead of
+    cancelling out. Stated rule: an assay is excluded where its median-polish
+    offset against the target consensus exceeds 1.0 log unit and it shares at
+    least 5 compounds with other assays.
+    """
+    db = next((paths.DATA_RAW / "chembl35").rglob("*.db"))
+    con = sqlite3.connect(f"file:{db}?mode=ro", uri=True)
+    try:
+        target, assay = endpoint_id.rsplit("_", 1)
+        r = pd.read_sql_query(OFFSET_SQL, con, params=(target, assay))
+    finally:
+        con.close()
+
+    m = (r.groupby(["molregno", "assay_chembl_id"], as_index=False)
+          .pchembl.median().rename(columns={"pchembl": "label"}))
+    off = pd.Series(0.0, index=m.assay_chembl_id.unique())
+    for _ in range(6):
+        cmpd = (m.assign(v=m.label - m.assay_chembl_id.map(off))
+                 .groupby("molregno").v.median())
+        off = (m.assign(v=m.label - m.molregno.map(cmpd))
+                .groupby("assay_chembl_id").v.median())
+    npc = m.groupby("molregno").assay_chembl_id.nunique()
+    shared = m[m.molregno.map(npc) > 1]
+    nsh = (shared.groupby("assay_chembl_id").molregno.nunique()
+                 .reindex(off.index).fillna(0).astype(int))
+    bad = set(off.index[(off.abs() > 1.0) & (nsh >= 5)])
+
+    df = pd.read_parquet(paths.PROCESSED / "v2" / f"{endpoint_id}.parquet")
+    used = {t for x in df.assay_ids.fillna("") for t in str(x).split("|") if t}
+    leaked = bad & used
+    return dict(endpoint_id=endpoint_id, n_assays_db=len(off),
+                n_excluded_recomputed=len(bad), n_assays_used=len(used),
+                leaked=len(leaked),
+                leaked_ids="|".join(sorted(leaked)) if leaked else "")
 
 
 def chembl_crosscheck(aud: pd.DataFrame) -> pd.DataFrame:
@@ -105,7 +172,7 @@ def chembl_crosscheck(aud: pd.DataFrame) -> pd.DataFrame:
 
 
 def main() -> int:
-    files = sorted(str(p) for p in paths.PROCESSED.joinpath("v1").glob("*.parquet"))
+    files = sorted(str(p) for p in paths.PROCESSED.joinpath("v2").glob("*.parquet"))
     print(f"auditing {len(files)} endpoints independently\n")
     with Pool(8) as pool:
         res = pd.DataFrame(pool.map(audit_one, files))
@@ -122,10 +189,27 @@ def main() -> int:
         "endpoints with >1 assay type":    int((res.n_assay_types > 1).sum()),
         "labels out of plausible range":   res.label_out_of_range.sum(),
         "endpoints below 400 compounds":   int((res.n < 400).sum()),
+        "assay_span above the bound":      res.span_violations.sum(),
+        "n_assays != len(assay_ids)":      res.assay_ids_mismatch.sum(),
+        "censored outside {-1,0,1}":       res.censored_domain_bad.sum(),
+        "null label_sd values":            res.sd_null.sum(),
+        "negative label_sd values":        res.sd_negative.sum(),
     }
-    print("=== eight audit checks (all must be 0) ===")
+    print("=== audit checks (all must be 0) ===")
     for k, v in checks.items():
         print(f"  {'PASS' if v == 0 else 'FAIL'}  {k:<34} {v}")
+
+    ch = sorted(res.loc[res.source == "chembl35", "endpoint_id"])
+    print("\n=== independent re-derivation of the excluded assay set ===")
+    with Pool(6) as pool:
+        ia = pd.DataFrame(pool.map(independent_assay_check, ch))
+    ia.to_csv(paths.RESULTS / "metrics" / "assay_exclusion_audit.csv", index=False)
+    print(f"endpoints checked              : {len(ia)}")
+    print(f"assays excluded (recomputed)   : {int(ia.n_excluded_recomputed.sum())}")
+    print(f"excluded assays still in use   : {int(ia.leaked.sum())}   <- must be 0")
+    if ia.leaked.sum():
+        print(ia[ia.leaked > 0].to_string(index=False))
+    checks["excluded assays still in use"] = int(ia.leaked.sum())
 
     cc = chembl_crosscheck(res)
     cc.to_csv(paths.RESULTS / "metrics" / "chembl_crosscheck.csv", index=False)

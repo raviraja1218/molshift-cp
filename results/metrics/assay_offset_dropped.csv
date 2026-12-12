@@ -1,0 +1,105 @@
+endpoint_id,assay,offset,n_records,descr
+CHEMBL2039_IC50,CHEMBL3097977,-2.95,9,Inhibition of MAO-B (unknown origin)
+CHEMBL203_IC50,CHEMBL4384432,1.7,6,Inhibition of recombinant human wild type GST-tagged EGFR (668 to 1210 residues) expressed in ba
+CHEMBL203_IC50,CHEMBL5341567,-1.9,6,Inhibition of wild type EGFR (unknown origin)
+CHEMBL203_IC50,CHEMBL5141217,1.13,27,Inhibition of EGF stimulated EGFR L858R/T790M double mutant phosphorylation in human NCI-H1975 c
+CHEMBL203_IC50,CHEMBL4052479,1.04,20,Inhibition of recombinant human GST-tagged EGFR L858R mutant cytoplasmic domain expressed in bac
+CHEMBL203_IC50,CHEMBL4222201,-1.64,9,Inhibition of wild-type EGFR phosphorylation in human A431 cells preincubated for 1 hr followed 
+CHEMBL203_IC50,CHEMBL1273339,-1.29,10,Inhibition of EGFR L858R/T790M double mutant
+CHEMBL203_IC50,CHEMBL4670927,-2.33,6,Inhibiton of EGFR L858R/T790M mutant (unknown origin) expressed in human NCI-H1975 cells assesse
+CHEMBL203_IC50,CHEMBL3389022,-1.59,6,Inhibition of wild type EGFR phosphorylation in human LoVo cells after 2 hrs by fluorescence ass
+CHEMBL203_IC50,CHEMBL5327355,-3.14,5,Inhibition of wild type EGFR (unknown origin) using TK as substrate incubated for 120 mins in pr
+CHEMBL203_IC50,CHEMBL4416109,2.12,6,"Inhibition of GST-tagged human EGFR A763_Y764insFHEA mutant using poly(Glu, Tyr) 4:1 substrate i"
+CHEMBL203_IC50,CHEMBL4670930,1.81,7,Inhibition of human N-terminal GST-tagged EGFR L858R mutant (669 to 1210 residues) expressed in 
+CHEMBL203_IC50,CHEMBL5155250,-1.95,5,Displacement of sapitinib-BODIPY tracer from C-terminal NanoLuc-fused full length wild type EGFR
+CHEMBL203_IC50,CHEMBL1108835,-1.5,6,Inhibition of EGFR intracellular phosphorylation in human A431 cells by ELISA
+CHEMBL203_IC50,CHEMBL677214,-1.29,11,Inhibition of Epidermal growth factor receptor autophosphorylation in A431 cells
+CHEMBL203_IC50,CHEMBL677389,1.04,19,Inhibition of the phosphorylation of a random polyglutamic acid/tyrosine copolymer by human epid
+CHEMBL203_IC50,CHEMBL5038287,-1.07,12,Inhibition of wild type EGFR (unknown origin) measured by ELISA
+CHEMBL203_IC50,CHEMBL5358075,-1.1,9,Inhibition of wild-type EGFR (unknown origin) phosphorylation
+CHEMBL203_IC50,CHEMBL4410887,1.37,5,Inhibition of human N-terminal GST-tagged EGFR double T790M/L858R mutant (696 to 1022 residues) 
+CHEMBL203_IC50,CHEMBL5374834,-1.11,5,Inhibition of EGFR L858R/T790M/C797S triple mutant (unknown origin) using polyE4Y1 as substrate 
+CHEMBL203_IC50,CHEMBL4670931,1.84,6,Inhibition of human N-terminal GST-tagged EGFR (669 to 1210 residues) expressed in baculovirus i
+CHEMBL203_IC50,CHEMBL5141218,-1.73,22,Inhibition of wild type EGFR in human A-431 cells preincubated for 4 to 5 hrs followed by EGF st
+CHEMBL203_IC50,CHEMBL2427713,-1.7,16,Inhibition of wild type EGFR phosphorylation in human LoVo cells after 2 hrs by fluorescence ass
+CHEMBL203_IC50,CHEMBL5260458,-1.39,11,Inhibition of EGFR L858R/T790M/C797S mutant (unknown origin) using TK-substrate preincubated wit
+CHEMBL203_IC50,CHEMBL3430219,-1.07,6,Inhibition of wild type N-terminal His6-tagged human EGFR kinase domain (702 to 1016 residues) e
+CHEMBL203_IC50,CHEMBL3385195,-1.32,16,Inhibition of wild type EGFR T790M mutant (unknown origin) incubated for 5 mins by HTRF assay
+CHEMBL203_IC50,CHEMBL4382298,-1.38,15,Inhibition of wild type GST-tagged human EGFR cytoplasmic domain (668 to 1210 residues) expresse
+CHEMBL203_IC50,CHEMBL5141214,2.09,25,Inhibition of N-terminal GST tagged recombinant human EGFR L858R/T790M (669 to end residues) dou
+CHEMBL203_IC50,CHEMBL5143770,-1.05,7,Inhibition of wild type EGFR (unknown origin)
+CHEMBL203_IC50,CHEMBL5155237,1.17,6,Inhibition of human EGFR L858R mutant expressed in Sf9 insect cells in presence of ATP measured 
+CHEMBL203_IC50,CHEMBL3815405,1.89,20,Inhibition of recombinant human EGFR expressed in baculovirus by fluorescence based assay
+CHEMBL203_IC50,CHEMBL4416111,1.39,6,"Inhibition of GST-tagged human EGFR D770_N771insNPG mutant using poly(Glu, Tyr) 4:1 substrate in"
+CHEMBL203_IC50,CHEMBL5260456,1.06,6,Inhibition of EGFR L858R mutant (unknown origin) using TK-substrate preincubated with enzyme for
+CHEMBL203_IC50,CHEMBL3820194,-1.21,10,Inhibition of EGFR T790M mutant (unknown origin) preincubated for 5 mins followed by ATP additio
+CHEMBL203_IC50,CHEMBL5141216,-1.3,24,Inhibition of N-terminal GST tagged recombinant wild type human EGFR expressed in baculovirus in
+CHEMBL203_IC50,CHEMBL677889,-1.47,7,Inhibition of Epidermal growth factor receptor-dependent phosphorylation
+CHEMBL203_IC50,CHEMBL832761,1.39,13,Inhibition of EGF Receptor autophosphorylation in A431 cell lysate
+CHEMBL203_IC50,CHEMBL4197223,1.31,10,"Inhibition of wild type EGFR L858R mutant (unknown origin) using Poly (Glu, Tyr) as substrate af"
+CHEMBL203_IC50,CHEMBL1105218,-1.34,8,Inhibition of EGFR Leu858Arg and Thr790Met mutant by HTRF assay
+CHEMBL203_IC50,CHEMBL4670928,-2.41,8,Inhibiton of EGFR (unknown origin) expressed in human A431 cells assessed as reduction in EGFR i
+CHEMBL203_IC50,CHEMBL5165819,-1.49,12,Inhibition of wild type EGFR (unknown origin) by ELISA
+CHEMBL203_IC50,CHEMBL4819611,-2.93,7,Inhibition of N-terminal GST-tagged human recombinant EGFR T790M mutant (668 to 1210 residues) e
+CHEMBL203_IC50,CHEMBL3609991,-1.46,6,Inhibition of wild type EGFR in human A549 cells assessed as inhibition of phosphorylation at Y1
+CHEMBL203_IC50,CHEMBL4410888,1.19,5,Inhibition of human N-terminal GST-tagged EGFR triple T790M/L858R/C797S mutant (696 to 1022 resi
+CHEMBL205_Ki,CHEMBL5265194,1.19,7,Inhibition of human recombinant CA2
+CHEMBL217_Ki,CHEMBL3117739,1.35,12,Displacement of [3H]spiperone from high-affinity state of human dopamine D2L receptor transfecte
+CHEMBL217_Ki,CHEMBL3801662,-1.02,14,Displacement of [3H]N-methylspiperone from human D2 receptor transfected in HEK293 cells measure
+CHEMBL217_Ki,CHEMBL670173,1.45,16,Binding affinity was evaluated by calculating competition for [3H]N-0437 binding on Dopamine rec
+CHEMBL217_Ki,CHEMBL5228996,-2.07,8,Displacement of [3H]-methylscopolamine from human dopamine D2 receptor expressed in HEK293 cell 
+CHEMBL217_Ki,CHEMBL2400821,1.01,11,Displacement of [3H]7-OH-DPAT from human dopamine D2L receptor expressed in CHO cells
+CHEMBL217_Ki,CHEMBL3801665,1.0,16,Displacement of [3H]7-OH-DPAT from human D2 receptor transfected in HEK293 cells measured after 
+CHEMBL220_IC50,CHEMBL643382,-1.21,16,IC50 against acetylcholinesterase; value ranges from 1-4900 nM.
+CHEMBL220_IC50,CHEMBL648291,1.21,16,Inhibition of acetylcholinesterase.
+CHEMBL230_IC50,CHEMBL766722,-2.25,7,In vivo ability to inhibit Prostaglandin G/H synthase 2 in human whole blood assay
+CHEMBL230_IC50,CHEMBL1059947,-1.11,8,Inhibition of COX2 in human whole blood assessed as inhibition of lipopolysaccharide-stimulated 
+CHEMBL234_Ki,CHEMBL1031104,1.2,6,Displacement of [3H]spiperone from human cloned dopamine D3 receptor H6.55A mutant expressed in 
+CHEMBL234_Ki,CHEMBL1768396,-1.38,8,Displacement of [3H]spiperone from human dopamine D3 receptor V2.61F mutant expressed in HEK293 
+CHEMBL240_IC50,CHEMBL3096731,1.3,5,Inhibition of human ERG channel expressed in HEK293 cells after 15 mins by whole-cell patch clam
+CHEMBL253_Ki,CHEMBL2352784,-1.06,7,Displacement of [H3]-CP-55940 from human recombinant CB1 receptor expressed in CHO cells
+CHEMBL260_IC50,CHEMBL935076,-2.33,9,Inhibition of p38-alpha by whole blood assay
+CHEMBL260_IC50,CHEMBL3888704,1.04,16,Acid Enzyme Assay: The ability of compounds to inhibit p38 MAP a Kinase activity was measured in
+CHEMBL260_IC50,CHEMBL4019404,-1.74,36,Inhibition of P38 alpha MAPK in human whole blood assessed as reduction in TNF-alpha release aft
+CHEMBL260_IC50,CHEMBL3090388,-1.14,43,Inhibition of p38alpha MAP kinase in human whole blood assessed as inhibition of LPS-induced TNF
+CHEMBL260_IC50,CHEMBL1174572,-1.08,9,Inhibition of p38alpha assessed as HSP27 phosphorylation in IL-1-alpha-stimulated HLF cells
+CHEMBL279_IC50,CHEMBL1070927,-1.49,7,Inhibition of VEGFR2 in HUE cells assessed as inhibition of VEGF-induced autophosphorylation tre
+CHEMBL279_IC50,CHEMBL862697,-1.06,19,Inhibitory activity against VEGF stimulated autophosphorylation of VEGFR2 expressed in KDR15 cel
+CHEMBL279_IC50,CHEMBL2090016,-1.28,5,Inhibition of human KDR phosphorylation expressed in VEGF-stimulated HUVEC treated 90 mins befor
+CHEMBL2835_IC50,CHEMBL4033006,-1.07,23,Inhibition of JAK1 in IL6-stimulated human ME180 cells expressing stably integrated beta-lactama
+CHEMBL2835_IC50,CHEMBL3382735,-1.99,8,Inhibition of JAK1 in human whole blood assessed as inhibition of IL-6-induced pSTAT1
+CHEMBL2835_IC50,CHEMBL1941391,-1.51,8,Inhibition of TEL-fused JAK1 expressed in Ba/F3 cells assessed as inhibition of STAT5 phosphoryl
+CHEMBL2842_IC50,CHEMBL1763481,-1.08,28,Inhibition of mTOR in human U-87 cells assessed as inhibition of phosphorylation of 4EBP1 at T37
+CHEMBL284_IC50,CHEMBL913151,-1.57,6,Inhibition of human placental DPP4 at pH 2
+CHEMBL2971_IC50,CHEMBL5329060,1.52,7,Inhibition of JAK2 (unknown origin) in presence of Mg/ATP mixture by [gamma p33]-ATP based radio
+CHEMBL2971_IC50,CHEMBL2214787,1.4,21,Inhibition of JAK2
+CHEMBL2971_IC50,CHEMBL3374497,-1.74,11,Inhibition of JAK2 V617F mutant in human SET2 cells
+CHEMBL2971_IC50,CHEMBL1936009,-1.13,15,Inhibition of JAK2 in GM-CSF-stimulated human TF1 cells preincubated for 1 hr prior to challenge
+CHEMBL2971_IC50,CHEMBL2329053,-2.0,8,Inhibition of JAK2 in human PBMC expressing CD14 assessed as inhibition of GM-CSF-stimulated STA
+CHEMBL2971_IC50,CHEMBL4612628,-1.94,12,Inhibition of JAK2 in human STAT5-irf1-bla TF1 cells assessed as reduction in EPO-induced STAT5-
+CHEMBL2971_IC50,CHEMBL2067179,-1.98,18,Inhibition of JAK2 in human TF-1 cells using GM-CSF pretreated for 1 hr prior to GM-CSF addition
+CHEMBL2971_IC50,CHEMBL4812341,-1.42,7,Inhibition of JAK2 signaling pathway in human TF-1 cells assessed as reduction in GM-CSF induced
+CHEMBL2971_IC50,CHEMBL1941461,-1.76,5,Inhibition of JAK2 in human whole blood assessed as inhibition of TPO-stimulated STAT5 phosphory
+CHEMBL2971_IC50,CHEMBL1840130,-1.45,18,Inhibition of JAK2-mediated STAT5 phosphorylation in human HEL 92.1.7 irf1-bla cells
+CHEMBL2971_IC50,CHEMBL1044320,-2.86,15,Inhibition of JAK2-mediated STAT5 phosphorylation in GMCSF-stimulated human TF1 cells
+CHEMBL2971_IC50,CHEMBL1941383,1.12,20,Inhibition of human recombinant N-terminal GST-tagged JAK2 expressed in Sf9 cells using Biotin-L
+CHEMBL2971_IC50,CHEMBL2378509,-1.89,8,Inhibition of JAK2 in human monocytes expressing CD14 assessed as inhibition of GM-CSF-stimulate
+CHEMBL2971_IC50,CHEMBL1941390,-1.37,11,Inhibition of TEL-fused JAK2 expressed in Ba/F3 cells assessed as inhibition of STAT5 phosphoryl
+CHEMBL2971_IC50,CHEMBL1043451,1.56,6,Inhibition of JAK2 using 2 mM ATP as a substrate
+CHEMBL325_IC50,CHEMBL1119893,-1.07,33,Inhibition of HDAC1 in human COLO205 cells assessed as induction of histone H3 acetylation
+CHEMBL325_IC50,CHEMBL1166309,1.09,5,Inhibition of HDAC1
+CHEMBL4005_IC50,CHEMBL2383019,1.53,21,Inhibition of GST-fused human recombinant PI3Kalpha expressed in baculovirus infected SF9 cells 
+CHEMBL4296_IC50,CHEMBL3803509,1.56,28,Inhibition of human Nav1.7 expressed in HEK293 cells by whole cell patch clamp electrophysiology
+CHEMBL4409_IC50,CHEMBL3384795,2.95,7,Inhibition of human PDE10A2 using FAM-cAMP substrate by TR-FRET progressive binding assay
+CHEMBL4822_IC50,CHEMBL3423724,1.06,10,Inhibition of BACE1 (unknown origin) using Biotin-GLTNIKTEEISEISYEVEFR-C[oregon green]KK-OH subs
+CHEMBL4822_IC50,CHEMBL4042704,1.58,22,Inhibition of BACE1 in human H4 cells expressing wild type APP695 assessed as reduction in solub
+CHEMBL4822_IC50,CHEMBL944900,-1.34,12,Inhibition of BACE1 assessed as amyloid beta40 production in human SHSY5Y-APP-swe cells
+CHEMBL4822_IC50,CHEMBL3420730,1.25,11,Inhibition of BACE1 in human H4 cells overexpressing APP695 assessed as sAPPbeta level after 18 
+CHEMBL5145_IC50,CHEMBL1671059,-1.03,20,Inhibition of B-Raf V600E mutant assessed as inhibition of phosphorylated ERK production by cell
+CHEMBL5145_IC50,CHEMBL3802674,-1.07,8,Inhibition of recombinant wild type full length human GST-tagged B-Raf expressed in baculovirus 
+CHEMBL5145_IC50,CHEMBL1000621,-1.12,35,Inhibition of BRAF V600E mutant-mediated ERK phosphorylation in human WM266.4 cells
+CHEMBL5145_IC50,CHEMBL1671058,1.13,17,Inhibition of B-Raf V600E mutant
+CHEMBL5145_IC50,CHEMBL1786944,-1.13,31,Inhibition of B-Raf V600E mutant-mediated ERK phosphorylation in human A375 cells after 3 hrs by
+CHEMBL5145_IC50,CHEMBL1780960,-1.68,17,Inhibition of B-Raf-mediated ERK phosphorylation in cell-based assay
+CHEMBL5145_IC50,CHEMBL1937976,-1.09,25,Inhibition of B-Raf in human A375 cells assessed as inhibition of phosphorylation of MEK1/2 by m
+CHEMBL5145_IC50,CHEMBL2156037,-1.06,11,Inhibition of B-Raf V600E mutant in human Malme-3M cells assessed as ERK phosphorylation

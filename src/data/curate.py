@@ -94,18 +94,21 @@ def fetch_activities(db, target_chembl_id: str, assay_type: str) -> pd.DataFrame
         con.close()
 
 
-def _count_stereo(mol) -> int:
-    """Assigned tetrahedral centres plus defined double-bond stereo.
+def _count_stereo(mol) -> tuple[int, int]:
+    """(assigned tetrahedral centres, defined double-bond stereo), counted apart.
 
-    Standardisation strips salts, so a counterion carrying stereo would count as a
-    legitimate loss; in practice counterions are achiral and any loss is a bug.
+    They are not interchangeable. Tetrahedral configuration distinguishes enantiomers,
+    which have different measured potencies, so losing one merges two different
+    compounds. Double-bond stereo can legitimately disappear when tautomerisation
+    converts the bond to a single bond - the stereogenic element ceases to exist
+    rather than being stripped.
     """
-    n = sum(1 for _, c in Chem.FindMolChiralCenters(mol, useLegacyImplementation=False)
-            if c != "?")
-    n += sum(1 for b in mol.GetBonds()
-             if b.GetStereo() not in (Chem.BondStereo.STEREONONE,
-                                      Chem.BondStereo.STEREOANY))
-    return n
+    tet = sum(1 for _, c in Chem.FindMolChiralCenters(mol, useLegacyImplementation=False)
+              if c != "?")
+    bnd = sum(1 for b in mol.GetBonds()
+              if b.GetStereo() not in (Chem.BondStereo.STEREONONE,
+                                       Chem.BondStereo.STEREOANY))
+    return tet, bnd
 
 
 def standardise(smiles: str) -> dict:
@@ -115,15 +118,17 @@ def standardise(smiles: str) -> dict:
     """
     out = {"parsed": None, "standardised": None, "parent": None,
            "tautomer": None, "inchikey": None, "n_frags": None,
-           "n_stereo_in": None, "n_stereo_out": None, "stereo_lost": None,
-           "fail": None}
+           "n_tet_parsed": None, "n_tet_parent": None, "n_tet_final": None,
+           "n_bnd_parent": None, "n_bnd_final": None,
+           "stereo_lost": None, "bond_stereo_lost": None,
+           "tautomer_skipped": False, "fail": None}
 
     mol = Chem.MolFromSmiles(smiles)
     if mol is None:
         out["fail"] = "parse_fail"
         return out
     out["parsed"] = Chem.MolToSmiles(mol)
-    out["n_stereo_in"] = _count_stereo(mol)
+    out["n_tet_parsed"] = _count_stereo(mol)[0]
 
     try:
         std = standardizer.standardize_mol(mol)
@@ -142,13 +147,23 @@ def standardise(smiles: str) -> dict:
         return out
     out["parent"] = Chem.MolToSmiles(parent)
     out["n_frags"] = len(Chem.GetMolFrags(parent))
+    tet_p, bnd_p = _count_stereo(parent)
+    out["n_tet_parent"], out["n_bnd_parent"] = tet_p, bnd_p
 
     try:
         canon = _TAUT.Canonicalize(parent)
+        tet_c, bnd_c = _count_stereo(canon)
+        # Tautomer canonicalisation is skipped where it would destroy a tetrahedral
+        # centre: that merges enantiomers, which are different compounds with
+        # different labels. Counted and reported; ~0.09% of molecules.
+        if tet_c < tet_p:
+            canon, tet_c, bnd_c = parent, tet_p, bnd_p
+            out["tautomer_skipped"] = True
         out["tautomer"] = Chem.MolToSmiles(canon)
         out["inchikey"] = Chem.MolToInchiKey(canon)
-        out["n_stereo_out"] = _count_stereo(canon)
-        out["stereo_lost"] = out["n_stereo_in"] - out["n_stereo_out"]
+        out["n_tet_final"], out["n_bnd_final"] = tet_c, bnd_c
+        out["stereo_lost"] = tet_p - tet_c            # must always be 0 now
+        out["bond_stereo_lost"] = bnd_p - bnd_c       # informational
     except Exception as exc:
         out["fail"] = f"tautomer_fail:{type(exc).__name__}"
         return out

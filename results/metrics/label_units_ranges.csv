@@ -1,0 +1,52 @@
+endpoint_id,task,units,label_min,label_max,out_of_range,n,n_at_max,pct_at_max,n_at_min,pct_at_min
+CHEMBL1865_IC50,regression,pChEMBL (-log10 M),4.0,10.0,0,4318,2,0.05,3,0.07
+CHEMBL2039_IC50,regression,pChEMBL (-log10 M),3.4,10.85,0,4041,1,0.02,1,0.02
+CHEMBL203_IC50,regression,pChEMBL (-log10 M),4.0,11.0,0,7372,1,0.01,57,0.77
+CHEMBL205_Ki,regression,pChEMBL (-log10 M),4.0,11.0,0,6853,7,0.1,1,0.01
+CHEMBL214_Ki,regression,pChEMBL (-log10 M),4.06,10.89,0,4403,1,0.02,1,0.02
+CHEMBL217_Ki,regression,pChEMBL (-log10 M),4.06,10.57,0,6821,1,0.01,1,0.01
+CHEMBL220_IC50,regression,pChEMBL (-log10 M),4.0,10.96,0,5201,1,0.02,10,0.19
+CHEMBL224_Ki,regression,pChEMBL (-log10 M),4.0,11.0,0,3809,2,0.05,3,0.08
+CHEMBL226_Ki,regression,pChEMBL (-log10 M),4.12,10.52,0,4169,1,0.02,1,0.02
+CHEMBL230_IC50,regression,pChEMBL (-log10 M),4.0,10.7,0,3966,3,0.08,16,0.4
+CHEMBL233_Ki,regression,pChEMBL (-log10 M),4.11,11.0,0,4248,2,0.05,1,0.02
+CHEMBL234_Ki,regression,pChEMBL (-log10 M),4.07,10.7,0,4651,2,0.04,1,0.02
+CHEMBL237_Ki,regression,pChEMBL (-log10 M),4.01,10.85,0,3564,1,0.03,1,0.03
+CHEMBL240_IC50,regression,pChEMBL (-log10 M),4.0,9.85,0,7300,1,0.01,15,0.21
+CHEMBL244_Ki,regression,pChEMBL (-log10 M),4.0,11.0,0,3587,1,0.03,6,0.17
+CHEMBL251_Ki,regression,pChEMBL (-log10 M),4.0,11.0,0,4526,1,0.02,2,0.04
+CHEMBL253_Ki,regression,pChEMBL (-log10 M),4.02,10.85,0,3858,1,0.03,1,0.03
+CHEMBL260_IC50,regression,pChEMBL (-log10 M),4.0,10.52,0,4136,1,0.02,11,0.27
+CHEMBL261_Ki,regression,pChEMBL (-log10 M),4.0,11.0,0,6357,2,0.03,4,0.06
+CHEMBL279_IC50,regression,pChEMBL (-log10 M),4.0,10.64,0,8234,1,0.01,38,0.46
+CHEMBL2835_IC50,regression,pChEMBL (-log10 M),4.1,11.0,0,3945,1,0.03,1,0.03
+CHEMBL2842_IC50,regression,pChEMBL (-log10 M),4.0,10.15,0,3993,1,0.03,15,0.38
+CHEMBL284_IC50,regression,pChEMBL (-log10 M),4.0,10.1,0,3677,1,0.03,1,0.03
+CHEMBL2971_IC50,regression,pChEMBL (-log10 M),3.84,10.97,0,5124,2,0.04,1,0.02
+CHEMBL325_IC50,regression,pChEMBL (-log10 M),4.0,10.3,0,6153,1,0.02,1,0.02
+CHEMBL4005_IC50,regression,pChEMBL (-log10 M),3.55,10.22,0,5155,1,0.02,1,0.02
+CHEMBL4296_IC50,regression,pChEMBL (-log10 M),4.05,10.76,0,5819,1,0.02,1,0.02
+CHEMBL4409_IC50,regression,pChEMBL (-log10 M),3.07,10.97,0,3568,1,0.03,1,0.03
+CHEMBL4822_IC50,regression,pChEMBL (-log10 M),2.54,10.96,0,6785,1,0.01,1,0.01
+CHEMBL5145_IC50,regression,pChEMBL (-log10 M),4.0,10.7,0,4025,1,0.02,2,0.05
+ames,classification,binary (0/1),0.0,1.0,0,7189,3927,54.63,3262,45.37
+bbb_martins,classification,binary (0/1),0.0,1.0,0,1947,1491,76.58,456,23.42
+bioavailability_ma,classification,binary (0/1),0.0,1.0,0,640,492,76.88,148,23.12
+caco2_wang,regression,log(cm/s),-7.76,-3.51,0,892,1,0.11,1,0.11
+clearance_hepatocyte_az,regression,uL/min/10^6 cells,3.0,150.0,0,1020,103,10.1,142,13.92
+clearance_microsome_az,regression,uL/min/mg,3.0,150.0,0,1102,84,7.62,287,26.04
+cyp2c9_substrate_carbonmangels,classification,binary (0/1),0.0,1.0,0,666,141,21.17,525,78.83
+cyp2c9_veith,classification,binary (0/1),0.0,1.0,0,12003,4026,33.54,7977,66.46
+cyp2d6_substrate_carbonmangels,classification,binary (0/1),0.0,1.0,0,663,190,28.66,473,71.34
+cyp2d6_veith,classification,binary (0/1),0.0,1.0,0,13039,2490,19.1,10549,80.9
+cyp3a4_substrate_carbonmangels,classification,binary (0/1),0.0,1.0,0,667,354,53.07,313,46.93
+cyp3a4_veith,classification,binary (0/1),0.0,1.0,0,12250,5102,41.65,7148,58.35
+dili,classification,binary (0/1),0.0,1.0,0,468,234,50.0,234,50.0
+half_life_obach,regression,hours,0.065,1200.0,0,664,1,0.15,1,0.15
+hia_hou,classification,binary (0/1),0.0,1.0,0,578,500,86.51,78,13.49
+ld50_zhu,regression,log(1/(mol/kg)),-0.343,10.207,0,7339,1,0.01,1,0.01
+lipophilicity_astrazeneca,regression,logD 7.4,-1.5,4.5,0,4199,4,0.1,1,0.02
+pgp_broccatelli,classification,binary (0/1),0.0,1.0,0,1212,647,53.38,565,46.62
+ppbr_az,regression,percent bound,11.18,99.95,0,1614,4,0.25,1,0.06
+solubility_aqsoldb,regression,log mol/L,-13.172,2.138,0,9394,1,0.01,1,0.01
+vdss_lombardo,regression,L/kg,0.01,700.0,0,1110,1,0.09,1,0.09

@@ -157,6 +157,8 @@ def main() -> int:
     ap.add_argument("--source", default="all", choices=["all", "chembl35", "tdc"])
     ap.add_argument("--jobs", type=int, default=8)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--only", default=None,
+                    help="comma-separated endpoint_ids, for targeted re-runs")
     a = ap.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)
@@ -164,6 +166,8 @@ def main() -> int:
 
     man = pd.read_csv(paths.RESULTS / "metrics" / "endpoint_manifest.csv")
     todo = man if a.source == "all" else man[man.source == a.source]
+    if a.only:
+        todo = todo[todo.endpoint_id.isin(a.only.split(","))]
     if not a.force:
         done = {p.stem for p in OUT.glob("*.parquet")}
         todo = todo[~todo.endpoint_id.isin(done)]

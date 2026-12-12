@@ -1,52 +1,52 @@
-endpoint_id,source,name,assay_type,task,n_pre_curation,year_min,year_max,n_years,family_l5,noise_sd,noise_n,noise_method,in_moleculeace,n_post_curation,pct_removed
-CHEMBL279_IC50,chembl35,Vascular endothelial growth factor receptor 2,IC50,regression,8305,1999.0,2024.0,25,Tyrosine protein kinase VEGFR family,0.329,143.0,chembl_replicates,False,8234,0.85
-CHEMBL203_IC50,chembl35,Epidermal growth factor receptor erbB1,IC50,regression,7438,1989.0,2024.0,35,Tyrosine protein kinase EGFR family,0.558,277.0,chembl_replicates,False,7372,0.89
-CHEMBL240_IC50,chembl35,HERG,IC50,regression,7353,2003.0,2024.0,22,Voltage-gated potassium channel,0.386,126.0,chembl_replicates,False,7300,0.72
-CHEMBL205_Ki,chembl35,Carbonic anhydrase II,Ki,regression,6929,1987.0,2024.0,31,Lyase,0.62,162.0,chembl_replicates,False,6854,1.08
-CHEMBL217_Ki,chembl35,Dopamine D2 receptor,Ki,regression,6903,1988.0,2024.0,36,Dopamine receptor,0.339,229.0,chembl_replicates,False,6821,1.19
-CHEMBL4822_IC50,chembl35,Beta-secretase 1,IC50,regression,6818,2002.0,2023.0,22,Aspartic protease A1A subfamily,0.396,322.0,chembl_replicates,False,6785,0.48
-CHEMBL261_Ki,chembl35,Carbonic anhydrase I,Ki,regression,6428,1999.0,2024.0,26,Lyase,0.476,118.0,chembl_replicates,False,6358,1.09
-CHEMBL325_IC50,chembl35,Histone deacetylase 1,IC50,regression,6166,2001.0,2024.0,24,HDAC class I,0.22,224.0,chembl_replicates,False,6153,0.21
-CHEMBL4296_IC50,chembl35,Sodium channel protein type IX alpha subunit,IC50,regression,5821,2005.0,2023.0,18,Voltage-gated sodium channel,0.438,130.0,chembl_replicates,False,5819,0.03
-CHEMBL220_IC50,chembl35,Acetylcholinesterase,IC50,regression,5299,1986.0,2024.0,38,Hydrolase,0.361,126.0,chembl_replicates,False,5202,1.83
-CHEMBL4005_IC50,chembl35,PI3-kinase p110-alpha subunit,IC50,regression,5158,2004.0,2024.0,21,Transferase,0.388,68.0,chembl_replicates,False,5155,0.06
-CHEMBL2971_IC50,chembl35,Tyrosine-protein kinase JAK2,IC50,regression,5132,2002.0,2024.0,21,Tyrosine protein kinase JakA family,1.016,72.0,chembl_replicates,False,5124,0.16
-CHEMBL234_Ki,chembl35,Dopamine D3 receptor,Ki,regression,4721,1993.0,2024.0,32,Dopamine receptor,0.318,182.0,chembl_replicates,True,4651,1.48
-CHEMBL251_Ki,chembl35,Adenosine A2a receptor,Ki,regression,4548,1989.0,2023.0,30,Adenosine receptor,0.301,112.0,chembl_replicates,False,4526,0.48
-CHEMBL214_Ki,chembl35,Serotonin 1a (5-HT1a) receptor,Ki,regression,4442,1989.0,2024.0,34,Serotonin receptor,0.283,87.0,chembl_replicates,True,4404,0.86
-CHEMBL1865_IC50,chembl35,Histone deacetylase 6,IC50,regression,4329,2003.0,2024.0,22,HDAC class IIb,0.389,135.0,chembl_replicates,False,4318,0.25
-CHEMBL233_Ki,chembl35,Mu opioid receptor,Ki,regression,4327,1989.0,2024.0,31,Opioid receptor,0.308,104.0,chembl_replicates,True,4248,1.83
-CHEMBL226_Ki,chembl35,Adenosine A1 receptor,Ki,regression,4185,1993.0,2023.0,29,Adenosine receptor,0.332,95.0,chembl_replicates,False,4169,0.38
-CHEMBL260_IC50,chembl35,MAP kinase p38 alpha,IC50,regression,4140,1998.0,2024.0,27,CMGC protein kinase MAPK family,0.418,94.0,chembl_replicates,False,4136,0.1
-CHEMBL2039_IC50,chembl35,Monoamine oxidase B,IC50,regression,4061,1996.0,2024.0,22,Oxidoreductase,0.472,112.0,chembl_replicates,False,4042,0.47
-CHEMBL5145_IC50,chembl35,Serine/threonine-protein kinase B-raf,IC50,regression,4032,2006.0,2024.0,19,TKL protein kinase RAF family,0.406,112.0,chembl_replicates,False,4025,0.17
-CHEMBL2842_IC50,chembl35,Serine/threonine-protein kinase mTOR,IC50,regression,3995,2000.0,2024.0,21,Atypical protein kinase PIKK family,0.156,69.0,chembl_replicates,False,3995,0.0
-CHEMBL230_IC50,chembl35,Cyclooxygenase-2,IC50,regression,3987,1994.0,2024.0,31,Oxidoreductase,0.486,116.0,chembl_replicates,False,3966,0.53
-CHEMBL2835_IC50,chembl35,Tyrosine-protein kinase JAK1,IC50,regression,3951,2000.0,2024.0,20,Tyrosine protein kinase JakA family,0.629,34.0,chembl_replicates,False,3945,0.15
-CHEMBL253_Ki,chembl35,Cannabinoid CB2 receptor,Ki,regression,3879,1996.0,2024.0,28,Cannabinoid receptor,0.305,74.0,chembl_replicates,False,3858,0.54
-CHEMBL224_Ki,chembl35,Serotonin 2a (5-HT2a) receptor,Ki,regression,3821,1994.0,2024.0,31,Serotonin receptor,0.371,63.0,chembl_replicates,False,3809,0.31
-CHEMBL284_IC50,chembl35,Dipeptidyl peptidase IV,IC50,regression,3717,1996.0,2023.0,26,Serine protease S9B subfamily,0.293,70.0,chembl_replicates,False,3677,1.08
-CHEMBL237_Ki,chembl35,Kappa opioid receptor,Ki,regression,3649,1989.0,2024.0,31,Opioid receptor,0.34,82.0,chembl_replicates,True,3564,2.33
-CHEMBL244_Ki,chembl35,Coagulation factor X,Ki,regression,3614,1995.0,2023.0,27,Serine protease S1A subfamily,0.071,72.0,chembl_replicates,True,3587,0.75
-CHEMBL4409_IC50,chembl35,Phosphodiesterase 10A,IC50,regression,3575,2005.0,2023.0,17,Phosphodiesterase 10A,0.127,40.0,chembl_replicates,False,3568,0.2
-ames,tdc,ames,,classification,7278,,,0,,,,literature_pending,False,7189,1.22
-bbb_martins,tdc,bbb_martins,,classification,2030,,,0,,,,literature_pending,False,1949,3.99
-bioavailability_ma,tdc,bioavailability_ma,,classification,640,,,0,,,,literature_pending,False,640,0.0
-caco2_wang,tdc,caco2_wang,,regression,910,,,0,,,,literature_pending,False,892,1.98
-clearance_hepatocyte_az,tdc,clearance_hepatocyte_az,,regression,1213,,,0,,,,literature_pending,False,1020,15.91
-clearance_microsome_az,tdc,clearance_microsome_az,,regression,1102,,,0,,,,literature_pending,False,1102,0.0
-cyp2c9_substrate_carbonmangels,tdc,cyp2c9_substrate_carbonmangels,,classification,669,,,0,,,,literature_pending,False,666,0.45
-cyp2c9_veith,tdc,cyp2c9_veith,,classification,12092,,,0,,,,literature_pending,False,12054,0.31
-cyp2d6_substrate_carbonmangels,tdc,cyp2d6_substrate_carbonmangels,,classification,667,,,0,,,,literature_pending,False,663,0.6
-cyp2d6_veith,tdc,cyp2d6_veith,,classification,13130,,,0,,,,literature_pending,False,13088,0.32
-cyp3a4_substrate_carbonmangels,tdc,cyp3a4_substrate_carbonmangels,,classification,670,,,0,,,,literature_pending,False,667,0.45
-cyp3a4_veith,tdc,cyp3a4_veith,,classification,12328,,,0,,,,literature_pending,False,12300,0.23
-dili,tdc,dili,,classification,475,,,0,,,,literature_pending,False,475,0.0
-half_life_obach,tdc,half_life_obach,,regression,667,,,0,,,,literature_pending,False,665,0.3
-hia_hou,tdc,hia_hou,,classification,578,,,0,,,,literature_pending,False,578,0.0
-ld50_zhu,tdc,ld50_zhu,,regression,7385,,,0,,,,literature_pending,False,7339,0.62
-lipophilicity_astrazeneca,tdc,lipophilicity_astrazeneca,,regression,4200,,,0,,,,literature_pending,False,4199,0.02
-pgp_broccatelli,tdc,pgp_broccatelli,,classification,1218,,,0,,,,literature_pending,False,1212,0.49
-ppbr_az,tdc,ppbr_az,,regression,1614,,,0,,,,literature_pending,False,1614,0.0
-solubility_aqsoldb,tdc,solubility_aqsoldb,,regression,9982,,,0,,,,literature_pending,False,9791,1.91
-vdss_lombardo,tdc,vdss_lombardo,,regression,1130,,,0,,,,literature_pending,False,1110,1.77
+endpoint_id,source,name,assay_type,task,n_pre_curation,year_min,year_max,n_years,family_l5,noise_sd,noise_n,noise_method,in_moleculeace,n_post_curation,pct_removed,units,label_min,label_max
+CHEMBL279_IC50,chembl35,Vascular endothelial growth factor receptor 2,IC50,regression,8305,1999.0,2024.0,25,Tyrosine protein kinase VEGFR family,0.329,143.0,chembl_replicates,False,8234,0.85,pChEMBL (-log10 M),4.0,10.64
+CHEMBL203_IC50,chembl35,Epidermal growth factor receptor erbB1,IC50,regression,7438,1989.0,2024.0,35,Tyrosine protein kinase EGFR family,0.558,277.0,chembl_replicates,False,7372,0.89,pChEMBL (-log10 M),4.0,11.0
+CHEMBL240_IC50,chembl35,HERG,IC50,regression,7353,2003.0,2024.0,22,Voltage-gated potassium channel,0.386,126.0,chembl_replicates,False,7300,0.72,pChEMBL (-log10 M),4.0,9.85
+CHEMBL205_Ki,chembl35,Carbonic anhydrase II,Ki,regression,6929,1987.0,2024.0,31,Lyase,0.62,162.0,chembl_replicates,False,6854,1.08,pChEMBL (-log10 M),4.0,11.0
+CHEMBL217_Ki,chembl35,Dopamine D2 receptor,Ki,regression,6903,1988.0,2024.0,36,Dopamine receptor,0.339,229.0,chembl_replicates,False,6821,1.19,pChEMBL (-log10 M),4.06,10.57
+CHEMBL4822_IC50,chembl35,Beta-secretase 1,IC50,regression,6818,2002.0,2023.0,22,Aspartic protease A1A subfamily,0.396,322.0,chembl_replicates,False,6785,0.48,pChEMBL (-log10 M),2.54,10.96
+CHEMBL261_Ki,chembl35,Carbonic anhydrase I,Ki,regression,6428,1999.0,2024.0,26,Lyase,0.476,118.0,chembl_replicates,False,6358,1.09,pChEMBL (-log10 M),4.0,11.0
+CHEMBL325_IC50,chembl35,Histone deacetylase 1,IC50,regression,6166,2001.0,2024.0,24,HDAC class I,0.22,224.0,chembl_replicates,False,6153,0.21,pChEMBL (-log10 M),4.0,10.3
+CHEMBL4296_IC50,chembl35,Sodium channel protein type IX alpha subunit,IC50,regression,5821,2005.0,2023.0,18,Voltage-gated sodium channel,0.438,130.0,chembl_replicates,False,5819,0.03,pChEMBL (-log10 M),4.05,10.76
+CHEMBL220_IC50,chembl35,Acetylcholinesterase,IC50,regression,5299,1986.0,2024.0,38,Hydrolase,0.361,126.0,chembl_replicates,False,5202,1.83,pChEMBL (-log10 M),4.0,10.96
+CHEMBL4005_IC50,chembl35,PI3-kinase p110-alpha subunit,IC50,regression,5158,2004.0,2024.0,21,Transferase,0.388,68.0,chembl_replicates,False,5155,0.06,pChEMBL (-log10 M),3.55,10.22
+CHEMBL2971_IC50,chembl35,Tyrosine-protein kinase JAK2,IC50,regression,5132,2002.0,2024.0,21,Tyrosine protein kinase JakA family,1.016,72.0,chembl_replicates,False,5124,0.16,pChEMBL (-log10 M),3.84,10.97
+CHEMBL234_Ki,chembl35,Dopamine D3 receptor,Ki,regression,4721,1993.0,2024.0,32,Dopamine receptor,0.318,182.0,chembl_replicates,True,4651,1.48,pChEMBL (-log10 M),4.07,10.7
+CHEMBL251_Ki,chembl35,Adenosine A2a receptor,Ki,regression,4548,1989.0,2023.0,30,Adenosine receptor,0.301,112.0,chembl_replicates,False,4526,0.48,pChEMBL (-log10 M),4.0,11.0
+CHEMBL214_Ki,chembl35,Serotonin 1a (5-HT1a) receptor,Ki,regression,4442,1989.0,2024.0,34,Serotonin receptor,0.283,87.0,chembl_replicates,True,4404,0.86,pChEMBL (-log10 M),4.06,10.89
+CHEMBL1865_IC50,chembl35,Histone deacetylase 6,IC50,regression,4329,2003.0,2024.0,22,HDAC class IIb,0.389,135.0,chembl_replicates,False,4318,0.25,pChEMBL (-log10 M),4.0,10.0
+CHEMBL233_Ki,chembl35,Mu opioid receptor,Ki,regression,4327,1989.0,2024.0,31,Opioid receptor,0.308,104.0,chembl_replicates,True,4248,1.83,pChEMBL (-log10 M),4.11,11.0
+CHEMBL226_Ki,chembl35,Adenosine A1 receptor,Ki,regression,4185,1993.0,2023.0,29,Adenosine receptor,0.332,95.0,chembl_replicates,False,4169,0.38,pChEMBL (-log10 M),4.12,10.52
+CHEMBL260_IC50,chembl35,MAP kinase p38 alpha,IC50,regression,4140,1998.0,2024.0,27,CMGC protein kinase MAPK family,0.418,94.0,chembl_replicates,False,4136,0.1,pChEMBL (-log10 M),4.0,10.52
+CHEMBL2039_IC50,chembl35,Monoamine oxidase B,IC50,regression,4061,1996.0,2024.0,22,Oxidoreductase,0.472,112.0,chembl_replicates,False,4042,0.47,pChEMBL (-log10 M),3.4,10.85
+CHEMBL5145_IC50,chembl35,Serine/threonine-protein kinase B-raf,IC50,regression,4032,2006.0,2024.0,19,TKL protein kinase RAF family,0.406,112.0,chembl_replicates,False,4025,0.17,pChEMBL (-log10 M),4.0,10.7
+CHEMBL2842_IC50,chembl35,Serine/threonine-protein kinase mTOR,IC50,regression,3995,2000.0,2024.0,21,Atypical protein kinase PIKK family,0.156,69.0,chembl_replicates,False,3995,0.0,pChEMBL (-log10 M),4.0,10.15
+CHEMBL230_IC50,chembl35,Cyclooxygenase-2,IC50,regression,3987,1994.0,2024.0,31,Oxidoreductase,0.486,116.0,chembl_replicates,False,3966,0.53,pChEMBL (-log10 M),4.0,10.7
+CHEMBL2835_IC50,chembl35,Tyrosine-protein kinase JAK1,IC50,regression,3951,2000.0,2024.0,20,Tyrosine protein kinase JakA family,0.629,34.0,chembl_replicates,False,3945,0.15,pChEMBL (-log10 M),4.1,11.0
+CHEMBL253_Ki,chembl35,Cannabinoid CB2 receptor,Ki,regression,3879,1996.0,2024.0,28,Cannabinoid receptor,0.305,74.0,chembl_replicates,False,3858,0.54,pChEMBL (-log10 M),4.02,10.85
+CHEMBL224_Ki,chembl35,Serotonin 2a (5-HT2a) receptor,Ki,regression,3821,1994.0,2024.0,31,Serotonin receptor,0.371,63.0,chembl_replicates,False,3809,0.31,pChEMBL (-log10 M),4.0,11.0
+CHEMBL284_IC50,chembl35,Dipeptidyl peptidase IV,IC50,regression,3717,1996.0,2023.0,26,Serine protease S9B subfamily,0.293,70.0,chembl_replicates,False,3677,1.08,pChEMBL (-log10 M),4.0,10.1
+CHEMBL237_Ki,chembl35,Kappa opioid receptor,Ki,regression,3649,1989.0,2024.0,31,Opioid receptor,0.34,82.0,chembl_replicates,True,3564,2.33,pChEMBL (-log10 M),4.01,10.85
+CHEMBL244_Ki,chembl35,Coagulation factor X,Ki,regression,3614,1995.0,2023.0,27,Serine protease S1A subfamily,0.071,72.0,chembl_replicates,True,3587,0.75,pChEMBL (-log10 M),4.0,11.0
+CHEMBL4409_IC50,chembl35,Phosphodiesterase 10A,IC50,regression,3575,2005.0,2023.0,17,Phosphodiesterase 10A,0.127,40.0,chembl_replicates,False,3568,0.2,pChEMBL (-log10 M),3.07,10.97
+ames,tdc,ames,,classification,7278,,,0,,,,literature_pending,False,7189,1.22,binary (0/1),0.0,1.0
+bbb_martins,tdc,bbb_martins,,classification,2030,,,0,,,,literature_pending,False,1949,3.99,binary (0/1),0.0,1.0
+bioavailability_ma,tdc,bioavailability_ma,,classification,640,,,0,,,,literature_pending,False,640,0.0,binary (0/1),0.0,1.0
+caco2_wang,tdc,caco2_wang,,regression,910,,,0,,,,literature_pending,False,892,1.98,log(cm/s),-7.76,-3.51
+clearance_hepatocyte_az,tdc,clearance_hepatocyte_az,,regression,1213,,,0,,,,literature_pending,False,1020,15.91,uL/min/10^6 cells,3.0,150.0
+clearance_microsome_az,tdc,clearance_microsome_az,,regression,1102,,,0,,,,literature_pending,False,1102,0.0,uL/min/mg,3.0,150.0
+cyp2c9_substrate_carbonmangels,tdc,cyp2c9_substrate_carbonmangels,,classification,669,,,0,,,,literature_pending,False,666,0.45,binary (0/1),0.0,1.0
+cyp2c9_veith,tdc,cyp2c9_veith,,classification,12092,,,0,,,,literature_pending,False,12054,0.31,binary (0/1),0.0,1.0
+cyp2d6_substrate_carbonmangels,tdc,cyp2d6_substrate_carbonmangels,,classification,667,,,0,,,,literature_pending,False,663,0.6,binary (0/1),0.0,1.0
+cyp2d6_veith,tdc,cyp2d6_veith,,classification,13130,,,0,,,,literature_pending,False,13088,0.32,binary (0/1),0.0,1.0
+cyp3a4_substrate_carbonmangels,tdc,cyp3a4_substrate_carbonmangels,,classification,670,,,0,,,,literature_pending,False,667,0.45,binary (0/1),0.0,1.0
+cyp3a4_veith,tdc,cyp3a4_veith,,classification,12328,,,0,,,,literature_pending,False,12300,0.23,binary (0/1),0.0,1.0
+dili,tdc,dili,,classification,475,,,0,,,,literature_pending,False,475,0.0,binary (0/1),0.0,1.0
+half_life_obach,tdc,half_life_obach,,regression,667,,,0,,,,literature_pending,False,665,0.3,hours,0.065,1200.0
+hia_hou,tdc,hia_hou,,classification,578,,,0,,,,literature_pending,False,578,0.0,binary (0/1),0.0,1.0
+ld50_zhu,tdc,ld50_zhu,,regression,7385,,,0,,,,literature_pending,False,7339,0.62,log(1/(mol/kg)),-0.343,10.207
+lipophilicity_astrazeneca,tdc,lipophilicity_astrazeneca,,regression,4200,,,0,,,,literature_pending,False,4199,0.02,logD 7.4,-1.5,4.5
+pgp_broccatelli,tdc,pgp_broccatelli,,classification,1218,,,0,,,,literature_pending,False,1212,0.49,binary (0/1),0.0,1.0
+ppbr_az,tdc,ppbr_az,,regression,1614,,,0,,,,literature_pending,False,1614,0.0,percent bound,11.18,99.95
+solubility_aqsoldb,tdc,solubility_aqsoldb,,regression,9982,,,0,,,,literature_pending,False,9791,1.91,log mol/L,-13.172,2.138
+vdss_lombardo,tdc,vdss_lombardo,,regression,1130,,,0,,,,literature_pending,False,1110,1.77,L/kg,0.01,700.0

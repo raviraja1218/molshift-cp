@@ -9,10 +9,10 @@ CHEMBL1865_IC50,7_inchikey_dedup,aggregate,4321,4318,0,3,"3 merged, 0 label conf
 CHEMBL2039_IC50,1_raw_activity_records,filter,4483,4483,0,0,4061 compounds
 CHEMBL2039_IC50,2_aggregate_records,aggregate,4483,4061,0,422,median pChEMBL per compound
 CHEMBL2039_IC50,3_rdkit_parse,filter,4061,4061,0,0,SMILES -> mol
-CHEMBL2039_IC50,4_standardise,filter,4061,4061,0,0,csp + tautomer canonicalisation
-CHEMBL2039_IC50,5_stereo_preserved,filter,4061,4061,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 47 lost double-bond stereo (benign, bond order changed)"
-CHEMBL2039_IC50,6_fragment_check,filter,4061,4061,0,0,1 still multi-fragment
-CHEMBL2039_IC50,7_inchikey_dedup,aggregate,4061,4042,0,19,"19 merged, 0 label conflicts"
+CHEMBL2039_IC50,4_standardise,filter,4061,4060,1,0,csp + tautomer canonicalisation
+CHEMBL2039_IC50,5_stereo_preserved,filter,4060,4060,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 47 lost double-bond stereo (benign, bond order changed)"
+CHEMBL2039_IC50,6_fragment_check,filter,4060,4060,0,0,0 still multi-fragment
+CHEMBL2039_IC50,7_inchikey_dedup,aggregate,4060,4041,0,19,"19 merged, 0 label conflicts"
 CHEMBL203_IC50,1_raw_activity_records,filter,11016,11016,0,0,7423 compounds
 CHEMBL203_IC50,2_aggregate_records,aggregate,11016,7423,0,3593,median pChEMBL per compound
 CHEMBL203_IC50,3_rdkit_parse,filter,7423,7423,0,0,SMILES -> mol
@@ -23,17 +23,17 @@ CHEMBL203_IC50,7_inchikey_dedup,aggregate,7423,7372,0,51,"51 merged, 0 label con
 CHEMBL205_Ki,1_raw_activity_records,filter,7241,7241,0,0,6900 compounds
 CHEMBL205_Ki,2_aggregate_records,aggregate,7241,6900,0,341,median pChEMBL per compound
 CHEMBL205_Ki,3_rdkit_parse,filter,6900,6900,0,0,SMILES -> mol
-CHEMBL205_Ki,4_standardise,filter,6900,6900,0,0,csp + tautomer canonicalisation
-CHEMBL205_Ki,5_stereo_preserved,filter,6900,6900,0,0,"0 lost tetrahedral stereo; 20 tautomer steps skipped to protect it; 249 lost double-bond stereo (benign, bond order changed)"
-CHEMBL205_Ki,6_fragment_check,filter,6900,6900,0,0,194 still multi-fragment
-CHEMBL205_Ki,7_inchikey_dedup,aggregate,6900,6854,0,46,"46 merged, 0 label conflicts"
+CHEMBL205_Ki,4_standardise,filter,6900,6899,1,0,csp + tautomer canonicalisation
+CHEMBL205_Ki,5_stereo_preserved,filter,6899,6899,0,0,"0 lost tetrahedral stereo; 20 tautomer steps skipped to protect it; 249 lost double-bond stereo (benign, bond order changed)"
+CHEMBL205_Ki,6_fragment_check,filter,6899,6899,0,0,0 still multi-fragment
+CHEMBL205_Ki,7_inchikey_dedup,aggregate,6899,6853,0,46,"46 merged, 0 label conflicts"
 CHEMBL214_Ki,1_raw_activity_records,filter,4854,4854,0,0,4433 compounds
 CHEMBL214_Ki,2_aggregate_records,aggregate,4854,4433,0,421,median pChEMBL per compound
 CHEMBL214_Ki,3_rdkit_parse,filter,4433,4433,0,0,SMILES -> mol
 CHEMBL214_Ki,4_standardise,filter,4433,4433,0,0,csp + tautomer canonicalisation
 CHEMBL214_Ki,5_stereo_preserved,filter,4433,4433,0,0,"0 lost tetrahedral stereo; 27 tautomer steps skipped to protect it; 17 lost double-bond stereo (benign, bond order changed)"
-CHEMBL214_Ki,6_fragment_check,filter,4433,4433,0,0,1 still multi-fragment
-CHEMBL214_Ki,7_inchikey_dedup,aggregate,4433,4404,0,29,"29 merged, 0 label conflicts"
+CHEMBL214_Ki,6_fragment_check,filter,4433,4433,0,0,0 still multi-fragment
+CHEMBL214_Ki,7_inchikey_dedup,aggregate,4433,4403,0,30,"30 merged, 0 label conflicts"
 CHEMBL217_Ki,1_raw_activity_records,filter,8772,8772,0,0,6862 compounds
 CHEMBL217_Ki,2_aggregate_records,aggregate,8772,6862,0,1910,median pChEMBL per compound
 CHEMBL217_Ki,3_rdkit_parse,filter,6862,6862,0,0,SMILES -> mol
@@ -44,10 +44,10 @@ CHEMBL217_Ki,7_inchikey_dedup,aggregate,6862,6821,0,41,"41 merged, 0 label confl
 CHEMBL220_IC50,1_raw_activity_records,filter,6010,6010,0,0,5298 compounds
 CHEMBL220_IC50,2_aggregate_records,aggregate,6010,5298,0,712,median pChEMBL per compound
 CHEMBL220_IC50,3_rdkit_parse,filter,5298,5298,0,0,SMILES -> mol
-CHEMBL220_IC50,4_standardise,filter,5298,5298,0,0,csp + tautomer canonicalisation
-CHEMBL220_IC50,5_stereo_preserved,filter,5298,5298,0,0,"0 lost tetrahedral stereo; 5 tautomer steps skipped to protect it; 33 lost double-bond stereo (benign, bond order changed)"
-CHEMBL220_IC50,6_fragment_check,filter,5298,5298,0,0,1 still multi-fragment
-CHEMBL220_IC50,7_inchikey_dedup,aggregate,5298,5202,0,96,"96 merged, 0 label conflicts"
+CHEMBL220_IC50,4_standardise,filter,5298,5297,1,0,csp + tautomer canonicalisation
+CHEMBL220_IC50,5_stereo_preserved,filter,5297,5297,0,0,"0 lost tetrahedral stereo; 5 tautomer steps skipped to protect it; 33 lost double-bond stereo (benign, bond order changed)"
+CHEMBL220_IC50,6_fragment_check,filter,5297,5297,0,0,0 still multi-fragment
+CHEMBL220_IC50,7_inchikey_dedup,aggregate,5297,5201,0,96,"96 merged, 0 label conflicts"
 CHEMBL224_Ki,1_raw_activity_records,filter,4247,4247,0,0,3818 compounds
 CHEMBL224_Ki,2_aggregate_records,aggregate,4247,3818,0,429,median pChEMBL per compound
 CHEMBL224_Ki,3_rdkit_parse,filter,3818,3818,0,0,SMILES -> mol
@@ -128,10 +128,10 @@ CHEMBL260_IC50,7_inchikey_dedup,aggregate,4140,4136,0,4,"4 merged, 0 label confl
 CHEMBL261_Ki,1_raw_activity_records,filter,6606,6606,0,0,6398 compounds
 CHEMBL261_Ki,2_aggregate_records,aggregate,6606,6398,0,208,median pChEMBL per compound
 CHEMBL261_Ki,3_rdkit_parse,filter,6398,6398,0,0,SMILES -> mol
-CHEMBL261_Ki,4_standardise,filter,6398,6398,0,0,csp + tautomer canonicalisation
-CHEMBL261_Ki,5_stereo_preserved,filter,6398,6398,0,0,"0 lost tetrahedral stereo; 19 tautomer steps skipped to protect it; 233 lost double-bond stereo (benign, bond order changed)"
-CHEMBL261_Ki,6_fragment_check,filter,6398,6398,0,0,181 still multi-fragment
-CHEMBL261_Ki,7_inchikey_dedup,aggregate,6398,6358,0,40,"40 merged, 0 label conflicts"
+CHEMBL261_Ki,4_standardise,filter,6398,6397,1,0,csp + tautomer canonicalisation
+CHEMBL261_Ki,5_stereo_preserved,filter,6397,6397,0,0,"0 lost tetrahedral stereo; 19 tautomer steps skipped to protect it; 233 lost double-bond stereo (benign, bond order changed)"
+CHEMBL261_Ki,6_fragment_check,filter,6397,6397,0,0,0 still multi-fragment
+CHEMBL261_Ki,7_inchikey_dedup,aggregate,6397,6357,0,40,"40 merged, 0 label conflicts"
 CHEMBL279_IC50,1_raw_activity_records,filter,10042,10042,0,0,8305 compounds
 CHEMBL279_IC50,2_aggregate_records,aggregate,10042,8305,0,1737,median pChEMBL per compound
 CHEMBL279_IC50,3_rdkit_parse,filter,8305,8305,0,0,SMILES -> mol
@@ -149,10 +149,10 @@ CHEMBL2835_IC50,7_inchikey_dedup,aggregate,3950,3945,0,5,"5 merged, 0 label conf
 CHEMBL2842_IC50,1_raw_activity_records,filter,4314,4314,0,0,3995 compounds
 CHEMBL2842_IC50,2_aggregate_records,aggregate,4314,3995,0,319,median pChEMBL per compound
 CHEMBL2842_IC50,3_rdkit_parse,filter,3995,3995,0,0,SMILES -> mol
-CHEMBL2842_IC50,4_standardise,filter,3995,3995,0,0,csp + tautomer canonicalisation
-CHEMBL2842_IC50,5_stereo_preserved,filter,3995,3995,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 34 lost double-bond stereo (benign, bond order changed)"
-CHEMBL2842_IC50,6_fragment_check,filter,3995,3995,0,0,2 still multi-fragment
-CHEMBL2842_IC50,7_inchikey_dedup,aggregate,3995,3995,0,0,"0 merged, 0 label conflicts"
+CHEMBL2842_IC50,4_standardise,filter,3995,3993,2,0,csp + tautomer canonicalisation
+CHEMBL2842_IC50,5_stereo_preserved,filter,3993,3993,0,0,"0 lost tetrahedral stereo; 0 tautomer steps skipped to protect it; 34 lost double-bond stereo (benign, bond order changed)"
+CHEMBL2842_IC50,6_fragment_check,filter,3993,3993,0,0,0 still multi-fragment
+CHEMBL2842_IC50,7_inchikey_dedup,aggregate,3993,3993,0,0,"0 merged, 0 label conflicts"
 CHEMBL284_IC50,1_raw_activity_records,filter,4058,4058,0,0,3708 compounds
 CHEMBL284_IC50,2_aggregate_records,aggregate,4058,3708,0,350,median pChEMBL per compound
 CHEMBL284_IC50,3_rdkit_parse,filter,3708,3708,0,0,SMILES -> mol
@@ -172,7 +172,7 @@ CHEMBL325_IC50,2_aggregate_records,aggregate,6901,6156,0,745,median pChEMBL per 
 CHEMBL325_IC50,3_rdkit_parse,filter,6156,6156,0,0,SMILES -> mol
 CHEMBL325_IC50,4_standardise,filter,6156,6156,0,0,csp + tautomer canonicalisation
 CHEMBL325_IC50,5_stereo_preserved,filter,6156,6156,0,0,"0 lost tetrahedral stereo; 6 tautomer steps skipped to protect it; 41 lost double-bond stereo (benign, bond order changed)"
-CHEMBL325_IC50,6_fragment_check,filter,6156,6156,0,0,1 still multi-fragment
+CHEMBL325_IC50,6_fragment_check,filter,6156,6156,0,0,0 still multi-fragment
 CHEMBL325_IC50,7_inchikey_dedup,aggregate,6156,6153,0,3,"3 merged, 0 label conflicts"
 CHEMBL4005_IC50,1_raw_activity_records,filter,5648,5648,0,0,5158 compounds
 CHEMBL4005_IC50,2_aggregate_records,aggregate,5648,5158,0,490,median pChEMBL per compound
@@ -216,9 +216,9 @@ ames,4_stereo_preserved,filter,7278,7278,0,0,0 lost tetrahedral stereo; 15 tauto
 ames,5_inchikey_dedup,aggregate,7278,7189,0,89,"89 merged, 4 label conflicts"
 bbb_martins,1_raw_records,filter,2030,2030,0,0,TDC export
 bbb_martins,2_rdkit_parse,filter,2030,2030,0,0,SMILES -> mol
-bbb_martins,3_standardise,filter,2030,2030,0,0,csp + tautomer canonicalisation
-bbb_martins,4_stereo_preserved,filter,2030,2030,0,0,0 lost tetrahedral stereo; 7 tautomer steps skipped
-bbb_martins,5_inchikey_dedup,aggregate,2030,1949,0,81,"81 merged, 12 label conflicts"
+bbb_martins,3_standardise,filter,2030,2028,2,0,csp + tautomer canonicalisation
+bbb_martins,4_stereo_preserved,filter,2028,2028,0,0,0 lost tetrahedral stereo; 7 tautomer steps skipped
+bbb_martins,5_inchikey_dedup,aggregate,2028,1947,0,81,"81 merged, 12 label conflicts"
 bioavailability_ma,1_raw_records,filter,640,640,0,0,TDC export
 bioavailability_ma,2_rdkit_parse,filter,640,640,0,0,SMILES -> mol
 bioavailability_ma,3_standardise,filter,640,640,0,0,csp + tautomer canonicalisation
@@ -246,9 +246,9 @@ cyp2c9_substrate_carbonmangels,4_stereo_preserved,filter,669,669,0,0,0 lost tetr
 cyp2c9_substrate_carbonmangels,5_inchikey_dedup,aggregate,669,666,0,3,"3 merged, 0 label conflicts"
 cyp2c9_veith,1_raw_records,filter,12092,12092,0,0,TDC export
 cyp2c9_veith,2_rdkit_parse,filter,12092,12092,0,0,SMILES -> mol
-cyp2c9_veith,3_standardise,filter,12092,12092,0,0,csp + tautomer canonicalisation
-cyp2c9_veith,4_stereo_preserved,filter,12092,12092,0,0,0 lost tetrahedral stereo; 243 tautomer steps skipped
-cyp2c9_veith,5_inchikey_dedup,aggregate,12092,12054,0,38,"38 merged, 3 label conflicts"
+cyp2c9_veith,3_standardise,filter,12092,12043,49,0,csp + tautomer canonicalisation
+cyp2c9_veith,4_stereo_preserved,filter,12043,12043,0,0,0 lost tetrahedral stereo; 243 tautomer steps skipped
+cyp2c9_veith,5_inchikey_dedup,aggregate,12043,12003,0,40,"40 merged, 3 label conflicts"
 cyp2d6_substrate_carbonmangels,1_raw_records,filter,667,667,0,0,TDC export
 cyp2d6_substrate_carbonmangels,2_rdkit_parse,filter,667,667,0,0,SMILES -> mol
 cyp2d6_substrate_carbonmangels,3_standardise,filter,667,667,0,0,csp + tautomer canonicalisation
@@ -256,9 +256,9 @@ cyp2d6_substrate_carbonmangels,4_stereo_preserved,filter,667,667,0,0,0 lost tetr
 cyp2d6_substrate_carbonmangels,5_inchikey_dedup,aggregate,667,663,0,4,"4 merged, 1 label conflicts"
 cyp2d6_veith,1_raw_records,filter,13130,13130,0,0,TDC export
 cyp2d6_veith,2_rdkit_parse,filter,13130,13130,0,0,SMILES -> mol
-cyp2d6_veith,3_standardise,filter,13130,13130,0,0,csp + tautomer canonicalisation
-cyp2d6_veith,4_stereo_preserved,filter,13130,13130,0,0,0 lost tetrahedral stereo; 217 tautomer steps skipped
-cyp2d6_veith,5_inchikey_dedup,aggregate,13130,13088,0,42,"42 merged, 5 label conflicts"
+cyp2d6_veith,3_standardise,filter,13130,13083,47,0,csp + tautomer canonicalisation
+cyp2d6_veith,4_stereo_preserved,filter,13083,13083,0,0,0 lost tetrahedral stereo; 217 tautomer steps skipped
+cyp2d6_veith,5_inchikey_dedup,aggregate,13083,13039,0,44,"44 merged, 5 label conflicts"
 cyp3a4_substrate_carbonmangels,1_raw_records,filter,670,670,0,0,TDC export
 cyp3a4_substrate_carbonmangels,2_rdkit_parse,filter,670,670,0,0,SMILES -> mol
 cyp3a4_substrate_carbonmangels,3_standardise,filter,670,670,0,0,csp + tautomer canonicalisation
@@ -266,19 +266,19 @@ cyp3a4_substrate_carbonmangels,4_stereo_preserved,filter,670,670,0,0,0 lost tetr
 cyp3a4_substrate_carbonmangels,5_inchikey_dedup,aggregate,670,667,0,3,"3 merged, 0 label conflicts"
 cyp3a4_veith,1_raw_records,filter,12328,12328,0,0,TDC export
 cyp3a4_veith,2_rdkit_parse,filter,12328,12328,0,0,SMILES -> mol
-cyp3a4_veith,3_standardise,filter,12328,12328,0,0,csp + tautomer canonicalisation
-cyp3a4_veith,4_stereo_preserved,filter,12328,12328,0,0,0 lost tetrahedral stereo; 193 tautomer steps skipped
-cyp3a4_veith,5_inchikey_dedup,aggregate,12328,12300,0,28,"28 merged, 1 label conflicts"
+cyp3a4_veith,3_standardise,filter,12328,12280,48,0,csp + tautomer canonicalisation
+cyp3a4_veith,4_stereo_preserved,filter,12280,12280,0,0,0 lost tetrahedral stereo; 193 tautomer steps skipped
+cyp3a4_veith,5_inchikey_dedup,aggregate,12280,12250,0,30,"30 merged, 1 label conflicts"
 dili,1_raw_records,filter,475,475,0,0,TDC export
 dili,2_rdkit_parse,filter,475,475,0,0,SMILES -> mol
-dili,3_standardise,filter,475,475,0,0,csp + tautomer canonicalisation
-dili,4_stereo_preserved,filter,475,475,0,0,0 lost tetrahedral stereo; 0 tautomer steps skipped
-dili,5_inchikey_dedup,aggregate,475,475,0,0,"0 merged, 0 label conflicts"
+dili,3_standardise,filter,475,468,7,0,csp + tautomer canonicalisation
+dili,4_stereo_preserved,filter,468,468,0,0,0 lost tetrahedral stereo; 0 tautomer steps skipped
+dili,5_inchikey_dedup,aggregate,468,468,0,0,"0 merged, 0 label conflicts"
 half_life_obach,1_raw_records,filter,667,667,0,0,TDC export
 half_life_obach,2_rdkit_parse,filter,667,667,0,0,SMILES -> mol
-half_life_obach,3_standardise,filter,667,667,0,0,csp + tautomer canonicalisation
-half_life_obach,4_stereo_preserved,filter,667,667,0,0,0 lost tetrahedral stereo; 2 tautomer steps skipped
-half_life_obach,5_inchikey_dedup,aggregate,667,665,0,2,"2 merged, 0 label conflicts"
+half_life_obach,3_standardise,filter,667,666,1,0,csp + tautomer canonicalisation
+half_life_obach,4_stereo_preserved,filter,666,666,0,0,0 lost tetrahedral stereo; 2 tautomer steps skipped
+half_life_obach,5_inchikey_dedup,aggregate,666,664,0,2,"2 merged, 0 label conflicts"
 hia_hou,1_raw_records,filter,578,578,0,0,TDC export
 hia_hou,2_rdkit_parse,filter,578,578,0,0,SMILES -> mol
 hia_hou,3_standardise,filter,578,578,0,0,csp + tautomer canonicalisation
@@ -306,9 +306,9 @@ ppbr_az,4_stereo_preserved,filter,1614,1614,0,0,0 lost tetrahedral stereo; 5 tau
 ppbr_az,5_inchikey_dedup,aggregate,1614,1614,0,0,"0 merged, 0 label conflicts"
 solubility_aqsoldb,1_raw_records,filter,9982,9982,0,0,TDC export
 solubility_aqsoldb,2_rdkit_parse,filter,9982,9980,2,0,SMILES -> mol
-solubility_aqsoldb,3_standardise,filter,9980,9980,0,0,csp + tautomer canonicalisation
-solubility_aqsoldb,4_stereo_preserved,filter,9980,9980,0,0,0 lost tetrahedral stereo; 4 tautomer steps skipped
-solubility_aqsoldb,5_inchikey_dedup,aggregate,9980,9791,0,189,"189 merged, 0 label conflicts"
+solubility_aqsoldb,3_standardise,filter,9980,9679,301,0,csp + tautomer canonicalisation
+solubility_aqsoldb,4_stereo_preserved,filter,9679,9679,0,0,0 lost tetrahedral stereo; 3 tautomer steps skipped
+solubility_aqsoldb,5_inchikey_dedup,aggregate,9679,9394,0,285,"285 merged, 0 label conflicts"
 vdss_lombardo,1_raw_records,filter,1130,1130,0,0,TDC export
 vdss_lombardo,2_rdkit_parse,filter,1130,1130,0,0,SMILES -> mol
 vdss_lombardo,3_standardise,filter,1130,1130,0,0,csp + tautomer canonicalisation

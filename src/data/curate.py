@@ -35,6 +35,10 @@ SCHEMA = [
     "smiles", "smiles_deposited", "inchikey",
     "label", "n_records", "label_sd", "n_merged",
     "year_first", "year_last", "assay_type", "task",
+    # added at 2.4: 0 measured, -1 at lower limit of quantitation, +1 at upper.
+    # Flagged where >=1% of an endpoint's values sit exactly on an extreme, which
+    # catches the two clearance assays and nothing else.
+    "censored",
 ]
 
 ACTIVITY_SQL = """
@@ -121,7 +125,7 @@ def standardise(smiles: str) -> dict:
            "n_tet_parsed": None, "n_tet_parent": None, "n_tet_final": None,
            "n_bnd_parent": None, "n_bnd_final": None,
            "stereo_lost": None, "bond_stereo_lost": None,
-           "tautomer_skipped": False, "fail": None}
+           "tautomer_skipped": False, "fragments_stripped": 0, "fail": None}
 
     mol = Chem.MolFromSmiles(smiles)
     if mol is None:
@@ -145,6 +149,19 @@ def standardise(smiles: str) -> dict:
     if parent is None or parent.GetNumAtoms() == 0:
         out["fail"] = "empty_parent"
         return out
+    # Fragment resolution. get_parent_mol strips the salts ChEMBL recognises;
+    # perchlorate, oxide, metals and several organic co-formers survive it. Keep the
+    # largest fragment by heavy-atom count, unless the runner-up is at least half its
+    # size - that signals an ambiguously multi-component entry such as a racemate
+    # written as both enantiomers, where no fragment is "the" parent.
+    frags = Chem.GetMolFrags(parent, asMols=True, sanitizeFrags=False)
+    if len(frags) > 1:
+        frags = sorted(frags, key=lambda m: m.GetNumHeavyAtoms(), reverse=True)
+        if frags[1].GetNumHeavyAtoms() >= 0.5 * frags[0].GetNumHeavyAtoms():
+            out["fail"] = "ambiguous_multicomponent"
+            return out
+        parent = frags[0]
+        out["fragments_stripped"] = len(frags) - 1
     out["parent"] = Chem.MolToSmiles(parent)
     out["n_frags"] = len(Chem.GetMolFrags(parent))
     tet_p, bnd_p = _count_stereo(parent)
@@ -160,6 +177,12 @@ def standardise(smiles: str) -> dict:
             canon, tet_c, bnd_c = parent, tet_p, bnd_p
             out["tautomer_skipped"] = True
         out["tautomer"] = Chem.MolToSmiles(canon)
+        if Chem.MolFromSmiles(out["tautomer"]) is None:
+            # charge neutralisation can produce impossible valences on organometallics
+            # and aromatic carbanions; the mol object survives but its SMILES will not
+            # re-parse. Caught here rather than by the audit three steps later.
+            out["fail"] = "roundtrip_fail"
+            return out
         out["inchikey"] = Chem.MolToInchiKey(canon)
         out["n_tet_final"], out["n_bnd_final"] = tet_c, bnd_c
         out["stereo_lost"] = tet_p - tet_c            # must always be 0 now

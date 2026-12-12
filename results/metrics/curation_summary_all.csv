@@ -1,0 +1,16 @@
+endpoint_id,source,n_raw_records,n_pre_curation,n_final,parse_fail,std_fail,stereo_lost,multi_frag,conflicts,seconds
+CHEMBL214_Ki,chembl35,4854,4433,4403,0,0,0,0,0,73.1
+bbb_martins,tdc,2030,2030,1947,0,2,0,0,12,73.7
+CHEMBL2039_IC50,chembl35,4483,4061,4041,0,1,0,0,0,81.0
+caco2_wang,tdc,910,910,892,0,0,0,0,0,44.2
+CHEMBL220_IC50,chembl35,6010,5298,5201,0,1,0,0,0,140.3
+dili,tdc,475,475,468,0,7,0,0,0,13.9
+CHEMBL261_Ki,chembl35,6606,6398,6357,0,1,0,0,0,177.9
+CHEMBL205_Ki,chembl35,7241,6900,6853,0,1,0,0,0,178.8
+CHEMBL2842_IC50,chembl35,4314,3995,3993,0,2,0,0,0,189.0
+half_life_obach,tdc,667,667,664,0,1,0,0,0,36.1
+CHEMBL325_IC50,chembl35,6901,6156,6153,0,0,0,0,0,318.0
+cyp2d6_veith,tdc,13130,13130,13039,0,47,0,0,5,237.6
+cyp2c9_veith,tdc,12092,12092,12003,0,49,0,0,3,247.0
+cyp3a4_veith,tdc,12328,12328,12250,0,48,0,0,1,227.3
+solubility_aqsoldb,tdc,9982,9982,9394,2,301,0,0,0,182.4

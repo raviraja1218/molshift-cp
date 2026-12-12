@@ -126,3 +126,27 @@ rather than the raw upstream file. Provenance records the exact reproducing call
 example PyTDC==1.1.15:tdc.single_pred.ADME(name='caco2_wang').get_data(). Raw TDC
 archives were never placed in the store. Per-dataset licences are enumerated in the TDC
 datasheet at step 2.5.
+
+## Tautomer canonicalisation and stereochemistry — bug caught by the 2.2 self-test
+
+The deduplication self-test introduced in step 2.2 asserts that a hydrochloride collapses
+onto its parent, that 2-hydroxypyridine and 2-pyridone collapse together, and that
+enantiomers and cis/trans isomers do not. On first run the enantiomer case failed:
+D- and L-alanine produced identical full InChIKeys.
+
+Cause: RDKit's TautomerEnumerator defaults tautomerRemoveSp3Stereo to True, discarding
+sp3 stereocentres adjacent to tautomerisable groups. An amino acid's alpha carbon
+planarises in the enol form, so its configuration was lost.
+
+Left undetected this would have merged every enantiomeric pair across all 30 ChEMBL
+endpoints, averaging compounds with different potencies into single rows and inflating
+apparent label noise. It would have surfaced in Phase 6 as unexplained variance with no
+route back to its cause.
+
+Fix: the TautomerEnumerator is constructed once at module level from CleanupParameters
+with tautomerRemoveSp3Stereo and tautomerRemoveBondStereo both set to False, and
+maxTautomers at 256. A fourth self-test case covers double-bond stereochemistry.
+
+This is the reason the pilot step is not optional. A 100-compound sample produced zero
+InChIKey merges, so the deduplication step would have appeared to work while being
+silently wrong; only an asserted negative case exposed it.

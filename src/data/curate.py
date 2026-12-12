@@ -18,6 +18,17 @@ from rdkit.Chem.MolStandardize import rdMolStandardize
 
 RDLogger.DisableLog("rdApp.*")
 
+# Tautomer canonicalisation with stereochemistry preserved.
+# RDKit defaults tautomerRemoveSp3Stereo to True, which strips sp3 stereocentres
+# adjacent to tautomerisable groups - it collapsed D- and L-alanine to one InChIKey
+# in the 2.2 self-test. Both flags are disabled so enantiomers and cis/trans pairs
+# stay distinct. Built once at module level: this runs over ~150k molecules in 2.3.
+_TAUT_PARAMS = rdMolStandardize.CleanupParameters()
+_TAUT_PARAMS.tautomerRemoveSp3Stereo = False
+_TAUT_PARAMS.tautomerRemoveBondStereo = False
+_TAUT_PARAMS.maxTautomers = 256
+_TAUT = rdMolStandardize.TautomerEnumerator(_TAUT_PARAMS)
+
 # the curated table schema, fixed here and never changed after the pilot
 SCHEMA = [
     "endpoint_id", "source", "chembl_id", "source_record_id",
@@ -116,9 +127,7 @@ def standardise(smiles: str) -> dict:
     out["n_frags"] = len(Chem.GetMolFrags(parent))
 
     try:
-        te = rdMolStandardize.TautomerEnumerator()
-        te.SetMaxTautomers(256)
-        canon = te.Canonicalize(parent)
+        canon = _TAUT.Canonicalize(parent)
         out["tautomer"] = Chem.MolToSmiles(canon)
         out["inchikey"] = Chem.MolToInchiKey(canon)
     except Exception as exc:
@@ -155,6 +164,8 @@ DEDUP_SELFTEST_CASES = [
      "2-hydroxypyridine and 2-pyridone are the same compound"),
     ("enantiomers", "C[C@H](N)C(=O)O", "C[C@@H](N)C(=O)O", False,
      "enantiomers have different potencies and must stay separate"),
+    ("bond_stereo", "C/C=C/C", "C/C=C\\C", False,
+     "cis and trans isomers are different compounds"),
 ]
 
 
@@ -173,5 +184,5 @@ def dedup_selftest(parent_smiles: str) -> list[dict]:
         merged = (ka is not None) and (ka == kb)
         results.append(dict(case=name, merged=merged, expected=should_merge,
                             passed=(merged == should_merge),
-                            key_a=(ka or "")[:14], key_b=(kb or "")[:14], why=why))
+                            key_a=(ka or ""), key_b=(kb or ""), why=why))
     return results

@@ -1,6 +1,6 @@
 # Phase 2.2 pilot review — CHEMBL234_Ki (dopamine D3 receptor, Ki)
 
-Generated 2026-12-12T12:27:53+00:00 · seed 0 · 100 compounds
+Generated 2026-12-12T12:31:40+00:00 · seed 0 · 100 compounds
 
 Pilot target chosen for being representative rather than easy: 4,721 compounds, replicate noise floor 0.318 log units against a cross-endpoint median of 0.366, single assay type, and one of the five endpoints MoleculeACE also covers so the output can be cross-checked against an independently curated set.
 
@@ -21,7 +21,7 @@ Pilot target chosen for being representative rather than easy: 4,721 compounds, 
 - RDKit parse rate: **100/100**
 - Survived full standardisation: **100/100**
 - Multi-fragment after parent extraction: **0**
-- Structures altered: **15/100**
+- Structures altered: **14/100**
 - Merged by InChIKey: **0** groups
 
 ### Every altered structure, deposited vs curated
@@ -38,7 +38,6 @@ Pilot target chosen for being representative rather than easy: 4,721 compounds, 
 | CHEMBL3819366 | `Cl.Fc1ccc(OCCCN2CCc3ccccc3C2)cc1` | `Fc1ccc(OCCCN2CCc3ccccc3C2)cc1` |
 | CHEMBL3959209 | `Cl.Cl.c1ccc2c(c1)CCN(CCCc1nc3ccccc3[nH]1)C2` | `c1ccc2c(c1)CCN(CCCc1nc3ccccc3[nH]1)C2` |
 | CHEMBL4590839 | `CCCN(CCCCNC(=O)c1cc2ccccc2[nH]1)CC1CC1c1cccc(F)c1.Cl` | `CCCN(CCCCNC(=O)c1cc2ccccc2[nH]1)CC1CC1c1cccc(F)c1` |
-| CHEMBL4853772 | `Cc1nc(N)sc1CCCN/C(N)=N/C(=S)N[C@H](C)c1ccccc1` | `Cc1nc(N)sc1CCCN=C(N)N=C(S)N[C@H](C)c1ccccc1` |
 | CHEMBL5171721 | `O=C(O)C(=O)O.O=C1CCc2ccccc2N1CCN1CCN(c2ccccc2)CC1` | `O=C1CCc2ccccc2N1CCN1CCN(c2ccccc2)CC1` |
 | CHEMBL5175054 | `O=C(O)C(=O)O.O=C1CCc2ccccc2N1CCCN1CCN(c2ccc(Cl)c(Cl)c2)CC1` | `O=C1CCc2ccccc2N1CCCN1CCN(c2ccc(Cl)c(Cl)c2)CC1` |
 | CHEMBL5179930 | `O=C(O)C(=O)O.O=C1CCc2ccccc2N1CCCN1CCN(c2ccc(Cl)cc2Cl)CC1` | `O=C1CCc2ccccc2N1CCCN1CCN(c2ccc(Cl)cc2Cl)CC1` |
@@ -54,9 +53,10 @@ The InChIKey dedup key is only trustworthy if it fires when it should and stays 
 |:--------------|:---------|:-----------|:---------|:-------------------------------------------------------------------|
 | salt_form     | True     | True       | True     | a hydrochloride must collapse onto its parent after salt stripping |
 | tautomer_pair | True     | True       | True     | 2-hydroxypyridine and 2-pyridone are the same compound             |
-| enantiomers   | True     | False      | False    | enantiomers have different potencies and must stay separate        |
+| enantiomers   | False    | False      | True     | enantiomers have different potencies and must stay separate        |
+| bond_stereo   | False    | False      | True     | cis and trans isomers are different compounds                      |
 
-**Verdict: FAIL** (2/3 cases)
+**Verdict: PASS** (4/4 cases)
 
 ## Labels
 

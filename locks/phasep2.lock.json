@@ -1,0 +1,561 @@
+{
+  "artifacts": [
+    {
+      "bytes": 405950,
+      "path": "artifacts/processed/v2/CHEMBL1865_IC50.parquet",
+      "rows": 4261,
+      "sha256": "81028cd2f9995eeca446deb268800a4e433c1b6ac7e20868fa438b6f2c6dfced"
+    },
+    {
+      "bytes": 337820,
+      "path": "artifacts/processed/v2/CHEMBL2039_IC50.parquet",
+      "rows": 4003,
+      "sha256": "d5f9a441d073542928391b8b7716186c4ac4451a1af94cc274d506101e75d41c"
+    },
+    {
+      "bytes": 659428,
+      "path": "artifacts/processed/v2/CHEMBL203_IC50.parquet",
+      "rows": 6765,
+      "sha256": "d41f9df0d9613a86d45e12aeebd32c86c0acef9da81e39f34a109a95cecc4805"
+    },
+    {
+      "bytes": 594359,
+      "path": "artifacts/processed/v2/CHEMBL205_Ki.parquet",
+      "rows": 6785,
+      "sha256": "d4693944c897b5cefb9a43a742e17df9fcfdc417326ab8391a812d10d70a1cff"
+    },
+    {
+      "bytes": 393049,
+      "path": "artifacts/processed/v2/CHEMBL214_Ki.parquet",
+      "rows": 4367,
+      "sha256": "a8b00213d4037ed1c56c0627a7174c99ef5d8c8eca2063d0fc09dc3ef9daaeb8"
+    },
+    {
+      "bytes": 623553,
+      "path": "artifacts/processed/v2/CHEMBL217_Ki.parquet",
+      "rows": 6730,
+      "sha256": "0585b6bc3c8a6e7e9bcb6c783aa567749ea11d38ea2da727b402675643a92d17"
+    },
+    {
+      "bytes": 500235,
+      "path": "artifacts/processed/v2/CHEMBL220_IC50.parquet",
+      "rows": 5135,
+      "sha256": "4f00ef0b29ba7323f756f704bcca94594a5f5805ac401802d30801f05ec18b69"
+    },
+    {
+      "bytes": 333175,
+      "path": "artifacts/processed/v2/CHEMBL224_Ki.parquet",
+      "rows": 3772,
+      "sha256": "2dba1ff577e2bb06dc0befbdca544d64ca1cf37ee62f0d46fb57cb8e292537a6"
+    },
+    {
+      "bytes": 374017,
+      "path": "artifacts/processed/v2/CHEMBL226_Ki.parquet",
+      "rows": 4121,
+      "sha256": "9303391b493884553681ced03a3d93b910473b23c1c889414c0224c35c6f91a7"
+    },
+    {
+      "bytes": 346567,
+      "path": "artifacts/processed/v2/CHEMBL230_IC50.parquet",
+      "rows": 3833,
+      "sha256": "d3ddf428801daa8fe7814555d1f6cd6a8f73fd97590628f85547d7fb5a9cb1e3"
+    },
+    {
+      "bytes": 447118,
+      "path": "artifacts/processed/v2/CHEMBL233_Ki.parquet",
+      "rows": 4214,
+      "sha256": "9576dabd07772383911f7909c682eeb2ad5f626534af6f03b46464d3ef3c40e3"
+    },
+    {
+      "bytes": 416211,
+      "path": "artifacts/processed/v2/CHEMBL234_Ki.parquet",
+      "rows": 4599,
+      "sha256": "76bea40f7bb7a5b39e7b906460612e47384f1e1a0289a72cc1cbebc7ceaf949a"
+    },
+    {
+      "bytes": 382470,
+      "path": "artifacts/processed/v2/CHEMBL237_Ki.parquet",
+      "rows": 3537,
+      "sha256": "fbfccd048a933f5a5ec5bc45866609a040e223edaeab995bffc6f69006bd3961"
+    },
+    {
+      "bytes": 753154,
+      "path": "artifacts/processed/v2/CHEMBL240_IC50.parquet",
+      "rows": 7257,
+      "sha256": "3858888545a3e4109332150cb6a230b9395406e96e7f0de762785e37572297cd"
+    },
+    {
+      "bytes": 351708,
+      "path": "artifacts/processed/v2/CHEMBL244_Ki.parquet",
+      "rows": 3576,
+      "sha256": "6691293bbc08f8e521cecadc43deaf7deb2b5281c7ba42e1f9d64fa4f160c01c"
+    },
+    {
+      "bytes": 406391,
+      "path": "artifacts/processed/v2/CHEMBL251_Ki.parquet",
+      "rows": 4495,
+      "sha256": "702e2d986bd6e1acd94ca01ef178c7a78bc7ada87edec976493d1b1e9a9682d4"
+    },
+    {
+      "bytes": 343964,
+      "path": "artifacts/processed/v2/CHEMBL253_Ki.parquet",
+      "rows": 3840,
+      "sha256": "b70e8ccb5d3f146ae5b893d13d48d28eff59ff3b4332a8a9e21b57c7ef73f49c"
+    },
+    {
+      "bytes": 369724,
+      "path": "artifacts/processed/v2/CHEMBL260_IC50.parquet",
+      "rows": 3940,
+      "sha256": "33158d09b71b3b86e77f92f798a43ee568b5f4f6f6c6981e58ebbfd21844ff03"
+    },
+    {
+      "bytes": 549128,
+      "path": "artifacts/processed/v2/CHEMBL261_Ki.parquet",
+      "rows": 6314,
+      "sha256": "360308c3e1d947d598487423faeed55e32caceba5f927257652b33ae6d79f0ce"
+    },
+    {
+      "bytes": 748130,
+      "path": "artifacts/processed/v2/CHEMBL279_IC50.parquet",
+      "rows": 7752,
+      "sha256": "e0057d085923ed45dfa63599656968c9c959fe45ff96a2f2222234c88a552b4b"
+    },
+    {
+      "bytes": 346269,
+      "path": "artifacts/processed/v2/CHEMBL2835_IC50.parquet",
+      "rows": 3886,
+      "sha256": "ea4b62b590dd984d74863cacb4c99bb1770f5320c603771c9e39493c1ebf0f70"
+    },
+    {
+      "bytes": 362747,
+      "path": "artifacts/processed/v2/CHEMBL2842_IC50.parquet",
+      "rows": 3960,
+      "sha256": "d13be85fe9a6cb8b8fedb36bebfd6a5beea0eb8df95a9a649a29e7a6f367e4d6"
+    },
+    {
+      "bytes": 344796,
+      "path": "artifacts/processed/v2/CHEMBL284_IC50.parquet",
+      "rows": 3646,
+      "sha256": "1b57ce71d3c4b50a778d507c90120d4829a278da0ba0e9ec30aa0fa6dc2309c3"
+    },
+    {
+      "bytes": 453302,
+      "path": "artifacts/processed/v2/CHEMBL2971_IC50.parquet",
+      "rows": 4963,
+      "sha256": "9baeb882210ca361d4fa74afa3b47913f4a6c3a0ed372e22c95ec7e498f83dc2"
+    },
+    {
+      "bytes": 570293,
+      "path": "artifacts/processed/v2/CHEMBL325_IC50.parquet",
+      "rows": 6093,
+      "sha256": "53597826f2c27118cf09ffffab97731cfd56f1c168470da737b27926086e009a"
+    },
+    {
+      "bytes": 476300,
+      "path": "artifacts/processed/v2/CHEMBL4005_IC50.parquet",
+      "rows": 5053,
+      "sha256": "cd44ed30a82cab0588b390df2781fcbbb6cf516f85d6ce5ae953df69fca053f7"
+    },
+    {
+      "bytes": 545014,
+      "path": "artifacts/processed/v2/CHEMBL4296_IC50.parquet",
+      "rows": 5554,
+      "sha256": "4a6af336bc16d8d4a44f910e65cd2deec9bffbd9d329a2f9770f403817d36ae5"
+    },
+    {
+      "bytes": 306811,
+      "path": "artifacts/processed/v2/CHEMBL4409_IC50.parquet",
+      "rows": 3560,
+      "sha256": "8fce255aa958d1eb9ff7e8a9f484cfe83380e596fbf6907d0cf7e35e28e50a75"
+    },
+    {
+      "bytes": 671025,
+      "path": "artifacts/processed/v2/CHEMBL4822_IC50.parquet",
+      "rows": 6399,
+      "sha256": "c08ba5021dbd2e0867ee236557934c7ee601838070982969e5b4b3d2581430f2"
+    },
+    {
+      "bytes": 358412,
+      "path": "artifacts/processed/v2/CHEMBL5145_IC50.parquet",
+      "rows": 3709,
+      "sha256": "c6e630c5d5c2b4ee69e5e517e1555e904b2cd26ebfe83cba3c65e5d3ca930973"
+    },
+    {
+      "bytes": 493845,
+      "path": "artifacts/processed/v2/ames.parquet",
+      "rows": 7189,
+      "sha256": "7575495936318485972383608733e321349238222e39ab976b0b205fd938256d"
+    },
+    {
+      "bytes": 195396,
+      "path": "artifacts/processed/v2/bbb_martins.parquet",
+      "rows": 1947,
+      "sha256": "700a01ad08667f9e16b4ab66d5345aaa1697a97e41618f09e246e6beaa278461"
+    },
+    {
+      "bytes": 73610,
+      "path": "artifacts/processed/v2/bioavailability_ma.parquet",
+      "rows": 640,
+      "sha256": "16110c17f9dd8c6cdf4a12f10d6ae8f97d24dc592e0aa9830d6bbe526863b44e"
+    },
+    {
+      "bytes": 106260,
+      "path": "artifacts/processed/v2/caco2_wang.parquet",
+      "rows": 892,
+      "sha256": "891f9de819020d88ca86b077d08ee6cfacc5cdf242c5d2dcf95061719e0a74c5"
+    },
+    {
+      "bytes": 111783,
+      "path": "artifacts/processed/v2/clearance_hepatocyte_az.parquet",
+      "rows": 1020,
+      "sha256": "2106e662a52f538d5d6f7238bf7d10aa46f4e6f6f7b3238e0db1e62b019d77e0"
+    },
+    {
+      "bytes": 109132,
+      "path": "artifacts/processed/v2/clearance_microsome_az.parquet",
+      "rows": 1102,
+      "sha256": "b0bf2e10db04bebbca9965a4598b12bf4de6c19898aa7185da6da6e4bda602d6"
+    },
+    {
+      "bytes": 75397,
+      "path": "artifacts/processed/v2/cyp2c9_substrate_carbonmangels.parquet",
+      "rows": 666,
+      "sha256": "479c10a3fae5270b58c2834e4874cadddf659210167aec7001bd71cdfb0ac520"
+    },
+    {
+      "bytes": 1059504,
+      "path": "artifacts/processed/v2/cyp2c9_veith.parquet",
+      "rows": 12003,
+      "sha256": "79479525a136c62a225e5760ec5abcd9abc6a00b50498439ba9bc2dc8f88da3d"
+    },
+    {
+      "bytes": 74983,
+      "path": "artifacts/processed/v2/cyp2d6_substrate_carbonmangels.parquet",
+      "rows": 663,
+      "sha256": "d9082aff7f0705b62430b89f462bf2bb745b816b9752905602d530ae671e6ce1"
+    },
+    {
+      "bytes": 1149870,
+      "path": "artifacts/processed/v2/cyp2d6_veith.parquet",
+      "rows": 13039,
+      "sha256": "7a067d442d56efa5cdb933dcecee3033ce6cd5e15312e153f81c562b31059792"
+    },
+    {
+      "bytes": 75722,
+      "path": "artifacts/processed/v2/cyp3a4_substrate_carbonmangels.parquet",
+      "rows": 667,
+      "sha256": "fb329e68a6be1098a3c0ff77a6f7aa5f2a4ce64eac776eb674e98323fed9ea53"
+    },
+    {
+      "bytes": 1078892,
+      "path": "artifacts/processed/v2/cyp3a4_veith.parquet",
+      "rows": 12250,
+      "sha256": "e28623ec6a9c7373deece820a36110c9efcb0a5073927059d65b6349722d5c1c"
+    },
+    {
+      "bytes": 49856,
+      "path": "artifacts/processed/v2/dili.parquet",
+      "rows": 468,
+      "sha256": "aba96f0edc03c0bf397ca0afb52d06028848b76f0cb6daa9357f61b0d0a53bfc"
+    },
+    {
+      "bytes": 78018,
+      "path": "artifacts/processed/v2/half_life_obach.parquet",
+      "rows": 664,
+      "sha256": "e893b24fdc6480c0a67afd11e4b3a41ba9074d9e7f0ffc61f7822dded34b1df7"
+    },
+    {
+      "bytes": 68704,
+      "path": "artifacts/processed/v2/hia_hou.parquet",
+      "rows": 578,
+      "sha256": "17433a059d29f1cfa727f3c330164db6cb5d57f631bcda1e4f18d6bdf4e9b3b8"
+    },
+    {
+      "bytes": 818646,
+      "path": "artifacts/processed/v2/ld50_zhu.parquet",
+      "rows": 7339,
+      "sha256": "6969e2e2420746c4b1b4b68011ef853d364043cda61bfec471103d1f2ce84a22"
+    },
+    {
+      "bytes": 381927,
+      "path": "artifacts/processed/v2/lipophilicity_astrazeneca.parquet",
+      "rows": 4199,
+      "sha256": "0dcff0e774fbfe2a01cf629279a94288884d6b4e62ecf2ba1deabeb0543bbbfd"
+    },
+    {
+      "bytes": 143836,
+      "path": "artifacts/processed/v2/pgp_broccatelli.parquet",
+      "rows": 1212,
+      "sha256": "099693550e495e6f092bedd9460ab69386dfe9e7882d2ef7bf91e2fd1ad54af7"
+    },
+    {
+      "bytes": 157237,
+      "path": "artifacts/processed/v2/ppbr_az.parquet",
+      "rows": 1614,
+      "sha256": "f929a61ec5ffc8bf8e4bb975ca71bd6ea313b773aa388418235dc85d6843bc19"
+    },
+    {
+      "bytes": 1023033,
+      "path": "artifacts/processed/v2/solubility_aqsoldb.parquet",
+      "rows": 9394,
+      "sha256": "33c3cb9c6985326a03fe06f5319c8e47a24a99052abe491d4e9be7c1fc9f58c0"
+    },
+    {
+      "bytes": 130068,
+      "path": "artifacts/processed/v2/vdss_lombardo.parquet",
+      "rows": 1110,
+      "sha256": "653a730fe93afc261c95a71c07c330858cfa04703581a3eeb566e8cf3587660d"
+    },
+    {
+      "bytes": 4406,
+      "path": "env/requirements.txt",
+      "rows": null,
+      "sha256": "a5f694de1e082c51c7e344b8b6fe3fba7b5ec3f57432cb0b1aeedc4e37798f61"
+    },
+    {
+      "bytes": 12642,
+      "path": "reports/datasheet_chembl35.md",
+      "rows": null,
+      "sha256": "76a1ac258ae4c7b484ad7012479aa22e378a9d232f04ab2bba17e55c029512e5"
+    },
+    {
+      "bytes": 1603,
+      "path": "reports/datasheet_moleculeace.md",
+      "rows": null,
+      "sha256": "d2dd65bf1b2594bc0ceefc5b47a0abf6a594d2f0f134a7847d8af1f254583524"
+    },
+    {
+      "bytes": 8970,
+      "path": "reports/datasheet_tdc.md",
+      "rows": null,
+      "sha256": "5ff1d6ddae7f87ec2be956ec2e1fdcee79e15509ec024073f9e58f9b34b80689"
+    },
+    {
+      "bytes": 8497,
+      "path": "reports/phase2_decisions.md",
+      "rows": null,
+      "sha256": "0ff5c5c715c2787254fe9bfe2ebd2fa343ce03d237ed6472be26e8755939d6bc"
+    },
+    {
+      "bytes": 19783,
+      "path": "reports/phase2_validity.md",
+      "rows": null,
+      "sha256": "5a8b668f5e39eb86a4fe5a66ca9f70ea19eb6786b703c566d42ee99b442f612d"
+    },
+    {
+      "bytes": 910,
+      "path": "results/metrics/assay_exclusion_audit.csv",
+      "rows": 30,
+      "sha256": "21363533efe03fc65aaed23ee4797aafd21cc0d053678be54d0d590bca05aae4"
+    },
+    {
+      "bytes": 2901,
+      "path": "results/metrics/assay_format_diagnosis.csv",
+      "rows": 30,
+      "sha256": "c2fdd8a489e057f384dedb2cbfaef346856b9ff5a55b15a2a7f9e57816652fab"
+    },
+    {
+      "bytes": 1449,
+      "path": "results/metrics/assay_heterogeneity.csv",
+      "rows": 30,
+      "sha256": "32d012e10a0963f0e8129c9cef4df9f9cb57a7c74b7c4cd7cad24a7cf8a96576"
+    },
+    {
+      "bytes": 12820,
+      "path": "results/metrics/assay_offset_dropped.csv",
+      "rows": 104,
+      "sha256": "1feff8d2a4dcc5bf8636ef4a62a25ea8b397a0a1b218d5326941ee43350bc2a7"
+    },
+    {
+      "bytes": 2329,
+      "path": "results/metrics/assay_offset_rule.csv",
+      "rows": 30,
+      "sha256": "c83874d4acec706a1be95024abb9e8baff190cd3cf260770a46b30e99246e8f6"
+    },
+    {
+      "bytes": 130,
+      "path": "results/metrics/censoring.csv",
+      "rows": 2,
+      "sha256": "b987c090c3acf8c406e1e6d50adfd45df0f768be487f6593d0e25511f4c92d4d"
+    },
+    {
+      "bytes": 50104,
+      "path": "results/metrics/chembl_candidates_with_families.csv",
+      "rows": 299,
+      "sha256": "8e03399ee3e28f8519105cbd00991efb0bfc6deef249091ffb50cf8075498880"
+    },
+    {
+      "bytes": 891,
+      "path": "results/metrics/chembl_crosscheck.csv",
+      "rows": 30,
+      "sha256": "eb10adc635a00fb45178745c89ed6b569fb6f28baa6f19d15cb91f7fff6d96b0"
+    },
+    {
+      "bytes": 96490,
+      "path": "results/metrics/chembl_target_selection.csv",
+      "rows": 299,
+      "sha256": "18ca1e3420ab7e3f4277ecc9cd581f7b63b7c820494bcb95e20441bca91d2012"
+    },
+    {
+      "bytes": 32430,
+      "path": "results/metrics/chembl_target_survey.csv",
+      "rows": 478,
+      "sha256": "9af5849b8f4f7288ff2e2b97a7b05eeda735304ca34644bc04cd1ee0715febbb"
+    },
+    {
+      "bytes": 37242,
+      "path": "results/metrics/curation_counts.csv",
+      "rows": 375,
+      "sha256": "5db2369d0aaae39ba47d05b5e67ddffa01b8863369b781faf98ac2d6341f39b6"
+    },
+    {
+      "bytes": 3374,
+      "path": "results/metrics/curation_summary_all.csv",
+      "rows": 51,
+      "sha256": "96edf282b7de7f3930233edaeac51d9fad3245f740252ead62c5f6034b7f2af9"
+    },
+    {
+      "bytes": 219,
+      "path": "results/metrics/curation_summary_chembl35.csv",
+      "rows": 1,
+      "sha256": "fc4931326ab04b3dce5086fb9ed0a637a7835468d9402d1890ef5e70fd928943"
+    },
+    {
+      "bytes": 721,
+      "path": "results/metrics/curation_summary_tdc.csv",
+      "rows": 12,
+      "sha256": "ab4201f96f5a6e0f3fdaa0518b576a186cbcdd9efe45d8e3554d4ddef7b78da7"
+    },
+    {
+      "bytes": 26938,
+      "path": "results/metrics/download_manifest.json",
+      "rows": null,
+      "sha256": "3aa2d6fdace5c3a537b5fe92cd9bf28be86fc8679eb08a863f148344deea6870"
+    },
+    {
+      "bytes": 8177,
+      "path": "results/metrics/endpoint_manifest.csv",
+      "rows": 51,
+      "sha256": "22c548d7baee320cfc68f0c651b02ba654def73fc6ddf7587c3cbcd43244e079"
+    },
+    {
+      "bytes": 6471,
+      "path": "results/metrics/label_noise_components.csv",
+      "rows": 30,
+      "sha256": "4c34cdfb5c35535282885abd1083b63d6ff38234f3a0e1b934d465d747106c69"
+    },
+    {
+      "bytes": 10769,
+      "path": "results/metrics/label_noise_estimates.csv",
+      "rows": 51,
+      "sha256": "2718436e4bf1cd731d86cf242421a00a056902d62ae8f5dd2f73e0f85c88502e"
+    },
+    {
+      "bytes": 3968,
+      "path": "results/metrics/label_units_ranges.csv",
+      "rows": 51,
+      "sha256": "5d022a6441c780c693043a110fa78d594052e102fb2421e8493dd3ad986b1a43"
+    },
+    {
+      "bytes": 19759,
+      "path": "results/metrics/provenance.csv",
+      "rows": 88,
+      "sha256": "1984fa17521cb5c25568daecf8d1ea0eeeb4560b4f16c376d791dd2da4b336fe"
+    },
+    {
+      "bytes": 2515,
+      "path": "results/metrics/replicate_noise_survey.csv",
+      "rows": 30,
+      "sha256": "e463a121529692d5fa12a797faa74f5187c9800ffb0894217b0372b3fef7d554"
+    },
+    {
+      "bytes": 923,
+      "path": "results/metrics/stereo_audit.csv",
+      "rows": 30,
+      "sha256": "f71f991a2688518ad2caadf5e8ee752a8e9a4ce338b99ba910f5e2a91413682a"
+    },
+    {
+      "bytes": 358294,
+      "path": "results/metrics/target_families.csv",
+      "rows": 11237,
+      "sha256": "e8ceb95470c25d1db5cbbad00555dc567fedefd65da963621d82cf9b51509dfd"
+    },
+    {
+      "bytes": 5287,
+      "path": "results/tables/tab_S1_dataset_audit.csv",
+      "rows": 51,
+      "sha256": "fb97fe73860ed822178192da38d7327a03f6092693163554bdcaed25092d6d5b"
+    },
+    {
+      "bytes": 10445,
+      "path": "src/data/audit.py",
+      "rows": null,
+      "sha256": "9b017bbe3096eae366d63356c27e2ff33873d90ef9f663a6d3d4194331d32aab"
+    },
+    {
+      "bytes": 14439,
+      "path": "src/data/curate.py",
+      "rows": null,
+      "sha256": "2a002a90fb3cd3b02b53c10c02edbdec8daa46ce05cbf1384c88010fcc61a7c8"
+    },
+    {
+      "bytes": 14580,
+      "path": "src/data/datasheets.py",
+      "rows": null,
+      "sha256": "28e16a0e87af9977a93bb36d54272ed6e294702328ffd01bc4a98f6d25ed8734"
+    },
+    {
+      "bytes": 12169,
+      "path": "src/data/label_noise.py",
+      "rows": null,
+      "sha256": "bc244b723f0dc428279243674d3a2c037c3193a87503a1067c8125ea86b1862a"
+    },
+    {
+      "bytes": 8766,
+      "path": "src/data/lock_phase2.py",
+      "rows": null,
+      "sha256": "de4afe1d2a5ace8d41fe36cfa77d955aed52a0628207cf8efafcf81805776b26"
+    },
+    {
+      "bytes": 6657,
+      "path": "src/data/pilot.py",
+      "rows": null,
+      "sha256": "850a8938024a96567bcfa8bb31fe7b0ac1e58f20e2dced6e4b00eed97e49b503"
+    },
+    {
+      "bytes": 6439,
+      "path": "src/data/pilot_report.py",
+      "rows": null,
+      "sha256": "f5b0edff8c8cf6e249306ab2853d9c44317caf84a06d2946999740a354ccaced"
+    },
+    {
+      "bytes": 13062,
+      "path": "src/data/run_curation.py",
+      "rows": null,
+      "sha256": "1f40c40c4f78fe241b3e8d67b2093848d697b9189afd2078647ac98cac8d6a54"
+    },
+    {
+      "bytes": 15422,
+      "path": "src/data/validity_report.py",
+      "rows": null,
+      "sha256": "f916bd04dabd8b96df5364aa558138879ec125ce89612655ef47d9532b6aed46"
+    },
+    {
+      "bytes": 6665,
+      "path": "tests/test_phase2.py",
+      "rows": null,
+      "sha256": "22c4ad004cd992fce2ba42ed9b78f22cb3a8ab0f9acca0e48779c8f138285011"
+    }
+  ],
+  "configs": [
+    {
+      "path": "configs/p2/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
+  "git_commit": "436cc927839071ffe3ac2e1cc2c8cd7d00e12eea-dirty",
+  "notes": "Phase 2 locked. artifacts/processed/v2 frozen read-only. v1 superseded: its labels averaged measurements across assays that measure different things.",
+  "phase": "p2",
+  "written": "2026-12-12T16:52:42+00:00"
+}

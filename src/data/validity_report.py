@@ -57,14 +57,12 @@ def main() -> int:
 
     sp = cnt[cnt.stage == "2b_assay_span_filter"]
     of = cnt[cnt.stage == "1b_assay_offset_filter"]
-    ag = cnt[cnt.stage == "2_aggregate_records"]
     span_removed = int(sp.removed.sum())
     span_in, span_out = int(sp.n_in.sum()), int(sp.n_out.sum())
     assay_recs_removed = int(of.removed.sum())
     # compounds lost outright = those entering aggregation minus those leaving it,
     # relative to an unfiltered aggregation; taken from the ledger difference
-    assay_cmpds_removed = int(of.n_in.sum() - of.n_out.sum()) and int(
-        ag.n_in.sum() - of.n_out.sum()) or 0
+
     multi_kept = int(aud.multi_assay_rows.sum())
     disagree_pct = 100 * span_removed / (span_removed + multi_kept)
 
@@ -143,8 +141,8 @@ classifying assay descriptions by keyword is what made `bao_format` unusable at
 step 2.1.
 
 Effect: **{int(ex.n_excluded_recomputed.sum())} of {int(ex.n_assays_db.sum()):,}**
-assays excluded, removing {assay_recs_removed:,} activity records and
-{assay_cmpds_removed:,} compounds outright. Of the {span_in:,} compounds reaching
+assays excluded, removing {assay_recs_removed:,} activity records. Of the
+{span_in:,} compounds reaching
 the span filter, {span_removed:,} were dropped for residual disagreement, leaving
 {span_out:,} ({100 * span_out / span_in:.1f}%).
 

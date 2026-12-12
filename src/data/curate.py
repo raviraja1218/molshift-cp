@@ -94,19 +94,36 @@ def fetch_activities(db, target_chembl_id: str, assay_type: str) -> pd.DataFrame
         con.close()
 
 
+def _count_stereo(mol) -> int:
+    """Assigned tetrahedral centres plus defined double-bond stereo.
+
+    Standardisation strips salts, so a counterion carrying stereo would count as a
+    legitimate loss; in practice counterions are achiral and any loss is a bug.
+    """
+    n = sum(1 for _, c in Chem.FindMolChiralCenters(mol, useLegacyImplementation=False)
+            if c != "?")
+    n += sum(1 for b in mol.GetBonds()
+             if b.GetStereo() not in (Chem.BondStereo.STEREONONE,
+                                      Chem.BondStereo.STEREOANY))
+    return n
+
+
 def standardise(smiles: str) -> dict:
     """Published ChEMBL pipeline, then tautomer canonicalisation.
 
     Returns the SMILES after each stage so the pilot can show what changed.
     """
     out = {"parsed": None, "standardised": None, "parent": None,
-           "tautomer": None, "inchikey": None, "n_frags": None, "fail": None}
+           "tautomer": None, "inchikey": None, "n_frags": None,
+           "n_stereo_in": None, "n_stereo_out": None, "stereo_lost": None,
+           "fail": None}
 
     mol = Chem.MolFromSmiles(smiles)
     if mol is None:
         out["fail"] = "parse_fail"
         return out
     out["parsed"] = Chem.MolToSmiles(mol)
+    out["n_stereo_in"] = _count_stereo(mol)
 
     try:
         std = standardizer.standardize_mol(mol)
@@ -130,6 +147,8 @@ def standardise(smiles: str) -> dict:
         canon = _TAUT.Canonicalize(parent)
         out["tautomer"] = Chem.MolToSmiles(canon)
         out["inchikey"] = Chem.MolToInchiKey(canon)
+        out["n_stereo_out"] = _count_stereo(canon)
+        out["stereo_lost"] = out["n_stereo_in"] - out["n_stereo_out"]
     except Exception as exc:
         out["fail"] = f"tautomer_fail:{type(exc).__name__}"
         return out

@@ -58,6 +58,15 @@ print(f"stage 4-7: {len(ok)}/{len(work)} survived standardisation")
 if (work.fail.notna()).any():
     print("  failures:"); print(work.fail.value_counts().to_string())
 
+lost = ok[ok.stereo_lost.fillna(0) > 0]
+counts.add("6a_stereo_preserved", len(ok), len(ok) - len(lost),
+           f"{len(lost)} molecules lost stereochemistry", kind="filter")
+print(f"           stereocentres: {int(ok.n_stereo_in.sum())} in, "
+      f"{int(ok.n_stereo_out.sum())} out, {len(lost)} molecules lost any")
+if len(lost):
+    print("  STEREO LOSS - investigate before 2.3:")
+    print(lost[["chembl_id","n_stereo_in","n_stereo_out","parsed","tautomer"]].to_string(index=False))
+
 multi = ok[ok.n_frags > 1]
 counts.add("6_fragment_check", len(ok), len(ok), f"{len(multi)} rows still multi-fragment")
 print(f"           multi-fragment after parent extraction: {len(multi)}")

@@ -1,6 +1,6 @@
 # Phase 2.2 pilot review — CHEMBL234_Ki (dopamine D3 receptor, Ki)
 
-Generated 2026-12-12T12:31:40+00:00 · seed 0 · 100 compounds
+Generated 2026-12-12T12:34:22+00:00 · seed 0 · 100 compounds
 
 Pilot target chosen for being representative rather than easy: 4,721 compounds, replicate noise floor 0.318 log units against a cross-endpoint median of 0.366, single assay type, and one of the five endpoints MoleculeACE also covers so the output can be cross-checked against an independently curated set.
 
@@ -13,6 +13,7 @@ Pilot target chosen for being representative rather than easy: 4,721 compounds, 
 | CHEMBL234_Ki  | 3_aggregate_records           | aggregate |    126 |     100 |         0 |          26 | median pChEMBL per compound                            |
 | CHEMBL234_Ki  | 4_rdkit_parse                 | filter    |    100 |     100 |         0 |           0 | SMILES -> mol                                          |
 | CHEMBL234_Ki  | 5_standardise_parent_tautomer | filter    |    100 |     100 |         0 |           0 | chembl_structure_pipeline + RDKit TautomerEnumerator   |
+| CHEMBL234_Ki  | 6a_stereo_preserved           | filter    |    100 |     100 |         0 |           0 | 0 molecules lost stereochemistry                       |
 | CHEMBL234_Ki  | 6_fragment_check              | filter    |    100 |     100 |         0 |           0 | 0 rows still multi-fragment                            |
 | CHEMBL234_Ki  | 7_inchikey_dedup              | aggregate |    100 |     100 |         0 |           0 | 0 compounds merged by InChIKey                         |
 

@@ -1,0 +1,479 @@
+target_chembl_id,target_name,assay_type,n_compounds,year_min,year_max,n_years,in_moleculeace
+CHEMBL279,Vascular endothelial growth factor receptor 2,IC50,8305,1999,2024,25,False
+CHEMBL203,Epidermal growth factor receptor erbB1,IC50,7438,1989,2024,35,False
+CHEMBL240,HERG,IC50,7353,2003,2024,22,False
+CHEMBL205,Carbonic anhydrase II,Ki,6929,1987,2024,31,False
+CHEMBL217,Dopamine D2 receptor,Ki,6903,1988,2024,36,False
+CHEMBL4822,Beta-secretase 1,IC50,6818,2002,2023,22,False
+CHEMBL261,Carbonic anhydrase I,Ki,6428,1999,2024,26,False
+CHEMBL325,Histone deacetylase 1,IC50,6166,2001,2024,24,False
+CHEMBL4296,Sodium channel protein type IX alpha subunit,IC50,5821,2005,2023,18,False
+CHEMBL220,Acetylcholinesterase,IC50,5299,1986,2024,38,False
+CHEMBL3594,Carbonic anhydrase IX,Ki,5262,2003,2024,22,False
+CHEMBL4005,PI3-kinase p110-alpha subunit,IC50,5158,2004,2024,21,False
+CHEMBL2971,Tyrosine-protein kinase JAK2,IC50,5132,2002,2024,21,False
+CHEMBL234,Dopamine D3 receptor,Ki,4721,1993,2024,32,True
+CHEMBL251,Adenosine A2a receptor,Ki,4548,1989,2023,30,False
+CHEMBL214,Serotonin 1a (5-HT1a) receptor,Ki,4442,1989,2024,34,True
+CHEMBL1865,Histone deacetylase 6,IC50,4329,2003,2024,22,False
+CHEMBL233,Mu opioid receptor,Ki,4327,1989,2024,31,True
+CHEMBL226,Adenosine A1 receptor,Ki,4185,1993,2023,29,False
+CHEMBL260,MAP kinase p38 alpha,IC50,4140,1998,2024,27,False
+CHEMBL3242,Carbonic anhydrase XII,Ki,4107,2005,2024,20,False
+CHEMBL2039,Monoamine oxidase B,IC50,4061,1996,2024,22,False
+CHEMBL5145,Serine/threonine-protein kinase B-raf,IC50,4032,2006,2024,19,False
+CHEMBL256,Adenosine A3 receptor,Ki,4014,1996,2023,28,False
+CHEMBL2842,Serine/threonine-protein kinase mTOR,IC50,3995,2000,2024,21,False
+CHEMBL230,Cyclooxygenase-2,IC50,3987,1994,2024,31,False
+CHEMBL2835,Tyrosine-protein kinase JAK1,IC50,3951,2000,2024,20,False
+CHEMBL1163125,Bromodomain-containing protein 4,IC50,3899,2011,2024,14,False
+CHEMBL253,Cannabinoid CB2 receptor,Ki,3879,1996,2024,28,False
+CHEMBL224,Serotonin 2a (5-HT2a) receptor,Ki,3821,1994,2024,31,False
+CHEMBL284,Dipeptidyl peptidase IV,IC50,3717,1996,2023,26,False
+CHEMBL237,Kappa opioid receptor,Ki,3649,1989,2024,31,True
+CHEMBL244,Coagulation factor X,Ki,3614,1995,2023,27,True
+CHEMBL236,Delta opioid receptor,Ki,3588,1985,2024,38,True
+CHEMBL3371,Serotonin 6 (5-HT6) receptor,Ki,3586,1999,2024,26,False
+CHEMBL4409,Phosphodiesterase 10A,IC50,3575,2005,2023,17,False
+CHEMBL264,Histamine H3 receptor,Ki,3559,2001,2024,24,True
+CHEMBL2148,Tyrosine-protein kinase JAK3,IC50,3391,2002,2024,22,False
+CHEMBL3717,Hepatocyte growth factor receptor,IC50,3386,2004,2024,21,False
+CHEMBL204,Thrombin,Ki,3382,1978,2023,32,True
+CHEMBL2815,Nerve growth factor receptor Trk-A,IC50,3362,1997,2024,23,False
+CHEMBL3130,PI3-kinase p110-delta subunit,IC50,3298,2006,2024,19,False
+CHEMBL2599,Tyrosine-protein kinase SYK,IC50,3273,1999,2024,21,False
+CHEMBL1914,Butyrylcholinesterase,IC50,3262,1976,2024,32,False
+CHEMBL5251,Tyrosine-protein kinase BTK,IC50,3243,2003,2024,19,False
+CHEMBL4235,11-beta-hydroxysteroid dehydrogenase 1,IC50,3234,2002,2022,19,False
+CHEMBL4829,Acetyl-CoA carboxylase 2,IC50,3163,2006,2021,14,False
+CHEMBL262,Glycogen synthase kinase-3 beta,IC50,3028,2000,2024,24,False
+CHEMBL4282,Serine/threonine-protein kinase AKT,IC50,3018,2000,2024,23,False
+CHEMBL335,Protein-tyrosine phosphatase 1B,IC50,2983,1993,2024,30,False
+CHEMBL4040,MAP kinase ERK2,IC50,2920,2002,2024,23,False
+CHEMBL2147,Serine/threonine-protein kinase PIM1,IC50,2906,2005,2024,19,False
+CHEMBL218,Cannabinoid CB1 receptor,Ki,2904,1996,2024,29,False
+CHEMBL286,Renin,IC50,2863,1980,2022,31,False
+CHEMBL267,Tyrosine-protein kinase SRC,IC50,2806,1992,2024,33,False
+CHEMBL333,Matrix metalloproteinase-2,IC50,2801,1992,2023,28,False
+CHEMBL1974,Tyrosine-protein kinase receptor FLT3,IC50,2793,2002,2024,22,False
+CHEMBL1978,Cytochrome P450 19A1,IC50,2701,1986,2023,37,False
+CHEMBL3267,PI3-kinase p110-gamma subunit,IC50,2618,2006,2024,19,False
+CHEMBL4722,Serine/threonine-protein kinase Aurora-A,IC50,2611,2005,2024,20,False
+CHEMBL219,Dopamine D4 receptor,Ki,2607,1993,2024,32,True
+CHEMBL3105,Poly [ADP-ribose] polymerase-1,IC50,2589,2001,2024,24,False
+CHEMBL3650,Fibroblast growth factor receptor 1,IC50,2558,1997,2024,28,False
+CHEMBL228,Serotonin transporter,IC50,2533,1993,2024,30,False
+CHEMBL1741186,Nuclear receptor ROR-gamma,IC50,2499,2013,2023,11,False
+CHEMBL3155,Serotonin 7 (5-HT7) receptor,Ki,2481,1998,2024,27,False
+CHEMBL1951,Monoamine oxidase A,IC50,2420,1996,2023,21,False
+CHEMBL280,Matrix metalloproteinase 13,IC50,2405,1998,2023,25,False
+CHEMBL1744525,Nicotinamide phosphoribosyltransferase,IC50,2377,2010,2023,13,False
+CHEMBL2409,Epoxide hydratase,IC50,2336,2004,2024,20,False
+CHEMBL1957,Insulin-like growth factor I receptor,IC50,2309,1998,2024,23,False
+CHEMBL244,Coagulation factor X,IC50,2292,1993,2023,30,False
+CHEMBL206,Estrogen receptor alpha,IC50,2238,1999,2024,26,False
+CHEMBL228,Serotonin transporter,Ki,2235,1993,2024,27,True
+CHEMBL3192,Histone deacetylase 8,IC50,2212,2004,2024,20,False
+CHEMBL287,Sigma opioid receptor,Ki,2192,1981,2024,35,True
+CHEMBL225,Serotonin 2c (5-HT2c) receptor,Ki,2181,1987,2024,33,False
+CHEMBL4685,"Indoleamine 2,3-dioxygenase",IC50,2181,2008,2024,17,False
+CHEMBL3778,Interleukin-1 receptor-associated kinase 4,IC50,2023,2006,2024,18,False
+CHEMBL3145,PI3-kinase p110-beta subunit,IC50,2016,2006,2024,19,False
+CHEMBL2973,Rho-associated protein kinase 2,IC50,2010,2003,2024,20,False
+CHEMBL321,Matrix metalloproteinase 9,IC50,2004,1994,2023,30,False
+CHEMBL1937,Histone deacetylase 2,IC50,2000,2003,2024,22,False
+CHEMBL4523,Serine/threonine-protein kinase PIM2,IC50,1999,2007,2024,17,False
+CHEMBL1829,Histone deacetylase 3,IC50,1997,2006,2024,19,False
+CHEMBL259,Melanocortin receptor 4,Ki,1983,2001,2023,21,False
+CHEMBL332,Matrix metalloproteinase-1,IC50,1951,1993,2023,31,False
+CHEMBL5023,p53-binding protein Mdm-2,IC50,1925,2005,2023,19,False
+CHEMBL4630,Serine/threonine-protein kinase Chk1,IC50,1901,2004,2024,21,False
+CHEMBL1827,Phosphodiesterase 5A,IC50,1895,1993,2023,31,False
+CHEMBL4247,ALK tyrosine kinase receptor,IC50,1864,2006,2024,19,False
+CHEMBL1824,Receptor protein-tyrosine kinase erbB-2,IC50,1852,1991,2024,30,False
+CHEMBL235,Peroxisome proliferator-activated receptor gamma,EC50,1840,2001,2023,23,True
+CHEMBL215,Arachidonate 5-lipoxygenase,IC50,1834,1983,2023,37,False
+CHEMBL2007625,Isocitrate dehydrogenase [NADP] cytoplasmic,IC50,1776,2012,2023,11,False
+CHEMBL222,Norepinephrine transporter,IC50,1764,1998,2024,25,False
+CHEMBL4794,Vanilloid receptor,IC50,1732,2004,2024,18,False
+CHEMBL255,Adenosine A2b receptor,Ki,1727,2000,2023,24,False
+CHEMBL4805,P2X purinoceptor 7,IC50,1717,2000,2023,14,False
+CHEMBL301,Cyclin-dependent kinase 2,IC50,1713,1998,2024,26,False
+CHEMBL344,Melanin-concentrating hormone receptor 1,IC50,1706,2004,2019,14,False
+CHEMBL204,Thrombin,IC50,1696,1976,2023,33,False
+CHEMBL2185,Serine/threonine-protein kinase Aurora-B,IC50,1682,2005,2024,20,False
+CHEMBL249,Neurokinin 1 receptor,IC50,1658,1991,2024,31,False
+CHEMBL2954,Cathepsin S,IC50,1642,2001,2024,22,False
+CHEMBL5071,G protein-coupled receptor 44,IC50,1619,2005,2023,13,False
+CHEMBL2998,P2X purinoceptor 3,IC50,1607,2002,2023,11,False
+CHEMBL1862,Tyrosine-protein kinase ABL,IC50,1583,1995,2024,26,False
+CHEMBL3553,Tyrosine-protein kinase TYK2,IC50,1581,2002,2024,20,False
+CHEMBL2742,Fibroblast growth factor receptor 3,IC50,1578,2005,2024,18,False
+CHEMBL222,Norepinephrine transporter,Ki,1554,1993,2024,27,False
+CHEMBL258,Tyrosine-protein kinase LCK,IC50,1550,1991,2024,32,False
+CHEMBL4792,Orexin receptor 2,Ki,1542,2004,2024,15,True
+CHEMBL275,Phosphodiesterase 4B,IC50,1541,1995,2024,23,False
+CHEMBL2695,Focal adhesion kinase 1,IC50,1526,2005,2024,20,False
+CHEMBL1871,Androgen Receptor,IC50,1519,1996,2023,24,False
+CHEMBL3713062,Tissue factor pathway inhibitor,IC50,1517,2013,2013,1,False
+CHEMBL1844,Macrophage colony stimulating factor receptor,IC50,1515,2002,2024,20,False
+CHEMBL274,C-C chemokine receptor type 5,IC50,1514,2000,2021,22,False
+CHEMBL238,Dopamine transporter,IC50,1502,1993,2024,31,False
+CHEMBL1075104,Leucine-rich repeat serine/threonine-protein kinase 2,IC50,1499,2011,2024,14,False
+CHEMBL5658,Prostaglandin E synthase,IC50,1494,2008,2023,16,False
+CHEMBL4550,5-lipoxygenase activating protein,Ki,1490,2015,2018,2,False
+CHEMBL248,Leukocyte elastase,IC50,1486,1985,2024,35,False
+CHEMBL2243,Anandamide amidohydrolase,IC50,1464,1998,2023,19,False
+CHEMBL238,Dopamine transporter,Ki,1464,1991,2024,28,True
+CHEMBL4501,Ribosomal protein S6 kinase 1,IC50,1460,2000,2023,19,False
+CHEMBL235,Peroxisome proliferator-activated receptor gamma,IC50,1450,1998,2023,25,False
+CHEMBL2276,c-Jun N-terminal kinase 1,IC50,1448,1998,2024,24,False
+CHEMBL221,Cyclooxygenase-1,IC50,1443,1994,2024,31,False
+CHEMBL4015,C-C chemokine receptor type 2,IC50,1433,2000,2021,20,False
+CHEMBL6136,Lysine-specific histone demethylase 1,IC50,1429,2010,2024,15,False
+CHEMBL2034,Glucocorticoid receptor,IC50,1411,1996,2024,26,False
+CHEMBL2292,Dual-specificity tyrosine-phosphorylation regulated kinase 1A,IC50,1391,2003,2024,21,False
+CHEMBL5113,Orexin receptor 1,Ki,1372,2001,2024,17,False
+CHEMBL245,Muscarinic acetylcholine receptor M3,Ki,1370,1992,2024,30,False
+CHEMBL211,Muscarinic acetylcholine receptor M2,Ki,1358,1991,2024,33,False
+CHEMBL268,Cathepsin K,IC50,1335,2001,2024,24,False
+CHEMBL229,Alpha-1a adrenergic receptor,Ki,1326,1988,2024,33,False
+CHEMBL283,Matrix metalloproteinase 3,IC50,1325,1993,2023,30,False
+CHEMBL2147,Serine/threonine-protein kinase PIM1,Ki,1308,2007,2024,14,True
+CHEMBL1833,Serotonin 2b (5-HT2b) receptor,Ki,1304,1996,2024,29,False
+CHEMBL242,Estrogen receptor beta,IC50,1301,2000,2023,24,False
+CHEMBL2581,Cathepsin D,IC50,1301,1992,2023,28,False
+CHEMBL3973,Fibroblast growth factor receptor 4,IC50,1299,2008,2024,16,False
+CHEMBL4822,Beta-secretase 1,Ki,1293,2001,2022,20,False
+CHEMBL3572,Cholesteryl ester transfer protein,IC50,1288,1995,2021,23,False
+CHEMBL1913,Platelet-derived growth factor receptor beta,IC50,1287,1997,2024,28,False
+CHEMBL1936,Stem cell growth factor receptor,IC50,1283,2000,2024,24,False
+CHEMBL3729,Carbonic anhydrase IV,Ki,1246,2001,2023,21,False
+CHEMBL2722,Cytochrome P450 11B2,IC50,1244,1996,2023,17,False
+CHEMBL1800,Corticotropin releasing factor receptor 1,Ki,1242,1996,2021,21,False
+CHEMBL3884,Sodium/glucose cotransporter 2,IC50,1238,2004,2023,20,False
+CHEMBL1906,Serine/threonine-protein kinase RAF,IC50,1230,1998,2024,26,False
+CHEMBL232,Alpha-1b adrenergic receptor,Ki,1229,1995,2024,30,False
+CHEMBL239,Peroxisome proliferator-activated receptor alpha,EC50,1229,2001,2023,23,True
+CHEMBL240,HERG,Ki,1221,2001,2022,21,False
+CHEMBL3759,Histamine H4 receptor,Ki,1202,2003,2024,22,False
+CHEMBL344,Melanin-concentrating hormone receptor 1,Ki,1199,2004,2017,13,False
+CHEMBL3024,Serine/threonine-protein kinase PLK1,IC50,1197,2006,2024,19,False
+CHEMBL4302,P-glycoprotein 1,IC50,1196,2000,2024,21,False
+CHEMBL2176771,Complement factor D,IC50,1184,2012,2023,10,False
+CHEMBL4860,Apoptosis regulator Bcl-2,Ki,1182,2001,2023,19,False
+CHEMBL2014,Nociceptin receptor,Ki,1164,1994,2023,23,False
+CHEMBL252,Endothelin receptor ET-A,IC50,1163,1992,2023,27,False
+CHEMBL216,Muscarinic acetylcholine receptor M1,Ki,1158,1991,2024,34,False
+CHEMBL2326,Carbonic anhydrase VII,Ki,1155,2005,2023,19,False
+CHEMBL4142,Fibroblast growth factor receptor 2,IC50,1148,2002,2024,20,False
+CHEMBL2056,Dopamine D1 receptor,Ki,1139,1989,2024,33,False
+CHEMBL4005,PI3-kinase p110-alpha subunit,Ki,1132,2005,2023,14,True
+CHEMBL3706,ADAM17,IC50,1130,1999,2021,21,False
+CHEMBL3231,Rho-associated protein kinase 1,IC50,1119,2005,2024,19,False
+CHEMBL3837,Cathepsin L,IC50,1113,1995,2024,27,False
+CHEMBL3983,Dual specificity protein kinase TTK,IC50,1113,2010,2024,15,False
+CHEMBL231,Histamine H1 receptor,Ki,1108,1993,2024,28,True
+CHEMBL223,Alpha-1d adrenergic receptor,Ki,1098,1995,2024,30,False
+CHEMBL4441,C-X-C chemokine receptor type 3,IC50,1095,2005,2023,12,False
+CHEMBL3988583,Sepiapterin reductase,IC50,1069,2015,2020,4,False
+CHEMBL2047,Bile acid receptor FXR,EC50,1067,2000,2023,20,True
+CHEMBL288,Phosphodiesterase 4D,IC50,1067,1998,2024,24,False
+CHEMBL3105,Poly [ADP-ribose] polymerase-1,Ki,1063,2000,2023,16,False
+CHEMBL6009,Diacylglycerol O-acyltransferase 1,IC50,1063,2008,2022,14,False
+CHEMBL2637,c-Jun N-terminal kinase 3,IC50,1060,2003,2024,22,False
+CHEMBL4198,Inhibitor of apoptosis protein 3,IC50,1055,2004,2023,16,False
+CHEMBL2487,Amyloid-beta A4 protein,IC50,1050,2000,2024,19,False
+CHEMBL3976,Dipeptidyl peptidase II,IC50,1045,1996,2023,19,False
+CHEMBL4979,Sodium/glucose cotransporter 1,IC50,1043,2005,2023,18,False
+CHEMBL1966,Dihydroorotate dehydrogenase,IC50,1041,1998,2024,21,False
+CHEMBL1741186,Nuclear receptor ROR-gamma,EC50,1021,2013,2023,11,False
+CHEMBL4361,Induced myeloid leukemia cell differentiation protein Mcl-1,Ki,1018,2006,2024,19,False
+CHEMBL1991,Inhibitor of nuclear factor kappa B kinase beta subunit,IC50,1017,2002,2024,22,False
+CHEMBL4439,TGF-beta receptor type I,IC50,1011,2002,2024,22,False
+CHEMBL298,Cholecystokinin B receptor,IC50,1007,1987,2021,27,False
+CHEMBL308,Cyclin-dependent kinase 1,IC50,1006,1997,2023,26,False
+CHEMBL331,Cyclin-dependent kinase 4,IC50,996,2000,2024,23,False
+CHEMBL5393,ATP-binding cassette sub-family G member 2,IC50,996,2007,2023,17,False
+CHEMBL5071,G protein-coupled receptor 44,Ki,991,2005,2023,15,False
+CHEMBL3142,DNA-dependent protein kinase,IC50,983,2001,2024,21,False
+CHEMBL3880,Heat shock protein HSP 90-alpha,IC50,976,2005,2024,17,False
+CHEMBL4662,Proteasome Macropain subunit MB1,IC50,967,2006,2023,14,False
+CHEMBL4158,Fatty acid synthase,IC50,966,2006,2023,13,False
+CHEMBL3820,Hexokinase type IV,EC50,962,2005,2022,13,False
+CHEMBL5407,Serine/threonine-protein kinase PIM3,IC50,962,2007,2024,17,False
+CHEMBL2146302,"Glutaminase kidney isoform, mitochondrial",IC50,959,2012,2023,10,False
+CHEMBL4657,Dipeptidyl peptidase VIII,IC50,951,2004,2023,17,False
+CHEMBL248,Leukocyte elastase,Ki,949,1977,2021,32,False
+CHEMBL4409,Phosphodiesterase 10A,Ki,944,2005,2023,12,False
+CHEMBL5697,Egl nine homolog 1,IC50,936,2006,2023,17,False
+CHEMBL209,Trypsin I,Ki,930,1990,2018,17,False
+CHEMBL3116,Cyclin-dependent kinase 9,IC50,926,2006,2024,18,False
+CHEMBL2431,Serine/threonine-protein kinase AKT2,IC50,920,2005,2024,20,False
+CHEMBL2334,Caspase-3,IC50,916,1998,2022,23,False
+CHEMBL4128,Tyrosine-protein kinase TIE-2,IC50,913,2000,2024,24,False
+CHEMBL1983,Serotonin 1d (5-HT1d) receptor,Ki,909,1990,2024,33,False
+CHEMBL1868,Vascular endothelial growth factor receptor 1,IC50,897,1999,2024,26,False
+CHEMBL1163125,Bromodomain-containing protein 4,Ki,894,2013,2023,10,False
+CHEMBL1946,Melatonin receptor 1B,Ki,885,1997,2024,24,False
+CHEMBL1945,Melatonin receptor 1A,Ki,883,1997,2023,24,False
+CHEMBL1871,Androgen Receptor,Ki,881,1996,2023,26,True
+CHEMBL4462,NAD-dependent deacetylase sirtuin 2,IC50,875,2004,2023,20,False
+CHEMBL2034,Glucocorticoid receptor,Ki,873,1996,2023,23,True
+CHEMBL2652,Phosphodiesterase 2A,IC50,864,1985,2022,26,False
+CHEMBL3691,Autotaxin,IC50,861,2006,2024,16,False
+CHEMBL4523403,Kinesin-like protein KIF18A,IC50,860,2020,2022,3,False
+CHEMBL2000,Plasma kallikrein,IC50,855,1992,2024,20,False
+CHEMBL208,Progesterone receptor,IC50,850,1995,2022,23,False
+CHEMBL1785,Endothelin receptor ET-B,IC50,838,1992,2023,23,False
+CHEMBL2971,Tyrosine-protein kinase JAK2,Ki,837,2008,2024,15,True
+CHEMBL4578,Maternal embryonic leucine zipper kinase,IC50,832,2007,2024,11,False
+CHEMBL4860,Apoptosis regulator Bcl-2,IC50,832,2001,2023,20,False
+CHEMBL3979,Peroxisome proliferator-activated receptor delta,EC50,831,2001,2023,21,True
+CHEMBL4794,Vanilloid receptor,Ki,831,1995,2023,19,False
+CHEMBL1908,Cytochrome P450 11B1,IC50,828,2005,2021,15,False
+CHEMBL6164,Tankyrase-1,IC50,826,2008,2023,15,False
+CHEMBL4191,Monoglyceride lipase,IC50,822,2005,2024,18,False
+CHEMBL3524,Histone deacetylase 4,IC50,819,2003,2024,22,False
+CHEMBL333,Matrix metalloproteinase-2,Ki,814,1993,2023,30,False
+CHEMBL1900,Aldose reductase,IC50,811,1985,2023,27,False
+CHEMBL4895,Tyrosine-protein kinase receptor UFO,IC50,810,2006,2024,19,False
+CHEMBL249,Neurokinin 1 receptor,Ki,808,1992,2022,28,False
+CHEMBL253,Cannabinoid CB2 receptor,IC50,806,2005,2023,19,False
+CHEMBL3864,Protein-tyrosine phosphatase 2C,IC50,796,2001,2023,18,False
+CHEMBL2525,Beta secretase 2,IC50,793,2004,2022,17,False
+CHEMBL3837,Cathepsin L,Ki,789,1995,2023,26,False
+CHEMBL2252,Dipeptidyl peptidase I,IC50,786,2006,2022,12,False
+CHEMBL6115,Lysosomal protective protein,IC50,784,2007,2015,4,False
+CHEMBL2534,3-phosphoinositide dependent protein kinase-1,IC50,780,2004,2023,17,False
+CHEMBL5936,Toll-like receptor 7,EC50,775,2011,2024,12,False
+CHEMBL2208,MAP kinase-activated protein kinase 2,IC50,772,2000,2024,22,False
+CHEMBL3920,Protein kinase C theta,IC50,772,2003,2024,19,False
+CHEMBL2189110,Histone-lysine N-methyltransferase EZH2,IC50,769,2012,2024,12,False
+CHEMBL4204,MAP kinase signal-integrating kinase 2,IC50,769,2007,2024,16,False
+CHEMBL2041,Tyrosine-protein kinase receptor RET,IC50,768,2006,2024,19,False
+CHEMBL2959,Tyrosine-protein kinase ITK/TSK,IC50,768,2002,2024,20,False
+CHEMBL4581,Kinesin-like protein 1,IC50,766,2005,2023,17,False
+CHEMBL3286,Urokinase-type plasminogen activator,Ki,765,1983,2022,27,False
+CHEMBL2835,Tyrosine-protein kinase JAK1,Ki,762,2012,2024,12,True
+CHEMBL4588,Matrix metalloproteinase 8,IC50,762,1997,2023,25,False
+CHEMBL4739695,N6-adenosine-methyltransferase catalytic subunit,IC50,759,2020,2023,4,False
+CHEMBL1985,Glucagon receptor,IC50,757,1999,2021,16,False
+CHEMBL4681,Aldo-keto-reductase family 1 member C3,IC50,756,2005,2023,16,False
+CHEMBL218,Cannabinoid CB1 receptor,IC50,754,1999,2023,21,False
+CHEMBL1867,Alpha-2a adrenergic receptor,Ki,751,1993,2024,32,False
+CHEMBL1898,Serotonin 1b (5-HT1b) receptor,Ki,747,1994,2024,29,False
+CHEMBL3587,Dual specificity mitogen-activated protein kinase kinase 1,IC50,740,1998,2024,26,False
+CHEMBL4072,Cathepsin B,IC50,739,1995,2024,28,False
+CHEMBL6154,Tankyrase-2,IC50,737,2010,2023,13,False
+CHEMBL225,Serotonin 2c (5-HT2c) receptor,IC50,731,1990,2023,29,False
+CHEMBL239,Peroxisome proliferator-activated receptor alpha,IC50,731,2001,2023,20,False
+CHEMBL4224,Dual specificity protein kinase CLK1,IC50,728,2008,2024,17,False
+CHEMBL205,Carbonic anhydrase II,IC50,727,1987,2023,28,False
+CHEMBL5543,Dual specificity tyrosine-phosphorylation-regulated kinase 1B,IC50,725,2011,2024,14,False
+CHEMBL5147,Ephrin type-B receptor 4,IC50,720,2006,2024,18,False
+CHEMBL1980,Sodium channel protein type V alpha subunit,IC50,719,1995,2024,20,False
+CHEMBL3861,Pyruvate dehydrogenase kinase isoform 2,IC50,717,2014,2021,6,False
+CHEMBL321,Matrix metalloproteinase 9,Ki,716,1993,2023,28,False
+CHEMBL3922,Methionine aminopeptidase 2,IC50,716,2003,2023,16,False
+CHEMBL202,Dihydrofolate reductase,IC50,714,1979,2023,39,False
+CHEMBL1981,Insulin receptor,IC50,712,1998,2024,23,False
+CHEMBL1835,Thromboxane-A synthase,IC50,709,1979,2023,25,False
+CHEMBL2327,Neurokinin 2 receptor,Ki,709,1994,2023,26,False
+CHEMBL236,Delta opioid receptor,IC50,709,1987,2022,32,False
+CHEMBL224,Serotonin 2a (5-HT2a) receptor,IC50,703,1995,2024,28,False
+CHEMBL1855,Gonadotropin-releasing hormone receptor,Ki,696,2000,2017,10,False
+CHEMBL4616,Ghrelin receptor,IC50,695,1998,2024,20,False
+CHEMBL1821,Muscarinic acetylcholine receptor M4,Ki,692,1992,2024,28,False
+CHEMBL1862,Tyrosine-protein kinase ABL,Ki,691,2006,2020,14,True
+CHEMBL4481,"Nitric oxide synthase, inducible",IC50,686,1995,2023,23,False
+CHEMBL4550,5-lipoxygenase activating protein,IC50,686,1992,2023,19,False
+CHEMBL3568,"Nitric-oxide synthase, brain",IC50,684,1996,2022,21,False
+CHEMBL259,Melanocortin receptor 4,IC50,681,1995,2023,22,False
+CHEMBL3974,Proteinase-activated receptor 1,IC50,678,1995,2023,20,False
+CHEMBL2292,Dual-specificity tyrosine-phosphorylation regulated kinase 1A,EC50,677,2020,2020,1,False
+CHEMBL4306,Voltage-gated potassium channel subunit Kv1.5,IC50,677,2001,2024,16,False
+CHEMBL4506,NAD-dependent deacetylase sirtuin 1,IC50,674,2005,2023,19,False
+CHEMBL1994,Mineralocorticoid receptor,IC50,671,1996,2022,19,False
+CHEMBL287,Sigma opioid receptor,IC50,671,1990,2023,22,False
+CHEMBL3807,T-cell protein-tyrosine phosphatase,IC50,668,2001,2024,23,False
+CHEMBL4561,Neuropeptide Y receptor type 5,IC50,667,1999,2023,11,False
+CHEMBL1855,Gonadotropin-releasing hormone receptor,IC50,663,1998,2023,24,False
+CHEMBL3522,Cytochrome P450 17A1,IC50,663,1995,2020,22,False
+CHEMBL2820,Coagulation factor XI,Ki,661,2007,2023,14,False
+CHEMBL2789,Estradiol 17-beta-dehydrogenase 2,IC50,660,1994,2023,18,False
+CHEMBL283,Matrix metalloproteinase 3,Ki,659,1993,2023,26,False
+CHEMBL1075104,Leucine-rich repeat serine/threonine-protein kinase 2,Ki,654,2012,2023,10,False
+CHEMBL4026,Signal transducer and activator of transcription 3,IC50,642,2003,2023,18,False
+CHEMBL1908389,Mitogen-activated protein kinase kinase kinase 12,Ki,639,2014,2017,3,False
+CHEMBL332,Matrix metalloproteinase-1,Ki,639,1990,2022,26,False
+CHEMBL2337,Glycine transporter 1,IC50,638,2001,2020,14,False
+CHEMBL4225,Dual specificity protein kinase CLK2,EC50,636,2020,2020,1,False
+CHEMBL1889,Vasopressin V1a receptor,Ki,631,1994,2023,23,False
+CHEMBL2434,Interleukin-8 receptor B,IC50,631,2001,2023,20,False
+CHEMBL4429,Neurokinin 3 receptor,Ki,630,1996,2016,16,False
+CHEMBL4179,c-Jun N-terminal kinase 2,IC50,627,1998,2024,27,False
+CHEMBL5555,Acyl-CoA desaturase,IC50,626,2007,2022,12,False
+CHEMBL3012,Phosphodiesterase 7A,IC50,622,2000,2023,17,False
+CHEMBL4766,Pyruvate dehydrogenase kinase isoform 1,IC50,620,2000,2023,16,False
+CHEMBL227,Type-1 angiotensin II receptor,IC50,618,1994,2023,22,False
+CHEMBL2916,Telomerase reverse transcriptase,IC50,616,1997,2023,25,False
+CHEMBL4793,Dipeptidyl peptidase IX,IC50,615,2004,2023,16,False
+CHEMBL5023,p53-binding protein Mdm-2,Ki,615,2006,2023,15,False
+CHEMBL1293292,ATP-sensitive inward rectifier potassium channel 1,IC50,614,2012,2022,9,False
+CHEMBL3975,"Fructose-1,6-bisphosphatase",IC50,608,2001,2022,14,False
+CHEMBL5080,Endothelial lipase,IC50,608,2009,2020,9,False
+CHEMBL3181,Estradiol 17-beta-dehydrogenase 1,IC50,607,1994,2023,18,False
+CHEMBL5888,Mitogen-activated protein kinase kinase kinase 14,Ki,605,2015,2023,7,False
+CHEMBL1801,Plasminogen,Ki,603,1978,2022,29,False
+CHEMBL299,Protein kinase C alpha,IC50,603,1994,2024,29,False
+CHEMBL4644,Melanocortin receptor 3,Ki,600,2001,2023,15,False
+CHEMBL2954,Cathepsin S,Ki,598,1992,2023,23,False
+CHEMBL4226,Dual specificity protein kinase CLK3,EC50,598,2020,2020,1,False
+CHEMBL2035,Muscarinic acetylcholine receptor M5,Ki,597,1999,2024,25,False
+CHEMBL4105907,Sigma intracellular receptor 2,Ki,597,2016,2024,9,False
+CHEMBL2140,"Tryptophan 2,3-dioxygenase",IC50,595,2012,2023,10,False
+CHEMBL335,Protein-tyrosine phosphatase 1B,Ki,594,1998,2024,26,False
+CHEMBL2001,Purinergic receptor P2Y12,Ki,592,2007,2022,7,False
+CHEMBL4508,Glutaminyl-peptide cyclotransferase,IC50,587,2013,2024,10,False
+CHEMBL1916,Alpha-2c adrenergic receptor,Ki,585,1994,2024,31,False
+CHEMBL4302,P-glycoprotein 1,EC50,585,2007,2023,16,False
+CHEMBL5971,Smoothened homolog,IC50,585,2006,2022,12,False
+CHEMBL3629,Casein kinase II alpha,IC50,578,2003,2024,20,False
+CHEMBL4072,Cathepsin B,Ki,576,1995,2023,26,False
+CHEMBL206,Estrogen receptor alpha,EC50,572,2001,2024,22,False
+CHEMBL4051,Cystic fibrosis transmembrane conductance regulator,EC50,572,2007,2024,15,False
+CHEMBL233,Mu opioid receptor,IC50,571,1997,2023,24,False
+CHEMBL3869,Matrix metalloproteinase 14,IC50,571,1998,2023,23,False
+CHEMBL2189121,GTPase KRas,IC50,569,2013,2024,10,False
+CHEMBL3473,C-C chemokine receptor type 3,IC50,569,2001,2020,13,False
+CHEMBL268,Cathepsin K,Ki,568,1995,2023,26,False
+CHEMBL254,Phosphodiesterase 4A,IC50,567,1998,2024,24,False
+CHEMBL3510,Carbonic anhydrase XIV,Ki,563,2005,2021,17,False
+CHEMBL4792,Orexin receptor 2,IC50,560,2003,2020,7,False
+CHEMBL2598,Protein kinase C iota,IC50,559,2007,2021,8,False
+CHEMBL4618,Leukotriene A4 hydrolase,IC50,556,1991,2023,21,False
+CHEMBL4308,Bradykinin B1 receptor,Ki,555,2000,2014,12,False
+CHEMBL4625,Apoptosis regulator Bcl-X,IC50,550,2003,2023,19,False
+CHEMBL2527,Serine/threonine-protein kinase Chk2,IC50,549,2004,2022,19,False
+CHEMBL284,Dipeptidyl peptidase IV,Ki,548,1996,2023,20,False
+CHEMBL2842,Serine/threonine-protein kinase mTOR,Ki,548,2008,2023,14,False
+CHEMBL1811,Prostanoid EP1 receptor,IC50,547,2000,2015,11,False
+CHEMBL4376,Dual-specificity tyrosine-phosphorylation regulated kinase 2,IC50,547,2007,2024,16,False
+CHEMBL5462,Baculoviral IAP repeat-containing protein 2,IC50,546,2008,2023,13,False
+CHEMBL210,Beta-2 adrenergic receptor,Ki,545,1991,2024,28,False
+CHEMBL2413,C-C chemokine receptor type 1,IC50,542,2001,2023,18,False
+CHEMBL4625,Apoptosis regulator Bcl-X,Ki,540,2004,2023,18,False
+CHEMBL4616,Ghrelin receptor,Ki,539,1996,2022,15,False
+CHEMBL4203,Dual specificity protein kinase CLK4,IC50,537,2009,2024,14,False
+CHEMBL208,Progesterone receptor,Ki,536,1996,2021,22,False
+CHEMBL2321613,Potassium channel subfamily K member 3,IC50,536,2013,2022,6,False
+CHEMBL4804,Dual specificity phosphatase Cdc25B,IC50,536,1999,2024,21,False
+CHEMBL3535,Phosphodiesterase 9A,IC50,533,2005,2023,14,False
+CHEMBL4777,Neuropeptide Y receptor type 1,Ki,533,1993,2021,21,False
+CHEMBL2828,Casein kinase I delta,IC50,532,2004,2024,20,False
+CHEMBL5747,CREB-binding protein,IC50,530,2011,2024,14,False
+CHEMBL2007,Platelet-derived growth factor receptor alpha,IC50,525,2002,2024,21,False
+CHEMBL2492,Neuronal acetylcholine receptor protein alpha-7 subunit,Ki,522,1997,2023,20,False
+CHEMBL4588,Matrix metalloproteinase 8,Ki,522,1995,2022,20,False
+CHEMBL1075319,Transient receptor potential cation channel subfamily M member 8,IC50,519,2007,2023,13,False
+CHEMBL220,Acetylcholinesterase,Ki,519,1997,2024,24,False
+CHEMBL4803,"Nitric-oxide synthase, endothelial",IC50,519,1995,2021,20,False
+CHEMBL4599,Tyrosine kinase non-receptor protein 2,IC50,512,2007,2024,14,False
+CHEMBL2010631,C-X-C chemokine receptor type 7,EC50,511,2015,2024,6,False
+CHEMBL2049,Oxytocin receptor,Ki,510,1992,2023,24,False
+CHEMBL2996,Protein kinase C delta,IC50,510,1994,2023,22,False
+CHEMBL6032,"Histone-lysine N-methyltransferase, H3 lysine-9 specific 3",IC50,510,2008,2024,17,False
+CHEMBL2820,Coagulation factor XI,IC50,508,2002,2024,16,False
+CHEMBL6120,Solute carrier family 22 member 12,IC50,508,2007,2023,10,False
+CHEMBL340,Cytochrome P450 3A4,IC50,505,2004,2024,11,False
+CHEMBL2107,C-X-C chemokine receptor type 4,IC50,504,1999,2023,19,False
+CHEMBL2321630,"Alpha-1,6-mannosyl-glycoprotein 2-beta-N-acetylglucosaminyltransferase",IC50,503,2013,2024,7,False
+CHEMBL210,Beta-2 adrenergic receptor,IC50,500,1996,2023,21,False
+CHEMBL2568,Liver glycogen phosphorylase,IC50,499,1998,2016,14,False
+CHEMBL1792,Somatostatin receptor 5,IC50,498,1997,2019,20,False
+CHEMBL2525,Beta secretase 2,Ki,498,2005,2021,11,False
+CHEMBL1978,Cytochrome P450 19A1,Ki,497,1978,2022,29,False
+CHEMBL1800,Corticotropin releasing factor receptor 1,IC50,496,2000,2022,15,False
+CHEMBL3797,Serine-protein kinase ATM,IC50,496,2006,2023,12,False
+CHEMBL6175,Lysine-specific demethylase 4C,IC50,494,2010,2022,12,False
+CHEMBL4898,Neurotrophic tyrosine kinase receptor type 2,IC50,492,2006,2024,18,False
+CHEMBL4937,Casein kinase I epsilon,IC50,490,2007,2024,13,False
+CHEMBL2000,Plasma kallikrein,Ki,487,1997,2023,23,False
+CHEMBL2611,Furin,Ki,487,1995,2023,13,False
+CHEMBL298,Cholecystokinin B receptor,Ki,486,1989,2018,16,False
+CHEMBL4296013,Interleukin-23 receptor,IC50,484,2017,2018,2,False
+CHEMBL213,Beta-1 adrenergic receptor,IC50,483,1982,2023,22,False
+CHEMBL2285,ADAMTS5,IC50,483,2007,2022,13,False
+CHEMBL4641,Voltage-gated T-type calcium channel alpha-1G subunit,IC50,483,2004,2023,17,False
+CHEMBL5366,Poly [ADP-ribose] polymerase 2,IC50,483,2008,2023,14,False
+CHEMBL2002,Inosine-5'-monophosphate dehydrogenase 2,IC50,482,1996,2022,14,False
+CHEMBL3559,Steryl-sulfatase,IC50,482,1993,2024,27,False
+CHEMBL3795,Melanocortin receptor 1,Ki,479,2002,2023,17,False
+CHEMBL237,Kappa opioid receptor,IC50,477,1983,2023,28,False
+CHEMBL5491,Serine/threonine-protein kinase WEE1,IC50,477,2005,2023,13,False
+CHEMBL4393,Matrix metalloproteinase 12,IC50,473,2000,2023,20,False
+CHEMBL1808,Angiotensin-converting enzyme,IC50,472,1980,2023,35,False
+CHEMBL235,Peroxisome proliferator-activated receptor gamma,Ki,471,1996,2023,25,False
+CHEMBL4303,Heat shock protein HSP 90-beta,IC50,471,2009,2023,11,False
+CHEMBL4801,Caspase-1,IC50,470,1997,2022,22,False
+CHEMBL1942,Alpha-2b adrenergic receptor,Ki,469,1994,2024,27,False
+CHEMBL299,Protein kinase C alpha,Ki,469,1993,2022,26,False
+CHEMBL4835,L-lactate dehydrogenase A chain,IC50,468,2011,2023,11,False
+CHEMBL5112,GABA receptor alpha-5 subunit,Ki,468,2004,2023,8,False
+CHEMBL1825,TNF-alpha,IC50,467,2013,2021,8,False
+CHEMBL2850,Glycogen synthase kinase-3 alpha,IC50,467,2001,2024,20,False
+CHEMBL3706,ADAM17,Ki,466,2001,2018,12,False
+CHEMBL4225,Dual specificity protein kinase CLK2,IC50,465,2011,2024,13,False
+CHEMBL3798,Calcitonin gene-related peptide type 1 receptor,Ki,463,2006,2021,10,False
+CHEMBL1795177,Histone-lysine N-methyltransferase SUV39H2,IC50,462,2013,2018,4,False
+CHEMBL206,Estrogen receptor alpha,Ki,461,1999,2024,23,False
+CHEMBL4718,MAP kinase-interacting serine/threonine-protein kinase MNK1,IC50,461,2007,2023,14,False
+CHEMBL6007,Transient receptor potential cation channel subfamily A member 1,IC50,456,2012,2024,12,False
+CHEMBL2016,Coagulation factor IX,Ki,453,2001,2019,13,False
+CHEMBL245,Muscarinic acetylcholine receptor M3,IC50,453,1997,2022,19,False
+CHEMBL4361,Induced myeloid leukemia cell differentiation protein Mcl-1,IC50,453,2006,2023,18,False
+CHEMBL4523357,Ubiquitin carboxyl-terminal hydrolase 30,IC50,451,2017,2018,2,False
+CHEMBL4093,LXR-beta,IC50,448,2005,2020,12,False
+CHEMBL1293289,Bromodomain-containing protein 2,IC50,445,2011,2024,14,False
+CHEMBL4523156,Ubiquitin carboxyl-terminal hydrolase 19,IC50,445,2020,2022,2,False
+CHEMBL1941,Histamine H2 receptor,Ki,444,1995,2024,20,False
+CHEMBL1955,Vascular endothelial growth factor receptor 3,IC50,444,2002,2024,22,False
+CHEMBL4805,P2X purinoceptor 7,Ki,443,2013,2021,7,False
+CHEMBL1836,Prostanoid EP4 receptor,Ki,442,1999,2023,21,False
+CHEMBL1899,Serotonin 3a (5-HT3a) receptor,Ki,442,1990,2024,24,False
+CHEMBL4879459,E3 ubiquitin-protein ligase CBL-B,IC50,442,2019,2024,5,False
+CHEMBL3468,Caspase-7,IC50,440,2002,2021,14,False
+CHEMBL3351,Acetyl-CoA carboxylase 1,IC50,437,2006,2024,16,False
+CHEMBL3514,LDL-associated phospholipase A2,IC50,437,2000,2023,15,False
+CHEMBL3392948,Solute carrier family 40 member 1,IC50,435,2014,2018,3,False
+CHEMBL1075145,Transitional endoplasmic reticulum ATPase,IC50,431,2010,2023,11,False
+CHEMBL2039,Monoamine oxidase B,Ki,431,1990,2023,21,False
+CHEMBL2311243,D-3-phosphoglycerate dehydrogenase,IC50,430,2017,2023,5,False
+CHEMBL4073,Matrix metalloproteinase 7,IC50,430,1996,2023,25,False
+CHEMBL5408,Serine/threonine-protein kinase TBK1,IC50,428,2009,2024,14,False
+CHEMBL4523,Serine/threonine-protein kinase PIM2,Ki,427,2008,2024,12,False
+CHEMBL3227,Metabotropic glutamate receptor 5,Ki,424,2006,2019,13,False
+CHEMBL1951,Monoamine oxidase A,Ki,422,1990,2023,22,False
+CHEMBL3119,Transient receptor potential cation channel subfamily V member 4,IC50,422,2013,2023,9,False
+CHEMBL4315,Purinergic receptor P2Y1,Ki,422,2003,2023,12,False
+CHEMBL1795186,Bromodomain-containing protein 3,IC50,421,2011,2024,14,False
+CHEMBL3638334,Opioid growth factor receptor-like protein 1,Ki,420,2013,2016,4,False
+CHEMBL3227,Metabotropic glutamate receptor 5,IC50,417,2002,2019,12,False
+CHEMBL3589,Adenosine kinase,IC50,417,2000,2021,16,False
+CHEMBL1929,Xanthine dehydrogenase,IC50,416,1977,2023,24,False
+CHEMBL209,Trypsin I,IC50,416,1986,2016,16,False
+CHEMBL2028,Somatostatin receptor 3,IC50,415,1998,2017,17,False
+CHEMBL5024,Serine-protein kinase ATR,IC50,415,2006,2023,16,False
+CHEMBL5805,Toll-like receptor 8,EC50,413,2013,2023,10,False
+CHEMBL2808,LXR-alpha,IC50,411,2005,2021,15,False
+CHEMBL2001,Purinergic receptor P2Y12,IC50,410,2001,2023,13,False
+CHEMBL3202,Prolyl endopeptidase,IC50,410,1994,2023,22,False
+CHEMBL5331,Proto-oncogene tyrosine-protein kinase MER,IC50,410,2009,2024,15,False
+CHEMBL1947,Thyroid hormone receptor beta-1,IC50,409,2002,2020,11,False
+CHEMBL2508,Cyclin-dependent kinase 6,IC50,408,2005,2024,16,False
+CHEMBL5113,Orexin receptor 1,IC50,408,2003,2019,7,False
+CHEMBL5393,ATP-binding cassette sub-family G member 2,EC50,408,2008,2023,11,False
+CHEMBL4789,Carbonic anhydrase VA,Ki,407,2005,2023,19,False
+CHEMBL1875,Serotonin 4 (5-HT4) receptor,Ki,400,1995,2023,19,False
+CHEMBL4523377,Stimulator of interferon genes protein,EC50,400,2016,2023,6,False

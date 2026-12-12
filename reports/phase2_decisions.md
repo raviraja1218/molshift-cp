@@ -97,3 +97,32 @@ Where a compound has multiple activity records, the curated table retains n_reco
 label_sd alongside the aggregated median pChEMBL. This makes per-molecule label noise
 available to Phase 6 as a confounder, and lets "wrong" be distinguished from "honestly
 uncertain" at molecule level rather than only per endpoint.
+
+## Record locations, deviating from the written plan
+
+The plan placed provenance.csv under data/interim/ and download_manifest.json under
+artifacts/processed/. Both directories are gitignored, which would leave the provenance
+table and the locked endpoint manifest on one disk only and break the Phase 9
+requirement that make reproduce work on a clean checkout. Both now live under
+results/metrics/, which the project tree designates as committed.
+
+Files moved: provenance.csv, endpoint_manifest.csv, chembl_target_selection.csv,
+chembl_target_survey.csv, chembl_candidates_with_families.csv, replicate_noise_survey.csv,
+assay_format_diagnosis.csv, target_families.csv. artifacts/interim/ now holds only
+genuinely disposable intermediates.
+
+## CHECKSUMS.sha256 scope
+
+CHECKSUMS.sha256 describes files that currently exist in the store. The line for
+chembl_35_sqlite.tar.gz was removed when the archive was deleted after extraction, since
+a checksum file containing entries for absent files cannot satisfy lock condition 1. The
+archive's SHA-256, and the fact that it verified against EBI's published checksum before
+extraction, are retained in provenance.csv as the audit trail.
+
+## TDC provenance form
+
+PyTDC resolves its own downloads internally, so the stored artefact is the exported CSV
+rather than the raw upstream file. Provenance records the exact reproducing call, for
+example PyTDC==1.1.15:tdc.single_pred.ADME(name='caco2_wang').get_data(). Raw TDC
+archives were never placed in the store. Per-dataset licences are enumerated in the TDC
+datasheet at step 2.5.

@@ -1,0 +1,31 @@
+target_chembl_id,target_name,assay_type,n_compounds,n_replicate_cmpds,pct_zero_spread,n_usable,sd_median,sd_q25,sd_q75,spread_median
+CHEMBL279,Vascular endothelial growth factor receptor 2,IC50,8305,242,40.9,143,0.329,0.099,0.659,0.62
+CHEMBL203,Epidermal growth factor receptor erbB1,IC50,7438,352,21.3,277,0.558,0.106,0.958,0.91
+CHEMBL240,HERG,IC50,7353,145,13.1,126,0.386,0.127,0.75,0.635
+CHEMBL205,Carbonic anhydrase II,Ki,6929,175,7.4,162,0.62,0.194,0.953,0.975
+CHEMBL217,Dopamine D2 receptor,Ki,6903,261,12.3,229,0.339,0.134,0.566,0.56
+CHEMBL4822,Beta-secretase 1,IC50,6818,371,13.2,322,0.396,0.163,0.665,0.61
+CHEMBL261,Carbonic anhydrase I,Ki,6428,119,0.8,118,0.476,0.085,1.028,0.68
+CHEMBL325,Histone deacetylase 1,IC50,6166,248,9.7,224,0.22,0.057,0.527,0.33
+CHEMBL4296,Sodium channel protein type IX alpha subunit,IC50,5821,132,1.5,130,0.438,0.189,0.683,0.73
+CHEMBL220,Acetylcholinesterase,IC50,5299,154,18.2,126,0.361,0.144,0.793,0.59
+CHEMBL4005,PI3-kinase p110-alpha subunit,IC50,5158,77,11.7,68,0.388,0.173,0.605,0.66
+CHEMBL2971,Tyrosine-protein kinase JAK2,IC50,5132,75,4.0,72,1.016,0.579,1.382,2.04
+CHEMBL234,Dopamine D3 receptor,Ki,4721,225,19.1,182,0.318,0.098,0.564,0.545
+CHEMBL251,Adenosine A2a receptor,Ki,4548,120,6.7,112,0.301,0.12,0.529,0.47
+CHEMBL214,Serotonin 1a (5-HT1a) receptor,Ki,4442,95,8.4,87,0.283,0.141,0.649,0.49
+CHEMBL1865,Histone deacetylase 6,IC50,4329,156,13.5,135,0.389,0.109,0.689,0.58
+CHEMBL233,Mu opioid receptor,Ki,4327,108,3.7,104,0.308,0.124,0.611,0.52
+CHEMBL226,Adenosine A1 receptor,Ki,4185,99,4.0,95,0.332,0.076,0.866,0.61
+CHEMBL260,MAP kinase p38 alpha,IC50,4140,146,35.6,94,0.418,0.078,0.789,0.76
+CHEMBL2039,Monoamine oxidase B,IC50,4061,119,5.9,112,0.472,0.14,0.94,0.8
+CHEMBL5145,Serine/threonine-protein kinase B-raf,IC50,4032,119,5.9,112,0.406,0.25,0.601,0.73
+CHEMBL2842,Serine/threonine-protein kinase mTOR,IC50,3995,79,12.7,69,0.156,0.035,0.625,0.25
+CHEMBL230,Cyclooxygenase-2,IC50,3987,436,73.4,116,0.486,0.106,0.876,0.85
+CHEMBL2835,Tyrosine-protein kinase JAK1,IC50,3951,36,5.6,34,0.629,0.293,0.991,1.14
+CHEMBL253,Cannabinoid CB2 receptor,Ki,3879,119,37.8,74,0.305,0.071,0.633,0.525
+CHEMBL224,Serotonin 2a (5-HT2a) receptor,Ki,3821,68,7.4,63,0.371,0.131,0.554,0.7
+CHEMBL284,Dipeptidyl peptidase IV,IC50,3717,76,7.9,70,0.293,0.058,0.593,0.455
+CHEMBL237,Kappa opioid receptor,Ki,3649,91,9.9,82,0.34,0.08,0.618,0.52
+CHEMBL244,Coagulation factor X,Ki,3614,85,15.3,72,0.071,0.019,0.228,0.1
+CHEMBL4409,Phosphodiesterase 10A,IC50,3575,41,2.4,40,0.127,0.044,0.365,0.18

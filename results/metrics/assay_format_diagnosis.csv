@@ -1,0 +1,31 @@
+target_chembl_id,target_name,assay_type,n_formats,modal_format,pct_modal,n_usable_all,sd_all,n_usable_modal,sd_modal,sd_change
+CHEMBL279,Vascular endothelial growth factor receptor 2,IC50,5,single protein format,73.1,143,0.329,98,0.333,0.004
+CHEMBL203,Epidermal growth factor receptor erbB1,IC50,6,single protein format,52.2,277,0.558,133,0.502,-0.056
+CHEMBL240,HERG,IC50,6,single protein format,48.0,126,0.386,47,0.382,-0.004
+CHEMBL205,Carbonic anhydrase II,Ki,5,single protein format,95.9,162,0.62,154,0.607,-0.013
+CHEMBL217,Dopamine D2 receptor,Ki,7,cell-based format,64.7,229,0.339,76,0.492,0.153
+CHEMBL4822,Beta-secretase 1,IC50,3,single protein format,50.8,322,0.396,72,0.152,-0.244
+CHEMBL261,Carbonic anhydrase I,Ki,5,single protein format,96.0,118,0.476,117,0.492,0.016
+CHEMBL325,Histone deacetylase 1,IC50,4,single protein format,70.4,224,0.22,148,0.202,-0.018
+CHEMBL4296,Sodium channel protein type IX alpha subunit,IC50,4,cell-based format,69.1,130,0.438,75,0.502,0.064
+CHEMBL220,Acetylcholinesterase,IC50,5,single protein format,82.1,126,0.361,98,0.41,0.049
+CHEMBL4005,PI3-kinase p110-alpha subunit,IC50,3,single protein format,82.8,68,0.388,55,0.311,-0.077
+CHEMBL2971,Tyrosine-protein kinase JAK2,IC50,4,single protein format,84.9,72,1.016,50,0.638,-0.378
+CHEMBL234,Dopamine D3 receptor,Ki,6,cell-based format,67.1,182,0.318,97,0.269,-0.049
+CHEMBL251,Adenosine A2a receptor,Ki,5,cell-based format,73.3,112,0.301,52,0.283,-0.018
+CHEMBL214,Serotonin 1a (5-HT1a) receptor,Ki,6,cell-based format,58.5,87,0.283,33,0.283,0.0
+CHEMBL1865,Histone deacetylase 6,IC50,3,single protein format,68.4,135,0.389,80,0.387,-0.002
+CHEMBL233,Mu opioid receptor,Ki,4,cell-based format,61.3,104,0.308,52,0.365,0.057
+CHEMBL226,Adenosine A1 receptor,Ki,5,cell-based format,82.3,95,0.332,56,0.235,-0.097
+CHEMBL260,MAP kinase p38 alpha,IC50,4,single protein format,84.6,94,0.418,76,0.252,-0.166
+CHEMBL2039,Monoamine oxidase B,IC50,5,single protein format,53.9,112,0.472,61,0.453,-0.019
+CHEMBL5145,Serine/threonine-protein kinase B-raf,IC50,3,single protein format,55.6,112,0.406,25,0.41,0.004
+CHEMBL2842,Serine/threonine-protein kinase mTOR,IC50,5,single protein format,84.6,69,0.156,49,0.156,0.0
+CHEMBL230,Cyclooxygenase-2,IC50,5,single protein format,76.7,116,0.486,80,0.477,-0.009
+CHEMBL2835,Tyrosine-protein kinase JAK1,IC50,4,single protein format,89.7,34,0.629,20,0.526,-0.103
+CHEMBL253,Cannabinoid CB2 receptor,Ki,5,cell-based format,66.6,74,0.305,28,0.329,0.024
+CHEMBL224,Serotonin 2a (5-HT2a) receptor,Ki,6,cell-based format,49.8,63,0.371,24,0.311,-0.06
+CHEMBL284,Dipeptidyl peptidase IV,IC50,4,single protein format,74.8,70,0.293,44,0.315,0.022
+CHEMBL237,Kappa opioid receptor,Ki,4,cell-based format,73.5,82,0.34,44,0.5,0.16
+CHEMBL244,Coagulation factor X,Ki,4,single protein format,99.3,72,0.071,70,0.067,-0.004
+CHEMBL4409,Phosphodiesterase 10A,IC50,3,single protein format,55.2,40,0.127,20,0.394,0.267

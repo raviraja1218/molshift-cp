@@ -1,0 +1,52 @@
+endpoint_id,source,name,assay_type,task,n_pre_curation,year_min,year_max,n_years,family_l5,noise_sd,noise_n,noise_method,in_moleculeace
+CHEMBL279_IC50,chembl35,Vascular endothelial growth factor receptor 2,IC50,regression,8305,1999,2024,25,Tyrosine protein kinase VEGFR family,0.329,143,chembl_replicates,False
+CHEMBL203_IC50,chembl35,Epidermal growth factor receptor erbB1,IC50,regression,7438,1989,2024,35,Tyrosine protein kinase EGFR family,0.558,277,chembl_replicates,False
+CHEMBL240_IC50,chembl35,HERG,IC50,regression,7353,2003,2024,22,Voltage-gated potassium channel,0.386,126,chembl_replicates,False
+CHEMBL205_Ki,chembl35,Carbonic anhydrase II,Ki,regression,6929,1987,2024,31,Lyase,0.62,162,chembl_replicates,False
+CHEMBL217_Ki,chembl35,Dopamine D2 receptor,Ki,regression,6903,1988,2024,36,Dopamine receptor,0.339,229,chembl_replicates,False
+CHEMBL4822_IC50,chembl35,Beta-secretase 1,IC50,regression,6818,2002,2023,22,Aspartic protease A1A subfamily,0.396,322,chembl_replicates,False
+CHEMBL261_Ki,chembl35,Carbonic anhydrase I,Ki,regression,6428,1999,2024,26,Lyase,0.476,118,chembl_replicates,False
+CHEMBL325_IC50,chembl35,Histone deacetylase 1,IC50,regression,6166,2001,2024,24,HDAC class I,0.22,224,chembl_replicates,False
+CHEMBL4296_IC50,chembl35,Sodium channel protein type IX alpha subunit,IC50,regression,5821,2005,2023,18,Voltage-gated sodium channel,0.438,130,chembl_replicates,False
+CHEMBL220_IC50,chembl35,Acetylcholinesterase,IC50,regression,5299,1986,2024,38,Hydrolase,0.361,126,chembl_replicates,False
+CHEMBL4005_IC50,chembl35,PI3-kinase p110-alpha subunit,IC50,regression,5158,2004,2024,21,Transferase,0.388,68,chembl_replicates,False
+CHEMBL2971_IC50,chembl35,Tyrosine-protein kinase JAK2,IC50,regression,5132,2002,2024,21,Tyrosine protein kinase JakA family,1.016,72,chembl_replicates,False
+CHEMBL234_Ki,chembl35,Dopamine D3 receptor,Ki,regression,4721,1993,2024,32,Dopamine receptor,0.318,182,chembl_replicates,True
+CHEMBL251_Ki,chembl35,Adenosine A2a receptor,Ki,regression,4548,1989,2023,30,Adenosine receptor,0.301,112,chembl_replicates,False
+CHEMBL214_Ki,chembl35,Serotonin 1a (5-HT1a) receptor,Ki,regression,4442,1989,2024,34,Serotonin receptor,0.283,87,chembl_replicates,True
+CHEMBL1865_IC50,chembl35,Histone deacetylase 6,IC50,regression,4329,2003,2024,22,HDAC class IIb,0.389,135,chembl_replicates,False
+CHEMBL233_Ki,chembl35,Mu opioid receptor,Ki,regression,4327,1989,2024,31,Opioid receptor,0.308,104,chembl_replicates,True
+CHEMBL226_Ki,chembl35,Adenosine A1 receptor,Ki,regression,4185,1993,2023,29,Adenosine receptor,0.332,95,chembl_replicates,False
+CHEMBL260_IC50,chembl35,MAP kinase p38 alpha,IC50,regression,4140,1998,2024,27,CMGC protein kinase MAPK family,0.418,94,chembl_replicates,False
+CHEMBL2039_IC50,chembl35,Monoamine oxidase B,IC50,regression,4061,1996,2024,22,Oxidoreductase,0.472,112,chembl_replicates,False
+CHEMBL5145_IC50,chembl35,Serine/threonine-protein kinase B-raf,IC50,regression,4032,2006,2024,19,TKL protein kinase RAF family,0.406,112,chembl_replicates,False
+CHEMBL2842_IC50,chembl35,Serine/threonine-protein kinase mTOR,IC50,regression,3995,2000,2024,21,Atypical protein kinase PIKK family,0.156,69,chembl_replicates,False
+CHEMBL230_IC50,chembl35,Cyclooxygenase-2,IC50,regression,3987,1994,2024,31,Oxidoreductase,0.486,116,chembl_replicates,False
+CHEMBL2835_IC50,chembl35,Tyrosine-protein kinase JAK1,IC50,regression,3951,2000,2024,20,Tyrosine protein kinase JakA family,0.629,34,chembl_replicates,False
+CHEMBL253_Ki,chembl35,Cannabinoid CB2 receptor,Ki,regression,3879,1996,2024,28,Cannabinoid receptor,0.305,74,chembl_replicates,False
+CHEMBL224_Ki,chembl35,Serotonin 2a (5-HT2a) receptor,Ki,regression,3821,1994,2024,31,Serotonin receptor,0.371,63,chembl_replicates,False
+CHEMBL284_IC50,chembl35,Dipeptidyl peptidase IV,IC50,regression,3717,1996,2023,26,Serine protease S9B subfamily,0.293,70,chembl_replicates,False
+CHEMBL237_Ki,chembl35,Kappa opioid receptor,Ki,regression,3649,1989,2024,31,Opioid receptor,0.34,82,chembl_replicates,True
+CHEMBL244_Ki,chembl35,Coagulation factor X,Ki,regression,3614,1995,2023,27,Serine protease S1A subfamily,0.071,72,chembl_replicates,True
+CHEMBL4409_IC50,chembl35,Phosphodiesterase 10A,IC50,regression,3575,2005,2023,17,Phosphodiesterase 10A,0.127,40,chembl_replicates,False
+ames,tdc,ames,n/a,classification,7278,,,0,n/a,,,literature_pending,False
+bbb_martins,tdc,bbb_martins,n/a,classification,2030,,,0,n/a,,,literature_pending,False
+bioavailability_ma,tdc,bioavailability_ma,n/a,classification,640,,,0,n/a,,,literature_pending,False
+caco2_wang,tdc,caco2_wang,n/a,regression,910,,,0,n/a,,,literature_pending,False
+clearance_hepatocyte_az,tdc,clearance_hepatocyte_az,n/a,regression,1213,,,0,n/a,,,literature_pending,False
+clearance_microsome_az,tdc,clearance_microsome_az,n/a,regression,1102,,,0,n/a,,,literature_pending,False
+cyp2c9_substrate_carbonmangels,tdc,cyp2c9_substrate_carbonmangels,n/a,classification,669,,,0,n/a,,,literature_pending,False
+cyp2c9_veith,tdc,cyp2c9_veith,n/a,classification,12092,,,0,n/a,,,literature_pending,False
+cyp2d6_substrate_carbonmangels,tdc,cyp2d6_substrate_carbonmangels,n/a,classification,667,,,0,n/a,,,literature_pending,False
+cyp2d6_veith,tdc,cyp2d6_veith,n/a,classification,13130,,,0,n/a,,,literature_pending,False
+cyp3a4_substrate_carbonmangels,tdc,cyp3a4_substrate_carbonmangels,n/a,classification,670,,,0,n/a,,,literature_pending,False
+cyp3a4_veith,tdc,cyp3a4_veith,n/a,classification,12328,,,0,n/a,,,literature_pending,False
+dili,tdc,dili,n/a,classification,475,,,0,n/a,,,literature_pending,False
+half_life_obach,tdc,half_life_obach,n/a,regression,667,,,0,n/a,,,literature_pending,False
+hia_hou,tdc,hia_hou,n/a,classification,578,,,0,n/a,,,literature_pending,False
+ld50_zhu,tdc,ld50_zhu,n/a,regression,7385,,,0,n/a,,,literature_pending,False
+lipophilicity_astrazeneca,tdc,lipophilicity_astrazeneca,n/a,regression,4200,,,0,n/a,,,literature_pending,False
+pgp_broccatelli,tdc,pgp_broccatelli,n/a,classification,1218,,,0,n/a,,,literature_pending,False
+ppbr_az,tdc,ppbr_az,n/a,regression,1614,,,0,n/a,,,literature_pending,False
+solubility_aqsoldb,tdc,solubility_aqsoldb,n/a,regression,9982,,,0,n/a,,,literature_pending,False
+vdss_lombardo,tdc,vdss_lombardo,n/a,regression,1130,,,0,n/a,,,literature_pending,False

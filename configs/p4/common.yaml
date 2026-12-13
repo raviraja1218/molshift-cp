@@ -1,0 +1,29 @@
+# Phase 4 common settings. Shared by every model family so that differences
+# between families are the learner and nothing else.
+schema_version: 1
+
+# Early stopping needs a held-out set. It is carved out of the TRAIN partition
+# only - never from cal, never from test - and all three families fit on the
+# same carve, so rf is not quietly advantaged by seeing 10% more data than xgb.
+validation:
+  fraction: 0.10
+  grouping: constitution      # InChIKey block 1; never splits a group
+  seeded_by_run: true         # seed controls init, data order AND this carve
+  used_for: early_stopping_only
+  never_used_for: [conformal_calibration, hyperparameter_tuning]
+
+seeds: [0, 1, 2, 3, 4]
+
+features:
+  tabular:                    # rf, xgb
+    fingerprint: ecfp4_2048_packed
+    descriptors: rdkit_2d
+    descriptor_transform:
+      Ipc: log1p              # monotone, so tree splits are unchanged; fits float32
+    impute: fit_median        # computed on the fit partition only
+    scale: none               # trees are scale-invariant
+  graph:                      # dmpnn
+    input: smiles
+    extra_descriptors: none
+
+probability_calibration: none  # raw model output; calibration is what Phase 5 measures

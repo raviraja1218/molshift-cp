@@ -1,0 +1,22 @@
+family: xgb
+implementation: xgboost.XGB{Regressor,Classifier}
+feature_set: tabular
+needs_validation_set: true
+hyperparameters:
+  n_estimators: 2000           # ceiling; early stopping picks the round
+  early_stopping_rounds: 50
+  learning_rate: 0.05
+  max_depth: 6
+  min_child_weight: 1.0
+  subsample: 0.8
+  colsample_bytree: 0.8
+  reg_lambda: 1.0
+  reg_alpha: 0.0
+  gamma: 0.0
+  tree_method: hist
+  device: cpu                  # the GPU is reserved for dmpnn
+  objective_regression: "reg:squarederror"
+  objective_classification: "binary:logistic"
+  eval_metric_regression: rmse
+  eval_metric_classification: logloss
+  n_jobs: 16

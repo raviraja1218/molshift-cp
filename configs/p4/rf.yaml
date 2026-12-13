@@ -1,0 +1,16 @@
+family: rf
+implementation: sklearn.ensemble.RandomForest{Regressor,Classifier}
+feature_set: tabular
+needs_validation_set: false    # fits on the same fit partition; does not consult val
+hyperparameters:
+  n_estimators: 500
+  max_depth: null
+  min_samples_split: 2
+  min_samples_leaf: 1
+  max_features: sqrt
+  bootstrap: true
+  max_samples: null
+  criterion_regression: squared_error
+  criterion_classification: gini
+  class_weight: null
+  n_jobs: -1

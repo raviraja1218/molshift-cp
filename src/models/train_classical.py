@@ -179,10 +179,7 @@ def main() -> None:
                 if rec.get("status") == "ok":
                     done += 1
                 # append immediately: a crash must not discard the ledger
-                cols = list(S.RUN_RECORD_COLUMNS) + ["status", "error"]
-                pd.DataFrame([rec]).reindex(columns=cols).to_csv(
-                    RUNS_CSV, mode="a", index=False,
-                    header=not RUNS_CSV.exists())
+                S.append_run_record(rec, RUNS_CSV)
         print(f"{eid:22} {len(g_ep):3d} runs  {time.perf_counter()-t_ep:7.1f}s  "
               f"(ok {done}, failed {fail})", flush=True)
 

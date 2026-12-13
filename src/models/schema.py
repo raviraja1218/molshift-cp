@@ -31,6 +31,7 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
+import pathlib
 from pathlib import Path
 
 import numpy as np
@@ -136,6 +137,32 @@ def residuals_from_predictions(pred: pd.DataFrame) -> pd.DataFrame:
         "censored": pred.censored, "score_kind": kind,
     })
     return df.astype(RESIDUAL_COLUMNS)[list(RESIDUAL_COLUMNS)]
+
+
+RUN_RECORD_ORDER = list(RUN_RECORD_COLUMNS) + ["status", "error"]
+
+
+def append_run_record(rec: dict, path) -> None:
+    """Append one run record, conforming to whatever header the file already has.
+
+    Two trainers appending to one CSV in different column orders corrupts it,
+    which is exactly what happened when the D-MPNN sweep started writing to a
+    ledger the classical sweep had created. The file's own header is the
+    authority; a new file gets RUN_RECORD_ORDER.
+    """
+    import csv
+    path = pathlib.Path(path)
+    if path.exists():
+        with open(path, newline="") as fh:
+            cols = next(csv.reader(fh))
+    else:
+        cols = RUN_RECORD_ORDER
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with open(path, "w", newline="") as fh:
+            csv.writer(fh).writerow(cols)
+    with open(path, "a", newline="") as fh:
+        csv.writer(fh, quoting=csv.QUOTE_MINIMAL).writerow(
+            ["" if rec.get(c) is None else rec.get(c, "") for c in cols])
 
 
 def validate_predictions(df: pd.DataFrame, spec: dict | None = None) -> list[str]:

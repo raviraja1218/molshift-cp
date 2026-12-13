@@ -1,0 +1,13 @@
+Phase 3 entry check  2026-12-13
+git commit       : 52113846d626932c69873574839b40cca8797303-dirty
+environment hash : c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713
+
+phase 1: PASS  (0 problems)
+phase 2: PASS  (0 problems)
+
+manifest.require('1','2'): PASS
+
+v2 tables present : 51  (expected 51)
+v2 writable       : no, frozen
+
+ENTRY CHECK: PASS

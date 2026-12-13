@@ -15,7 +15,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from src.common import hashing, manifest, paths  # noqa: E402
 
-PHASE = "p2"
+PHASE = "2"
 V1, V2 = paths.PROCESSED / "v1", paths.PROCESSED / "v2"
 M = paths.RESULTS / "metrics"
 
@@ -169,7 +169,7 @@ headline claim and this would have been the first thing a referee attacked.
    Residuals on censored rows are not errors and must be handled explicitly.
 5. **`assay_ids` is the provenance** for every label; `n_assays` always equals
    its length.
-6. Entry check: `manifest.require("p1", "p2")`.
+6. Entry check: `manifest.require("1", "2")`.
 
 ## Not done
 

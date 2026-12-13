@@ -511,10 +511,10 @@
       "sha256": "bc244b723f0dc428279243674d3a2c037c3193a87503a1067c8125ea86b1862a"
     },
     {
-      "bytes": 8766,
+      "bytes": 8763,
       "path": "src/data/lock_phase2.py",
       "rows": null,
-      "sha256": "de4afe1d2a5ace8d41fe36cfa77d955aed52a0628207cf8efafcf81805776b26"
+      "sha256": "569cf3a68bfb8064c291bbf9d7d2adfa134a95b56cea08236fce850e2fffe1f7"
     },
     {
       "bytes": 6657,
@@ -554,8 +554,8 @@
     }
   ],
   "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
-  "git_commit": "436cc927839071ffe3ac2e1cc2c8cd7d00e12eea-dirty",
+  "git_commit": "52113846d626932c69873574839b40cca8797303-dirty",
   "notes": "Phase 2 locked. artifacts/processed/v2 frozen read-only. v1 superseded: its labels averaged measurements across assays that measure different things.",
-  "phase": "p2",
-  "written": "2026-12-12T16:52:42+00:00"
+  "phase": "2",
+  "written": "2026-12-12T16:56:12+00:00"
 }

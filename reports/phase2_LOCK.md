@@ -2,7 +2,7 @@
 
 **Status: LOCKED** — 2026-12-12
 
-- git commit: `436cc927839071ffe3ac2e1cc2c8cd7d00e12eea-dirty`
+- git commit: `52113846d626932c69873574839b40cca8797303-dirty`
 - environment hash: `c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713`
 - dataset: `artifacts/processed/v2/`, 51 tables, frozen read-only (51 paths)
 - manifest: `locks/phase2.lock.json`, 91 files hashed
@@ -70,7 +70,7 @@ headline claim and this would have been the first thing a referee attacked.
    Residuals on censored rows are not errors and must be handled explicitly.
 5. **`assay_ids` is the provenance** for every label; `n_assays` always equals
    its length.
-6. Entry check: `manifest.require("p1", "p2")`.
+6. Entry check: `manifest.require("1", "2")`.
 
 ## Not done
 

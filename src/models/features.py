@@ -89,6 +89,23 @@ def load_tabular(endpoint_id: str, verify: bool = True) -> dict:
     return out
 
 
+def load_labels(endpoint_id: str) -> dict:
+    """Labels, censoring, task and constitution groups - no design matrix.
+
+    The graph model never touches the fingerprint or descriptor block, so
+    building it wastes ~120 MB per endpoint on the largest datasets. With three
+    sharded trainers on a 9 GB machine that margin matters.
+    """
+    tab = pd.read_parquet(paths.PROCESSED / "v2" / f"{endpoint_id}.parquet",
+                          columns=["label", "censored", "task", "inchikey",
+                                   "smiles"])
+    return {"y": tab.label.to_numpy(dtype=np.float64),
+            "censored": tab.censored.to_numpy(dtype=np.int8),
+            "task": tab.task.iloc[0],
+            "groups": tab.inchikey.str.split("-").str[0].to_numpy(),
+            "smiles": tab.smiles.tolist()}
+
+
 def carve_validation(train_idx, groups, seed: int, fraction: float):
     """Hold out ~`fraction` of train for early stopping, grouped on constitution.
 

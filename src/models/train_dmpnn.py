@@ -185,9 +185,8 @@ def main() -> None:
     for _, g_ep in man.sort_values("_rank").groupby("_rank", sort=True):
         eid = g_ep.endpoint_id.iloc[0]
         t_ep = time.perf_counter()
-        d = F.load_tabular(eid, verify=False)      # for y, censored, task, groups
-        smis = pd.read_parquet(paths.PROCESSED / "v2" / f"{eid}.parquet",
-                               columns=["smiles"]).smiles.tolist()
+        d = F.load_labels(eid)
+        smis = d["smiles"]
         for split, g_sp in g_ep.groupby("split", sort=True):
             spec = S.load_split(eid, split)
             for row in g_sp.sort_values("seed").itertuples():

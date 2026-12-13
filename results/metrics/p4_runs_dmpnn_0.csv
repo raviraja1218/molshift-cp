@@ -1,0 +1,3 @@
+endpoint_id,split,model,seed,n_train_fit,n_train_val,n_cal,n_test,wall_seconds,peak_vram_mb,peak_rss_mb,epochs_run,early_stop_epoch,status,error,status,error
+cyp2d6_veith,butina,dmpnn,0,7040,782,2609,2608,155.67357014899972,87.421875,2599.46875,26,25,ok,,ok,
+cyp2d6_veith,butina,dmpnn,1,7040,782,2609,2608,121.3113892829997,89.04248046875,2651.73046875,19,18,ok,,ok,

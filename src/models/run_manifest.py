@@ -50,6 +50,7 @@ def build() -> pd.DataFrame:
                     "n_train_val_planned": n_val,
                     "n_cal": int(pair.n_cal),
                     "n_test": int(pair.n_test),
+                    "n_pred_rows": int(pair.n_cal) + int(pair.n_test),
                     "consults_val": needs_val,
                     "config_sha256": cfg["config_sha256"],
                     "predictions": S.prediction_path(
@@ -76,12 +77,13 @@ def main() -> None:
     print(f"duplicate filenames         : {int(df.predictions.duplicated().sum())}")
     print(f"unknown task                : {int((df.task == 'unknown').sum())}")
     print(f"\nmolecules to be fitted (all runs) : {int(df.n_train_fit_planned.sum()):,}")
-    print(f"predictions to be written         : {int(df.n_test.sum()):,}")
+    print(f"predictions to be written         : {int(df.n_pred_rows.sum()):,}"
+          f"  (cal {int(df.n_cal.sum()):,} + test {int(df.n_test.sum()):,})")
     print(f"\nconfig hashes:")
     for f, cfg in C.all_configs().items():
         print(f"  {f:6} {cfg['config_sha256'][:16]}  val={cfg['needs_validation_set']}")
     print(f"\nlargest runs by fit size:")
-    big = df[df.model == "rf"].nlargest(5, "n_train_fit_planned")
+    big = df[(df.model == "rf") & (df.seed == 0)].nlargest(5, "n_train_fit_planned")
     print(big[["endpoint_id", "split", "n_train_fit_planned", "n_test"]].to_string(index=False))
 
 

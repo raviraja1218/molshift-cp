@@ -101,3 +101,42 @@ without contending for VRAM.
 `config_sha256` is the SHA-256 of the parsed config serialised as canonical JSON
 (sorted keys, no whitespace), not of the YAML text. Reflowing a comment therefore
 does not invalidate 3,510 prediction files; changing any value does.
+
+## D18 - Early stopping is judged on an in-distribution validation carve
+
+The val carve is grouped on constitution but otherwise random within train, so it
+is always in-distribution relative to the fit partition - even when the pair
+being evaluated is a scaffold, cluster or temporal split. XGB's stopping round
+therefore varies with the regime for reasons that are about the carve, not the
+evaluation: on `CHEMBL244_Ki` it stopped at round 693 under a random split and
+284 under a Butina split, because a random val set contains near-twins of fit
+molecules and its loss keeps improving longer.
+
+Kept deliberately. A deployer choosing when to stop training has no labels from
+the shifted distribution; carving val the way the test split is carved would
+require knowing the test distribution in advance, which is precisely the
+knowledge this project is measuring the absence of. The realistic protocol is
+the one that gets measured.
+
+The alternative - carving val by the same unit structure as the regime, so that
+val is OOD-like and the stopping point is regime-appropriate - is a legitimate
+variant and is recorded as a Phase 6 sensitivity candidate rather than run here.
+Expanding it now would double the classical sweep.
+
+## D19 - row_index was removed from the design matrix; it was not a leak
+
+Phase 3 stored `row_index` in the descriptor parquet as a join key. It survived
+into the tabular design matrix as feature column 2048, where it equalled row
+position exactly.
+
+Suspected a temporal leak and measured it: Spearman correlation between row
+position and `year_first` is -0.006, +0.004 and -0.006 on `CHEMBL244_Ki`,
+`CHEMBL1865_IC50` and `CHEMBL237_Ki`, and the temporal regime's train rows are
+not ordered below its test rows. v2 row order carries no temporal signal, so the
+column was a pure noise feature - it let trees memorise individual training rows
+without transferring anything to cal or test.
+
+Removed regardless (variance, not leakage), and the descriptor count is now
+asserted against the sidecar's `n_descriptors` at load time, so a key column
+cannot silently reappear. All 51 endpoints verified at exactly 2048 + 217 = 2265
+identical columns.

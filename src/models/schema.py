@@ -15,6 +15,10 @@ Design notes that are not obvious:
   classification conformal score needs (1 - p_true). Storing it here means Phase
   5 never recomputes it from y_pred and y_true, and never gets the branch wrong.
 
+  Both the cal and test partitions are predicted in one file. Conformal
+  prediction forms its quantile from calibration residuals, so a file holding
+  only test rows is useless to Phase 5; partition says which is which.
+
   censored is carried through from the frozen tables. A residual on a censored
   row is not a prediction error, and Phase 5 should not have to go looking for
   the flag in another file.
@@ -25,6 +29,7 @@ Design notes that are not obvious:
 from __future__ import annotations
 
 import gzip
+import hashlib
 import json
 from pathlib import Path
 
@@ -42,6 +47,7 @@ PREDICTION_COLUMNS: dict[str, str] = {
     "model": "string",
     "seed": "int16",
     "task": "string",
+    "partition": "string",       # cal | test - BOTH are predicted; Phase 5 needs cal
     "row_index": "int32",        # positional into artifacts/processed/v2/{endpoint}.parquet
     "y_true": "float64",
     "y_pred": "float64",         # value (regression) or P(y=1) (classification)
@@ -56,6 +62,7 @@ RESIDUAL_COLUMNS: dict[str, str] = {
     "split": "string",
     "model": "string",
     "seed": "int16",
+    "partition": "string",
     "row_index": "int32",
     "residual": "float64",       # y_true - y_pred, or 1 - p_true
     "abs_residual": "float64",
@@ -67,6 +74,7 @@ RUN_RECORD_COLUMNS: dict[str, str] = {
     "endpoint_id": "string", "split": "string", "model": "string", "seed": "int16",
     "n_train_fit": "int32", "n_train_val": "int32", "n_cal": "int32", "n_test": "int32",
     "wall_seconds": "float64", "peak_vram_mb": "float64",
+    "peak_rss_mb": "float64",
     "epochs_run": "int16", "early_stop_epoch": "int16",
     "status": "string", "error": "string",
 }
@@ -84,12 +92,15 @@ def residual_path(endpoint: str, split: str, model: str, seed: int) -> Path:
 
 def load_split(endpoint: str, split: str) -> dict:
     f = paths.RESULTS / "splits" / f"{endpoint}__{split}__indices.json.gz"
-    with gzip.open(f, "rt") as fh:
-        return json.load(fh)
+    spec = json.loads(gzip.open(f, "rt").read())
+    # hash of the split FILE, so a prediction can be proved to belong to the
+    # exact indices it came from - not the source parquet's hash
+    spec["_file_sha256"] = hashlib.sha256(f.read_bytes()).hexdigest()
+    return spec
 
 
 def make_prediction_frame(*, endpoint: str, split: str, model: str, seed: int,
-                          task: str, row_index, y_true, y_pred, censored,
+                          task: str, partition, row_index, y_true, y_pred, censored,
                           split_sha256: str, config_sha256: str) -> pd.DataFrame:
     """Build a frame in the canonical schema. p_true is derived, never passed in."""
     y_true = np.asarray(y_true, dtype=float)
@@ -100,7 +111,8 @@ def make_prediction_frame(*, endpoint: str, split: str, model: str, seed: int,
         p_true = np.full(len(y_true), np.nan)
     df = pd.DataFrame({
         "endpoint_id": endpoint, "split": split, "model": model, "seed": seed,
-        "task": task, "row_index": np.asarray(row_index, dtype=np.int32),
+        "task": task, "partition": np.asarray(partition, dtype=object),
+        "row_index": np.asarray(row_index, dtype=np.int32),
         "y_true": y_true, "y_pred": y_pred, "p_true": p_true,
         "censored": np.asarray(censored, dtype=np.int8),
         "split_sha256": split_sha256, "config_sha256": config_sha256,
@@ -118,7 +130,8 @@ def residuals_from_predictions(pred: pd.DataFrame) -> pd.DataFrame:
         kind = "signed_error"
     df = pd.DataFrame({
         "endpoint_id": pred.endpoint_id, "split": pred.split, "model": pred.model,
-        "seed": pred.seed, "row_index": pred.row_index,
+        "seed": pred.seed, "partition": pred.partition,
+        "row_index": pred.row_index,
         "residual": resid, "abs_residual": np.abs(resid),
         "censored": pred.censored, "score_kind": kind,
     })
@@ -157,11 +170,17 @@ def validate_predictions(df: pd.DataFrame, spec: dict | None = None) -> list[str
     elif not df.p_true.isna().all():
         problems.append("regression p_true should be all NaN")
 
+    if not set(df.partition.unique()) <= {"cal", "test"}:
+        problems.append(f"partition outside cal/test: {sorted(df.partition.unique())}")
+
     if spec is not None:
-        want = sorted(spec["indices"]["test"])
-        if sorted(df.row_index.tolist()) != want:
-            problems.append(f"row_index does not match the split's test partition "
-                            f"({len(df)} rows vs {len(want)})")
-        if df.split_sha256.iloc[0] != spec["source_sha256"]:
+        for part in ("cal", "test"):
+            want = sorted(spec["indices"][part])
+            got = sorted(df.row_index[df.partition == part].tolist())
+            if got != want:
+                problems.append(f"{part} row_index does not match the split "
+                                f"({len(got)} rows vs {len(want)})")
+        want_hash = spec.get("_file_sha256")
+        if want_hash and df.split_sha256.iloc[0] != want_hash:
             problems.append("split_sha256 does not match the split file")
     return problems

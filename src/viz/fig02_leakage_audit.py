@@ -136,7 +136,7 @@ def main() -> int:
     ax_a.set_xlim(0.0, 1.0)
     ax_a.set_ylim(-0.42, float(len(REGIMES)))
     ax_a.set_xlabel("Shift: mean Tanimoto distance to 5 nearest training neighbours")
-    ax_a.set_title("Held-out molecules sit further from training\nas the regime hardens")
+    ax_a.set_title("Pooled across endpoints, held-out molecules sit\nfurther from training as the regime hardens")
     ax_a.spines["left"].set_visible(False)
     # inside the axes: a note hanging off the left widens the tight bounding box
     # past the page width, which rule 3.7 forbids fixing by shrinking the type
@@ -150,7 +150,9 @@ def main() -> int:
     strip_with_median(ax_b, [PRETTY[r] for r in REGIMES], series,
                       [COLOR[r] for r in REGIMES])
     ax_b.set_ylabel("Test molecules with a near-twin\nin training (%)")
-    ax_b.set_title("Random splits hand the model\nnear-twins of its test set")
+    n_leaky = int((audit[audit.split == "random"].pct_above_sim_0_9 > 0).sum())
+    n_rand = int((audit.split == "random").sum())
+    ax_b.set_title(f"Random splits leave near-twins in training\non {n_leaky} of {n_rand} endpoints")
     # no negative tick: a negative percentage of molecules does not exist
     top = float(audit.pct_above_sim_0_9.max())
     ax_b.set_ylim(-0.6, top * 1.16)

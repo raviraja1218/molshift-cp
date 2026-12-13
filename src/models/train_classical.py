@@ -59,8 +59,13 @@ def _estimator(family: str, task: str, seed: int, cfg: dict):
 def run_one(eid, split, family, seed, d, spec, cfg, val_frac, overwrite=False):
     pred_f = S.prediction_path(eid, split, family, seed)
     resid_f = S.residual_path(eid, split, family, seed)
+    base = {"endpoint_id": eid, "split": split, "model": family, "seed": seed,
+            "n_train_fit": -1, "n_train_val": -1, "n_cal": -1, "n_test": -1,
+            "wall_seconds": 0.0, "peak_vram_mb": float("nan"),
+            "peak_rss_mb": float("nan"), "epochs_run": -1,
+            "early_stop_epoch": -1, "status": "", "error": ""}
     if pred_f.exists() and resid_f.exists() and not overwrite:
-        return {"status": "skipped_exists"}
+        return {**base, "status": "skipped_exists"}
 
     t0 = time.perf_counter()
     X, nc, y, task = d["X"], d["nan_cols"], d["y"], d["task"]
@@ -160,8 +165,13 @@ def main() -> None:
                                   cfgs[row.model], val_frac, a.overwrite)
                 except Exception as exc:
                     fail += 1
-                    rec = {"endpoint_id": eid, "split": split, "model": row.model,
-                           "seed": row.seed, "status": "error",
+                    rec = {"endpoint_id": eid, "split": split,
+                           "model": row.model, "seed": row.seed,
+                           "n_train_fit": -1, "n_train_val": -1, "n_cal": -1,
+                           "n_test": -1, "wall_seconds": float("nan"),
+                           "peak_vram_mb": float("nan"),
+                           "peak_rss_mb": float("nan"), "epochs_run": -1,
+                           "early_stop_epoch": -1, "status": "error",
                            "error": f"{type(exc).__name__}: {exc}"[:300]}
                     print(f"  FAIL {eid} {split} {row.model} s{row.seed}: "
                           f"{type(exc).__name__}: {exc}", flush=True)
@@ -169,7 +179,8 @@ def main() -> None:
                 if rec.get("status") == "ok":
                     done += 1
                 # append immediately: a crash must not discard the ledger
-                pd.DataFrame([rec]).to_csv(
+                cols = list(S.RUN_RECORD_COLUMNS) + ["status", "error"]
+                pd.DataFrame([rec]).reindex(columns=cols).to_csv(
                     RUNS_CSV, mode="a", index=False,
                     header=not RUNS_CSV.exists())
         print(f"{eid:22} {len(g_ep):3d} runs  {time.perf_counter()-t_ep:7.1f}s  "

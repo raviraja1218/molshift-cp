@@ -139,6 +139,26 @@ def residuals_from_predictions(pred: pd.DataFrame) -> pd.DataFrame:
     return df.astype(RESIDUAL_COLUMNS)[list(RESIDUAL_COLUMNS)]
 
 
+def conformal_threshold(cal_scores, alpha: float) -> float:
+    """The finite-sample split-conformal threshold: the k-th smallest
+    calibration score, k = ceil((n+1)(1-alpha)).
+
+    NOT np.quantile(scores, k/n, method="higher") - that computes a position of
+    q*(n-1) and rounds up, which returns the (k+1)-th order statistic and makes
+    every interval one order statistic too wide. With n_cal near 700 that biases
+    measured coverage upward by about 1/n_cal.
+    """
+    import numpy as _np
+    v = _np.sort(_np.asarray(cal_scores, dtype=float))
+    n = len(v)
+    if n == 0:
+        return _np.nan
+    k = int(_np.ceil((n + 1) * (1 - alpha)))
+    if k > n:                      # too few calibration points for this alpha
+        return _np.inf
+    return float(v[k - 1])
+
+
 RUN_RECORD_ORDER = list(RUN_RECORD_COLUMNS) + ["status", "error"]
 
 

@@ -16,6 +16,7 @@ import pandas as pd
 from scipy.stats import spearmanr
 
 from src.common import paths
+from src.models import schema as S
 
 ORDER = ["random", "scaffold", "temporal", "butina", "umap"]
 ALPHA = 0.10
@@ -38,10 +39,9 @@ def main() -> None:
         test = d[d.partition == "test"]
         if len(cal) == 0 or len(test) == 0:
             continue
-        level = np.ceil((len(cal) + 1) * (1 - ALPHA)) / len(cal)
-        if level > 1:
+        thr = S.conformal_threshold(cal, ALPHA)
+        if not np.isfinite(thr):
             continue
-        thr = float(np.quantile(cal, level, method="higher"))
 
         key = (eid, split)
         if key not in cache:

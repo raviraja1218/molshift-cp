@@ -20,6 +20,7 @@ import pandas as pd
 from scipy.stats import spearmanr
 
 from src.common import paths
+from src.models import schema as S
 
 ALPHAS = (0.20, 0.10, 0.05)
 ORDER = ["random", "scaffold", "temporal", "butina", "umap"]
@@ -29,10 +30,9 @@ def conformal_coverage(cal: np.ndarray, test: np.ndarray, alpha: float):
     n = len(cal)
     if n == 0 or len(test) == 0:
         return np.nan, np.nan
-    level = np.ceil((n + 1) * (1 - alpha)) / n
-    if level > 1:                       # too few cal points for this alpha
-        return np.nan, np.inf
-    q = float(np.quantile(cal, level, method="higher"))
+    q = S.conformal_threshold(cal, alpha)
+    if not np.isfinite(q):
+        return np.nan, q
     return float((test <= q).mean()), q
 
 

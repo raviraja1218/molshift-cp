@@ -15,6 +15,7 @@ import pandas as pd
 from scipy.stats import spearmanr
 
 from src.common import paths
+from src.models import schema as S
 
 ORDER = ["random", "scaffold", "temporal", "butina", "umap"]
 ALPHAS = (0.20, 0.10, 0.05)
@@ -45,8 +46,7 @@ def main() -> None:
         rec = m[["endpoint_id", "split", "model", "seed", "shift_k5",
                  "decile_within_split"]].copy()
         for a in ALPHAS:
-            lvl = np.ceil((len(cal) + 1) * (1 - a)) / len(cal)
-            thr = np.inf if lvl > 1 else float(np.quantile(cal, lvl, method="higher"))
+            thr = S.conformal_threshold(cal, a)
             rec[f"cov{int((1-a)*100)}"] = (m.abs_residual <= thr).astype(np.int8)
         parts.append(rec)
         if (i + 1) % 600 == 0:

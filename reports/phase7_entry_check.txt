@@ -1,0 +1,85 @@
+========================================================================
+PHASE 7 ENTRY CHECK  -  2026-12-14T09:11:12
+========================================================================
+
+[1] MANIFEST VERIFICATION, phases 1-6
+    phase 1: PASS
+    phase 2: PASS
+    phase 3: PASS
+    phase 4: PASS
+    phase 5: PASS
+    phase 6: PASS
+    ENTRY GATE: PASS
+
+[2] ENVIRONMENT, recorded before any install
+    env_hash (pre-install) : c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713
+    git commit             : a8074caa3c66c815383d455bf14afd77dcf9f939-dirty
+    conda env              : molshift
+    python                 : 3.11.18
+
+[3] PACKAGE CENSUS
+    torch              2.14.1+cu130
+    lightning          2.6.6
+    chemprop           2.3.1
+    rdkit              2026.09.2
+    sklearn            1.9.1
+    xgboost            3.2.0
+    transformers       5.27.0
+    peft               0.22.0
+    accelerate         1.16.0
+    tokenizers         0.23.3
+    datasets           MISSING  (ModuleNotFoundError)
+    safetensors        0.8.0
+    huggingface_hub    2.7.0
+    bitsandbytes       MISSING  (ModuleNotFoundError)
+
+    Phase 7 needs installing: ['datasets', 'bitsandbytes']
+
+[4] GPU
+    cuda available : True
+    device         : NVIDIA GeForce RTX 4050 Laptop GPU
+    total VRAM     : 6,140 MiB
+    free VRAM      : 5,072 MiB
+    held elsewhere : 1,068 MiB   <- Windows-side, never recovered
+    tensor op      : OK, result 248.6
+
+[5] DISK AND MEMORY
+    project disk free : 725.4 GiB of 1,006.9 GiB
+    RAM total         : 9.7 GiB
+    RAM available     : 8.2 GiB
+      results/residuals             132 MiB
+      results/predictions           104 MiB
+      results/ensemble_var           68 MiB
+      results/weighted               45 MiB
+      results/conformal               9 MiB
+      results/shift                   8 MiB
+      results/label_variance          5 MiB
+      results/splits                  2 MiB
+      TOTAL results/                0.37 GiB
+
+[6] NETWORK, for step 7.1
+    https://huggingface.co               -> 200 
+    https://cdn-lfs.huggingface.co       -> 000 curl: (6) Could not resolve host: cdn-lfs.huggingface.co
+
+[7] WHAT 7.3 MUST REPRODUCE
+    endpoints            : 51
+    endpoint-split pairs : 234
+    runs at 3 seeds      : 702
+    existing predictions : 3535
+
+========================================================================
+ENTRY CHECK PASSED
+========================================================================
+
+========================================================================
+OFFLINE STACK PROBE (no install, no download)
+========================================================================
+  transformers 5.27.0 | peft 0.22.0 | torch 2.14.1+cu130
+  base params 11,224,320; LoRA trainable 337,920 / 11,562,240 = 2.923%
+  every non-LoRA parameter frozen: True
+  bf16 forward+backward OK, peak allocated 215 MiB at batch 8 x 128
+  gradient reached LoRA weights: True
+  activation checkpointing: available
+  `datasets` not required (torch DataLoader)
+  DECISION D27: install nothing; env_hash unchanged.
+========================================================================

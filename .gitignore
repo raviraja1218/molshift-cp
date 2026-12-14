@@ -21,3 +21,4 @@ mlruns/
 venv/
 .venv/
 results/ensemble_var/
+results/weighted/

@@ -140,3 +140,18 @@ Removed regardless (variance, not leakage), and the descriptor count is now
 asserted against the sidecar's `n_descriptors` at load time, so a key column
 cannot silently reappear. All 51 endpoints verified at exactly 2048 + 217 = 2265
 identical columns.
+
+## D24 (Phase 6.4): weighted-conformal artefacts live in results/weighted/
+
+The plan names `results/conformal/{...}__weighted.parquet`. That directory is
+frozen read-only by the Phase 5 lock, and the first write attempt failed with
+`PermissionError: [Errno 13]` on
+`results/conformal/CHEMBL1865_IC50__butina__weighted.parquet`. The freeze
+behaved correctly: Phase 5's artefacts are hashed into `locks/phase5.lock.json`
+and a later phase must not add files beside them.
+
+Phase 6's per-molecule weighted thresholds therefore go to
+`results/weighted/{endpoint_id}__{split}__weighted.parquet`. This joins the
+existing path divergences from the plan PDF (`src/data/` for `src/p2_data/`,
+`src/conformal/` for `src/p5_conformal/`, `locks/phaseN.lock.json` for
+`manifests/phaseN_MANIFEST.json`). Built paths are authoritative.

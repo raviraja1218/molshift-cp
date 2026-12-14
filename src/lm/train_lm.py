@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import os
 import json
 import pathlib
 import random
@@ -48,6 +49,48 @@ def set_seed(seed: int) -> None:
     np.random.seed(seed)
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
+
+
+LOCK = paths.RESULTS / "metrics" / ".p7_sweep.lock"
+
+
+class SweepLock:
+    """Refuse to start when another sweep is already running.
+
+    Two concurrent sweeps on one GPU cost this project a seven-hour run: the
+    first hung with a live CUDA context at 100% utilisation and no ledger write
+    for three hours, the second met `unspecified launch failure` and marked 250
+    runs failed before anyone looked. Phase 4 lost time the same way to PID
+    14203. A resume command that does not check is a trap, so the check is here
+    rather than in the instructions.
+    """
+
+    def __enter__(self):
+        if LOCK.exists():
+            pid = LOCK.read_text().strip()
+            alive = pathlib.Path(f"/proc/{pid}").exists()
+            if alive:
+                raise SystemExit(
+                    f"a sweep is already running as pid {pid}. Stop it first:\n"
+                    f"  pkill -f src.lm.train_lm && sleep 10 && "
+                    f"pkill -9 -f src.lm.train_lm\n"
+                    f"or remove {LOCK} if you are certain it is stale.")
+            print(f"  stale lock from dead pid {pid}; taking over", flush=True)
+        LOCK.parent.mkdir(parents=True, exist_ok=True)
+        LOCK.write_text(str(os.getpid()))
+        return self
+
+    def __exit__(self, *exc):
+        LOCK.unlink(missing_ok=True)
+        return False
+
+
+def _cuda_is_dead(exc: BaseException) -> bool:
+    """A corrupted CUDA context cannot be recovered inside this process."""
+    t = f"{type(exc).__name__}: {exc}"
+    return any(m in t for m in ("unspecified launch failure", "device-side assert",
+                                "CUDA error: an illegal memory access",
+                                "CUDA_ERROR_LAUNCH_FAILED", "AcceleratorError"))
 
 
 def _usable(path) -> bool:
@@ -335,6 +378,13 @@ def main() -> None:
                     if rec_run.get("status") == "ok":
                         done += 1
                     S.append_run_record(rec_run, ledger)
+                    if rec_run.get("status") == "error" and _cuda_is_dead(
+                            Exception(rec_run.get("error", ""))):
+                        print("\n*** CUDA context is dead. Aborting the sweep "
+                              "rather than marking every remaining run failed. "
+                              "Restart the same command to resume.",
+                              flush=True)
+                        raise SystemExit(2)
             print(f"{model_name:10s} {eid:24s} {time.perf_counter()-t_ep:7.1f}s "
                   f"(ok {done}, failed {fail}, truncated {cache.n_truncated})",
                   flush=True)
@@ -342,4 +392,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    with SweepLock():
+        main()

@@ -133,7 +133,9 @@ def main() -> int:
     files = sorted([*PRED.glob("*.parquet"), *RESID.glob("*.parquet"),
                     *M.glob("p4_*.csv"), *M.glob("supp_s5*.csv"),
                     *(paths.ROOT / "configs" / "p4").glob("*.yaml"),
-                    *(paths.ROOT / "reports").glob("phase4_*.md"),
+                    *[f for f in (paths.ROOT / "reports").glob("phase4_*.md")
+                      if f.name != "phase4_LOCK.md"],   # cannot hash the file
+                                                        # that records this hash
                     *(paths.ROOT / "src" / "models").glob("*.py"),
                     *(paths.RESULTS / "ensemble_var").glob("*.parquet"),
                     *(paths.RESULTS / "shift_cal").glob("*.parquet")])

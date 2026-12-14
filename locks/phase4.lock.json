@@ -25,12 +25,6 @@
       "sha256": "7d15c36dab1604fe73753cbc2f7b3f66b0bc0de64481b54bf3b6c1805decd05f"
     },
     {
-      "bytes": 4874,
-      "path": "reports/phase4_LOCK.md",
-      "rows": null,
-      "sha256": "706090f055f8016350e23360d9cc5449ce84ecd7d9f2590eb26209385a09f3d5"
-    },
-    {
       "bytes": 4872,
       "path": "reports/phase4_accuracy.md",
       "rows": null,
@@ -44209,10 +44203,10 @@
       "sha256": "73eccbb64fc68ae2cae5483414a7651774945f075c46f9233edf49d9b1ffb2e2"
     },
     {
-      "bytes": 11762,
+      "bytes": 11933,
       "path": "src/models/lock_phase4.py",
       "rows": null,
-      "sha256": "ce599c036ddfe9f3589b03d36846c1f6b36bea76c5b52ed499de6183cb1c172b"
+      "sha256": "43f387e6e14cdf7a818a2ec6a163c92490577168e79cc3c6a7cc067b5a89b5e0"
     },
     {
       "bytes": 3826,
@@ -44253,8 +44247,8 @@
   ],
   "configs": [],
   "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
-  "git_commit": "1b7392c46a2d0b26574cc835e347d8283e1d52cb-dirty",
+  "git_commit": "a26fcfe53d31bf11020ba4c82e00392dd94c350c-dirty",
   "notes": "Phase 4 locked. Predictions and residuals frozen read-only. Residuals, not models, are what Phase 5 consumes and what the public release ships.",
   "phase": "4",
-  "written": "2026-12-14T03:39:21+00:00"
+  "written": "2026-12-14T03:43:08+00:00"
 }

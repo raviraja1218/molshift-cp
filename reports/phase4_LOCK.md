@@ -2,10 +2,10 @@
 
 **Status: LOCKED** - 2026-12-14
 
-- git commit: `1b7392c46a2d0b26574cc835e347d8283e1d52cb-dirty`
+- git commit: `a26fcfe53d31bf11020ba4c82e00392dd94c350c-dirty`
 - environment hash: `c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713`
 - frozen: `results/predictions/` and `results/residuals/`, 7070 paths
-- manifest: `locks/phase4.lock.json`, 7375 files hashed
+- manifest: `locks/phase4.lock.json`, 7374 files hashed
 - verification: `(True, [])`
 
 ## Lock conditions
@@ -88,7 +88,7 @@ random 1.000 < scaffold 1.316 < butina 1.553 < umap 1.569, temporal at 1.590.
   skipped; 3,510 models now exist. It still gates the manuscript, and the
   headline result has changed since Phase 2, so the novelty question is now a
   different question.
-- Still no git remote. 7375 hashed files on one disk.
+- Still no git remote. 7374 hashed files on one disk.
 
 ## To unfreeze
 

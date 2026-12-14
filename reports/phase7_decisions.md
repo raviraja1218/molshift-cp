@@ -61,3 +61,66 @@ parameters, and the offline probe above reached 215 MiB for an 11M-parameter
 model at batch 8 x 128 tokens. The estimate is not trusted in either direction -
 7.2 measures it on the largest endpoint, and the measured number is what goes in
 the lock and the supplementary material.
+
+## D31: the backbones are 3.43M and 44.4M parameters, and "77M" is molecules
+
+`ChemBERTa-77M-MTR` holds 3,427,825 parameters (3,279,600 backbone, the rest a
+freshly initialised regression head). The 77M in the name counts PRE-TRAINING
+MOLECULES, not weights. `MoLFormer-XL-both-10pct` holds 44,375,040 parameters,
+vocabulary 2,362.
+
+Two consequences. The plan's ~4.5 GB VRAM budget was written for a much larger
+backbone and is almost certainly far too high - 7.2 measures the real figure.
+And the arm has a genuine model-size axis, 3.43M against 44.4M, a 13-fold span,
+which is what Figure 6 (model size against ENCE and conformal efficiency) needs;
+without it the figure would have had two points at effectively one size.
+
+## D32: eight molecules truncate at 512 tokens, and they cannot be dropped
+
+A token-length census over all 51 endpoints and 224,775 curated molecules:
+median of per-endpoint medians 49 tokens, worst p99 502, longest 520. Eight
+molecules, all in `CHEMBL4296_IC50`, exceed the 512-token limit.
+
+The Phase 3 split indices are frozen and hashed, so every molecule must still
+receive a prediction; dropping these eight would break the index contract and
+invalidate every downstream comparison. They are therefore truncated at 512 and
+the affected rows are listed in `results/metrics/p7_truncated_molecules.csv` for
+the manuscript's limitations. Per-endpoint length quantiles are in
+`results/metrics/p7_token_lengths.csv`.
+
+Eight of 224,775 is 0.0036% of the corpus and all eight sit in one endpoint, so
+the effect on any pooled number is negligible - but it is stated rather than
+discovered by a reviewer.
+
+## D33: the prediction head is AutoModelForSequenceClassification, never the pooler
+
+Loading the MTR checkpoint as a bare `AutoModel` reports `pooler.dense.weight`
+and `pooler.dense.bias` as MISSING - they are newly initialised random weights.
+Using the pooler output as the molecule representation would feed random weights
+into every prediction while looking perfectly healthy.
+
+Phase 7 therefore uses `AutoModelForSequenceClassification` with `num_labels=1`,
+whose `RobertaClassificationHead` reads the first-token state directly and never
+touches the pooler. The head is new and trained, which is expected; the point is
+that nothing random enters the frozen representation.
+
+The MTR config also carries an `id2label` map of length 199, one per MTR
+regression target, which triggers an incompatibility warning against
+`num_labels=1`. The trainer clears `id2label` and `label2id` explicitly rather
+than letting the warning stand.
+
+## D34: MoLFormer requires trust_remote_code, and it was verified before use
+
+`ibm/MoLFormer-XL-both-10pct` loads only with `trust_remote_code=True`, which
+executes Python from the model repository. The snapshot was downloaded and
+hashed first (hashing executes nothing), then loaded: 44,375,040 parameters,
+aspirin tokenises to 23 tokens, forward pass returns (1, 23, 768) as expected.
+Recorded here because executing third-party code is a decision, not a detail.
+
+## D35: ChemBERTa-2 MTR is the primary arm; MLM is held as an ablation
+
+Both 77M variants were cached and are identical in size. The ChemBERTa-2 paper
+reports the multi-task-regression pre-training objective as the stronger starting
+point for downstream property prediction, so MTR is primary. MLM is retained in
+the cache as a pre-training-objective ablation if 7.3 finishes with time to
+spare; it is not in the headline grid.

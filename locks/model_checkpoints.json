@@ -1,0 +1,155 @@
+{
+  "written": "2026-12-14T09:18:53",
+  "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
+  "git_commit": "d5244a39582f843a2bfd4734482614ae1fd13db6",
+  "cache_root": "/home/raviraja/Research/Models",
+  "models": {
+    "chemberta_77m_mtr": {
+      "repo": "DeepChem/ChemBERTa-77M-MTR",
+      "status": "ok",
+      "path": "/home/raviraja/Research/Models/models--DeepChem--ChemBERTa-77M-MTR/snapshots/66b895cab8adebea0cb59a8effa66b2020f204ca",
+      "n_files": 10,
+      "bytes": 14074702,
+      "files": {
+        ".gitattributes": {
+          "sha256": "fa057bb09b78fe6d33af5a01440be5e8c881cd8055de35ee5588ea759cf57bfc",
+          "bytes": 1175
+        },
+        "added_tokens.json": {
+          "sha256": "2b0e66b84bd97bc08467f7a7c033cfd5a66c6335eb79779a144b50f8e7b2557d",
+          "bytes": 25
+        },
+        "config.json": {
+          "sha256": "6c15d3fd119919afb92b762c4e55cd46a595251ab799435168baa75a6ebd07e6",
+          "bytes": 17669
+        },
+        "merges.txt": {
+          "sha256": "291976363a8a20ed148ff687cf3da54ada8ddbc99655fa876326f0ef28dbd6ad",
+          "bytes": 52
+        },
+        "pytorch_model.bin": {
+          "sha256": "7882205587d3985c07e425632d0e57ba0fc2fc778e3b47aab02aef9b7961407f",
+          "bytes": 14036589
+        },
+        "special_tokens_map.json": {
+          "sha256": "23dbc119b7e11cb23d3c43b13004c5a4ab4e6530c7146e34fa1f9564856b5580",
+          "bytes": 420
+        },
+        "tokenizer.json": {
+          "sha256": "1197005224bc8917f46f8d6fc360aec71c6626858966e167b2ff8af62214f814",
+          "bytes": 8262
+        },
+        "tokenizer_config.json": {
+          "sha256": "79919cd4b54bdf241f19956753e8a47b8b782eb4b38eec0e0254bd2434545abd",
+          "bytes": 1271
+        },
+        "training_args.bin": {
+          "sha256": "2ac3a1574692f8e05c6159c6eb1bcf352d9cfbec240999640180ff4bc179a375",
+          "bytes": 2276
+        },
+        "vocab.json": {
+          "sha256": "0c9afbd534ab59fa51718c998027da0e7932293c9a51de03317d4c83d3fe48f6",
+          "bytes": 6963
+        }
+      }
+    },
+    "chemberta_77m_mlm": {
+      "repo": "DeepChem/ChemBERTa-77M-MLM",
+      "status": "ok",
+      "path": "/home/raviraja/Research/Models/models--DeepChem--ChemBERTa-77M-MLM/snapshots/ed8a5374f2024ec8da53760af91a33fb8f6a15ff",
+      "n_files": 10,
+      "bytes": 13755189,
+      "files": {
+        ".gitattributes": {
+          "sha256": "fa057bb09b78fe6d33af5a01440be5e8c881cd8055de35ee5588ea759cf57bfc",
+          "bytes": 1175
+        },
+        "added_tokens.json": {
+          "sha256": "2b0e66b84bd97bc08467f7a7c033cfd5a66c6335eb79779a144b50f8e7b2557d",
+          "bytes": 25
+        },
+        "config.json": {
+          "sha256": "b9ec477f76a173461741cb0f339b89661c9d9249af2f6a84df7593c3baede9b0",
+          "bytes": 631
+        },
+        "merges.txt": {
+          "sha256": "291976363a8a20ed148ff687cf3da54ada8ddbc99655fa876326f0ef28dbd6ad",
+          "bytes": 52
+        },
+        "pytorch_model.bin": {
+          "sha256": "95571af26b61ba8d56b9d61ff108b5c9afe96fd69ea3cbd1901d9421e3d2dd6d",
+          "bytes": 13734116
+        },
+        "special_tokens_map.json": {
+          "sha256": "23dbc119b7e11cb23d3c43b13004c5a4ab4e6530c7146e34fa1f9564856b5580",
+          "bytes": 420
+        },
+        "tokenizer.json": {
+          "sha256": "1197005224bc8917f46f8d6fc360aec71c6626858966e167b2ff8af62214f814",
+          "bytes": 8262
+        },
+        "tokenizer_config.json": {
+          "sha256": "79919cd4b54bdf241f19956753e8a47b8b782eb4b38eec0e0254bd2434545abd",
+          "bytes": 1271
+        },
+        "training_args.bin": {
+          "sha256": "c35bd60b030915e7dbf3ee5ce1474929ca5d971d823c17dcc84abe318860fc17",
+          "bytes": 2274
+        },
+        "vocab.json": {
+          "sha256": "0c9afbd534ab59fa51718c998027da0e7932293c9a51de03317d4c83d3fe48f6",
+          "bytes": 6963
+        }
+      }
+    },
+    "molformer_xl": {
+      "repo": "ibm/MoLFormer-XL-both-10pct",
+      "status": "ok",
+      "path": "/home/raviraja/Research/Models/models--ibm--MoLFormer-XL-both-10pct/snapshots/361063d0ad524ef77cf39b08469f6be770dc550f",
+      "n_files": 10,
+      "bytes": 187601354,
+      "files": {
+        ".gitattributes": {
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+          "bytes": 1519
+        },
+        "README.md": {
+          "sha256": "fff331c6a973fa6995662ac31354c702ac0f4805d494e7506b979a3a6cee6f44",
+          "bytes": 6279
+        },
+        "config.json": {
+          "sha256": "3ef9eaac8c7ca6282fd6256ed038d151bd4ff42a4ff855367e0d7197bbc1c284",
+          "bytes": 1015
+        },
+        "configuration_molformer.py": {
+          "sha256": "b88ea8d4b7b5e54f4f186cc7a230eff308928020a030f153a038fd12c05e3bed",
+          "bytes": 7101
+        },
+        "convert_molformer_original_checkpoint_to_pytorch.py": {
+          "sha256": "4ba7b844fe5430bfe8dcd12617156254746f0fded36b350166b544b17b178170",
+          "bytes": 3545
+        },
+        "model.safetensors": {
+          "sha256": "0795977fe7192c4acdaf052f0e8464af57bc4bb59211271c5e61aaba2637b9c6",
+          "bytes": 187248784
+        },
+        "modeling_molformer.py": {
+          "sha256": "6f1ef72022de2c69e95661899422a7bb39a40a2cc5a6cb6216f14e9b7d84559c",
+          "bytes": 36884
+        },
+        "pipeline.jpeg": {
+          "sha256": "039336fd3c32a118621607a827b18e4c4b9a2ab2a5f5907da0128ef8d5383e4b",
+          "bytes": 241085
+        },
+        "tokenizer.json": {
+          "sha256": "3df1f2219653c44fac9fa03b7f788b372eb2544ecc176737bb9aca8411b471a5",
+          "bytes": 54010
+        },
+        "tokenizer_config.json": {
+          "sha256": "56f93dc43e4383fcfc6342e09d782ef38d48ef227215a4a92ff8762fd5b8ff3e",
+          "bytes": 1132
+        }
+      }
+    }
+  }
+}

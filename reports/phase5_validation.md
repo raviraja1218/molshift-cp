@@ -37,6 +37,23 @@ No cell where the rule predicts agreement disagrees, and none where it predicts 
 
 Our module takes the k-th smallest calibration score with k = ceil((n+1)(1-alpha)), which is the finite-sample corrected rank step 5.1 requires. Agreement is therefore claimed against the formula, with the library's deviation explained.
 
+## MAPIE: exact agreement
+
+MAPIE calibrates from a fitted estimator rather than from residuals, so the
+frozen Phase 4 predictions were wrapped in an estimator that returns them by
+row index. Nothing was retrained; MAPIE saw exactly the predictions our
+residuals came from.
+
+| alpha | cells | identical coverage | identical half-width |
+|---|---|---|---|
+| 0.05 | 365 | 365 | 365 |
+| 0.1 | 365 | 365 | 365 |
+| 0.2 | 365 | 365 | 365 |
+
+All 1095 cells across 25 endpoints and 4 model families agree on both coverage and half-width, with a largest half-width difference of 4.44e-16 - machine epsilon. MAPIE implements the same finite-sample rank this module does.
+
+**Both libraries were checked, they disagree with each other, and ours matches MAPIE.** crepes is the outlier, for the float-truncation reason above.
+
 ## Coverage against nominal on random splits
 
 |   alpha |   mean_coverage |   mean_mc_error |   cells |   nominal |   deviation | within_1_mc   |

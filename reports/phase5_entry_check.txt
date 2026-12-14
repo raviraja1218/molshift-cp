@@ -1,0 +1,25 @@
+Phase 5 entry check  2026-12-14
+git commit       : ccec514640840f53ddf764cf8b00c9289c2dc2cb-dirty
+environment hash : c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713
+
+phase 1: PASS  (0 problems)
+phase 2: PASS  (0 problems)
+phase 3: PASS  (0 problems)
+phase 4: PASS  (0 problems)
+
+manifest.require('1','2','3','4'): PASS
+
+residual files   : 3535  (expected 3535)
+prediction files : 3535  (expected 3535)
+residuals frozen : yes
+
+residual schema  : ['endpoint_id', 'split', 'model', 'seed', 'partition', 'row_index', 'residual', 'abs_residual', 'censored', 'score_kind']
+score kinds      : ['signed_error']
+
+inputs for 5.3/5.4:
+  test shift      : 234 files
+  cal shift       : 234 files
+  ensemble var    : 25 files (difficulty estimator 2)
+  pairs with cal < 200 (Mondrian capacity): 33 / 234
+
+ENTRY CHECK: PASS

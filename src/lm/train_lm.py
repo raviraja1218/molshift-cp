@@ -50,6 +50,21 @@ def set_seed(seed: int) -> None:
     torch.cuda.manual_seed_all(seed)
 
 
+def _usable(path) -> bool:
+    """Is this parquet actually readable, or just present?
+
+    An interrupted run leaves a truncated file that exists, has a plausible
+    size, and raises only when read. Phase 4 lost five files at
+    `cyp2d6_veith__butina` to a power cut this way, and a resume that trusts
+    `exists()` would skip them and finish with silent gaps.
+    """
+    try:
+        import pyarrow.parquet as pq
+        return pq.ParquetFile(path).metadata.num_rows > 0
+    except Exception:
+        return False
+
+
 def pick_batch(cfg: dict, model_name: str, cache) -> tuple[int, int]:
     """Batch size from measured token length, by a rule declared in the config.
 
@@ -122,6 +137,12 @@ def _predict(model, loader, task, mu, sd):
 
 def run_one(eid, split, model_name, seed, cache, spec, cfg, cfg_sha, overwrite=False):
     out_path = S.prediction_path(eid, split, model_name, seed)
+    res_path = S.residual_path(eid, split, model_name, seed)
+    if out_path.exists() and not overwrite and not (
+            _usable(out_path) and _usable(res_path)):
+        # present but unreadable: a previous run died mid-write. Remove and redo.
+        out_path.unlink(missing_ok=True)
+        res_path.unlink(missing_ok=True)
     if out_path.exists() and not overwrite:
         return {"endpoint_id": eid, "split": split, "model": model_name, "seed": seed,
                 "n_train_fit": -1, "n_train_val": -1, "n_cal": -1, "n_test": -1,

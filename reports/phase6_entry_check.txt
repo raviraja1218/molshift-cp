@@ -1,0 +1,30 @@
+Phase 6 entry check  2026-12-14
+git commit       : dd8783d10ff596788bcca851ae03a6e040a04ef0-dirty
+environment hash : c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713
+
+phase 1: PASS  (0 problems)
+phase 2: PASS  (0 problems)
+phase 3: PASS  (0 problems)
+phase 4: PASS  (0 problems)
+phase 5: PASS  (0 problems)
+
+manifest.require('1'..'5'): PASS
+
+coverage cells   : 39,294
+efficiency cells : 39,294
+variants         : ['class_cond', 'ens_sd', 'guo_sim', 'marginal', 'mondrian_shift', 'shift_k5', 'vanilla']
+per-seed regression cells: 33,480
+
+write targets:
+  results/conformal    writable: False
+  results/metrics      writable: True
+  results/predictions  writable: False
+  results/residuals    writable: False
+  -> 6.1 writes a NEW file under results/metrics/, which adds no hash
+
+shift files for the decile join: 234
+decile columns: ['decile_within_split', 'decile_global']
+  decile_within_split range: 0 to 9
+  decile_global range      : 0 to 9
+
+ENTRY CHECK: PASS

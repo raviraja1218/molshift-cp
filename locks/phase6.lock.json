@@ -1,0 +1,2428 @@
+{
+  "artifacts": [
+    {
+      "bytes": 1851,
+      "path": "reports/phase6_decisions.md",
+      "rows": null,
+      "sha256": "bb8354f765d2a99180cc9cc7d1bad4a7aa9c19de033e9a43b9ad53b51bb95349"
+    },
+    {
+      "bytes": 5042,
+      "path": "reports/phase6_h1.md",
+      "rows": null,
+      "sha256": "008377e16cdc992cdfc7f673a365b3ecef15e4bb2b693217af3923cfb2111209"
+    },
+    {
+      "bytes": 9734,
+      "path": "reports/phase6_h2.md",
+      "rows": null,
+      "sha256": "9a636ae227c1c07fefa7f50cbbb4020aa9c8d39ed3f01d7c8ec86d029698e29e"
+    },
+    {
+      "bytes": 9050,
+      "path": "reports/phase6_verdicts.md",
+      "rows": null,
+      "sha256": "699b6b0d945381ee10b4335e96bf3df50cc7f3a78e8d58224c8317cae29b40db"
+    },
+    {
+      "bytes": 6029,
+      "path": "reports/phase6_weighted.md",
+      "rows": null,
+      "sha256": "57c9e53209fb81186038ed4c53cbaad0ae0b780799611e35627d429d3be832ca"
+    },
+    {
+      "bytes": 28273,
+      "path": "results/label_variance/CHEMBL1865_IC50__butina__lv.parquet",
+      "rows": 854,
+      "sha256": "e7b38f7970aa5da76e4b052c24792a93251e4fb999f4fabec655ed8095e428a8"
+    },
+    {
+      "bytes": 28248,
+      "path": "results/label_variance/CHEMBL1865_IC50__random__lv.parquet",
+      "rows": 852,
+      "sha256": "2c34e117726e2d4345d9a5c1bb46e15ffeb5fd4ba4eedb08709fc9e8898e2b1d"
+    },
+    {
+      "bytes": 28369,
+      "path": "results/label_variance/CHEMBL1865_IC50__scaffold__lv.parquet",
+      "rows": 852,
+      "sha256": "b29d106ad15f1b4f1d581386896d8dddb11978f1cd63d4ce126747b66d4baf60"
+    },
+    {
+      "bytes": 19497,
+      "path": "results/label_variance/CHEMBL1865_IC50__temporal__lv.parquet",
+      "rows": 553,
+      "sha256": "7ff7f5b36ba38c38c61d468f4d231ec9c87314f5805cbd67da6569c146746361"
+    },
+    {
+      "bytes": 25340,
+      "path": "results/label_variance/CHEMBL1865_IC50__umap__lv.parquet",
+      "rows": 810,
+      "sha256": "c44866e21cb76326a84d52066dd16620627395fd84bb076b09ecc87e9ce045b5"
+    },
+    {
+      "bytes": 27417,
+      "path": "results/label_variance/CHEMBL2039_IC50__butina__lv.parquet",
+      "rows": 803,
+      "sha256": "eb0f4c6d6d6704fbec62f12d8f800af32a7365d3831b259e8d652b946922f0fb"
+    },
+    {
+      "bytes": 26818,
+      "path": "results/label_variance/CHEMBL2039_IC50__random__lv.parquet",
+      "rows": 800,
+      "sha256": "1b993eb6eeb8a96200e4eba46340159535d4df68554f0064c7a8aa5f1dc74eb2"
+    },
+    {
+      "bytes": 26172,
+      "path": "results/label_variance/CHEMBL2039_IC50__scaffold__lv.parquet",
+      "rows": 800,
+      "sha256": "a64a8b0f5962bbaea06b7e5fe894de225834c109bddec5fa7e0ffc0177f5b13b"
+    },
+    {
+      "bytes": 28539,
+      "path": "results/label_variance/CHEMBL2039_IC50__temporal__lv.parquet",
+      "rows": 879,
+      "sha256": "6388d99ce3b1dfa5e51fdddda15695199621d339084a3d2b0006e593d6ad2bb7"
+    },
+    {
+      "bytes": 25499,
+      "path": "results/label_variance/CHEMBL2039_IC50__umap__lv.parquet",
+      "rows": 777,
+      "sha256": "561dad8c599d363194525e3a07e07e3a9aca7c85d5dffe116e9e4dba83211c02"
+    },
+    {
+      "bytes": 42808,
+      "path": "results/label_variance/CHEMBL203_IC50__butina__lv.parquet",
+      "rows": 1349,
+      "sha256": "8a1e30912fb6b7ab062d39fa11860b33e5cdce75b723530b3838491070c44b1c"
+    },
+    {
+      "bytes": 42349,
+      "path": "results/label_variance/CHEMBL203_IC50__random__lv.parquet",
+      "rows": 1353,
+      "sha256": "1eecabccfd877163594b07a6169bd52b81dee19500010cdabd2b9948e9442292"
+    },
+    {
+      "bytes": 41494,
+      "path": "results/label_variance/CHEMBL203_IC50__scaffold__lv.parquet",
+      "rows": 1353,
+      "sha256": "c64da191b5651c159c88a8e72e021bdd802157dcd3ff3bddef1e29efd943e7b2"
+    },
+    {
+      "bytes": 38793,
+      "path": "results/label_variance/CHEMBL203_IC50__temporal__lv.parquet",
+      "rows": 1273,
+      "sha256": "7fcc00fcbe3e4528ca3f9147fdc19675d5f2928b8f87f18e0d17943425e1002e"
+    },
+    {
+      "bytes": 41894,
+      "path": "results/label_variance/CHEMBL203_IC50__umap__lv.parquet",
+      "rows": 1406,
+      "sha256": "3262217d94b7c28a4772a7948dcc9876b1a695f74e18098d8e42d214bcbc8f3a"
+    },
+    {
+      "bytes": 42274,
+      "path": "results/label_variance/CHEMBL205_Ki__butina__lv.parquet",
+      "rows": 1357,
+      "sha256": "720f758d7d07aa4e73aca2de5d4f77c7e71153d3898b0222e8bf17e54e0ae0c3"
+    },
+    {
+      "bytes": 41797,
+      "path": "results/label_variance/CHEMBL205_Ki__random__lv.parquet",
+      "rows": 1357,
+      "sha256": "d168c1fcf500df3ce891471cdfa93b4b93086c335e6c0eaec196a5fb0b55eb16"
+    },
+    {
+      "bytes": 41247,
+      "path": "results/label_variance/CHEMBL205_Ki__scaffold__lv.parquet",
+      "rows": 1358,
+      "sha256": "9a26df12584346e5b21a9f69f14b06ceb6cf93eaf558231b1055ecd6d96b23f0"
+    },
+    {
+      "bytes": 45353,
+      "path": "results/label_variance/CHEMBL205_Ki__temporal__lv.parquet",
+      "rows": 1504,
+      "sha256": "2cec759e1d2fa2f631c81261e5e9d462ce3ab900648fcd5304496ef2ca5398d6"
+    },
+    {
+      "bytes": 41211,
+      "path": "results/label_variance/CHEMBL205_Ki__umap__lv.parquet",
+      "rows": 1387,
+      "sha256": "009aad49b9055df77dcea325fdcf81c9e501154ad9ddcc68eccd1831bf0148e5"
+    },
+    {
+      "bytes": 28466,
+      "path": "results/label_variance/CHEMBL214_Ki__butina__lv.parquet",
+      "rows": 870,
+      "sha256": "c6db7345f7a4181d4759518dfc3962ebb1c047e0d925b6fb815a514395ad6cc4"
+    },
+    {
+      "bytes": 28142,
+      "path": "results/label_variance/CHEMBL214_Ki__random__lv.parquet",
+      "rows": 875,
+      "sha256": "6a74942fadb4a6cbc30586a2cbf1e1e689e8a004378dfa649de684545898f80b"
+    },
+    {
+      "bytes": 28567,
+      "path": "results/label_variance/CHEMBL214_Ki__scaffold__lv.parquet",
+      "rows": 874,
+      "sha256": "fd6259dd0fac6737b06757052fd1a63b9ce2d41297a85c6f6780de6ea5b8f9d5"
+    },
+    {
+      "bytes": 28760,
+      "path": "results/label_variance/CHEMBL214_Ki__temporal__lv.parquet",
+      "rows": 899,
+      "sha256": "f99997b34a9e8743a7c85624de23cbca41c8ca71c9d45930ed61eea3f795f2d2"
+    },
+    {
+      "bytes": 25564,
+      "path": "results/label_variance/CHEMBL214_Ki__umap__lv.parquet",
+      "rows": 800,
+      "sha256": "68c8bf17b9844e5bc0db2e8f09c4bb223c3e710937e39ff3641981da6b957087"
+    },
+    {
+      "bytes": 40910,
+      "path": "results/label_variance/CHEMBL217_Ki__butina__lv.parquet",
+      "rows": 1342,
+      "sha256": "defa82bce4369ba307053e0b027b64b96f66bd2656669bda2fc6b103d0aa1a0b"
+    },
+    {
+      "bytes": 40495,
+      "path": "results/label_variance/CHEMBL217_Ki__random__lv.parquet",
+      "rows": 1346,
+      "sha256": "0ce0be574764a91b6dad5030dbc10e8e8cabe9e547125f7afb180f20bdac955d"
+    },
+    {
+      "bytes": 41287,
+      "path": "results/label_variance/CHEMBL217_Ki__scaffold__lv.parquet",
+      "rows": 1346,
+      "sha256": "3df2dc5369c9def5a65248c19919f3d2539bd034dc5a8dc92c47deb29e2b7666"
+    },
+    {
+      "bytes": 42170,
+      "path": "results/label_variance/CHEMBL217_Ki__temporal__lv.parquet",
+      "rows": 1425,
+      "sha256": "ddea679e3ea4bee8b2bee9b57f78539aa31a45e00bcd4b4d03bc822689302e5a"
+    },
+    {
+      "bytes": 38990,
+      "path": "results/label_variance/CHEMBL217_Ki__umap__lv.parquet",
+      "rows": 1309,
+      "sha256": "dff666339f70b2593d038786c9e07b29b461a559d27380e2e91e434d82afbd2b"
+    },
+    {
+      "bytes": 33257,
+      "path": "results/label_variance/CHEMBL220_IC50__butina__lv.parquet",
+      "rows": 1030,
+      "sha256": "8367588b571bc073ff4c86c11d3e8c6f0e0608a59aefc77334754a66f82a60e4"
+    },
+    {
+      "bytes": 32145,
+      "path": "results/label_variance/CHEMBL220_IC50__random__lv.parquet",
+      "rows": 1027,
+      "sha256": "76af1a9a824d2b822659a22124ea84cb46caa349219955abebb06bef446f9d07"
+    },
+    {
+      "bytes": 31421,
+      "path": "results/label_variance/CHEMBL220_IC50__scaffold__lv.parquet",
+      "rows": 1027,
+      "sha256": "b93a78aa5f120093a19019c8f7d3a2033c2d8af23e632ceda6f9b6b1b28cc1f0"
+    },
+    {
+      "bytes": 33889,
+      "path": "results/label_variance/CHEMBL220_IC50__temporal__lv.parquet",
+      "rows": 1074,
+      "sha256": "dfbd77e94cfde70deb4b2ed6f04d74d10ead916be224b2861f1cfcc9a159da35"
+    },
+    {
+      "bytes": 29222,
+      "path": "results/label_variance/CHEMBL220_IC50__umap__lv.parquet",
+      "rows": 957,
+      "sha256": "775b23725304198b6ad014d22c7a962120aca94116ff3a1b483323e456e800ea"
+    },
+    {
+      "bytes": 25857,
+      "path": "results/label_variance/CHEMBL224_Ki__butina__lv.parquet",
+      "rows": 757,
+      "sha256": "07585aecb3c07e09fe34531c81b252eea2aef606308e5c8627552a4683fd1b72"
+    },
+    {
+      "bytes": 25604,
+      "path": "results/label_variance/CHEMBL224_Ki__random__lv.parquet",
+      "rows": 755,
+      "sha256": "d9fffa3774e6bf54aac99a6c19accad46940dfe30fa549f19db0701772cad484"
+    },
+    {
+      "bytes": 25427,
+      "path": "results/label_variance/CHEMBL224_Ki__scaffold__lv.parquet",
+      "rows": 755,
+      "sha256": "fdc37c1d2f7bf6e839b77f2b2930cb2c29aad2f1f9859963b80cc77b670e86d8"
+    },
+    {
+      "bytes": 26381,
+      "path": "results/label_variance/CHEMBL224_Ki__temporal__lv.parquet",
+      "rows": 798,
+      "sha256": "73b6f1f3a788d5322ad6c5da20e62877bec1d40fcbda1c36812bbd35688b8bc4"
+    },
+    {
+      "bytes": 23715,
+      "path": "results/label_variance/CHEMBL224_Ki__umap__lv.parquet",
+      "rows": 712,
+      "sha256": "488da15a6cb7a646bd3fe424333bc2e2b59b5bfe53473f26ba22faedc7f58e12"
+    },
+    {
+      "bytes": 27559,
+      "path": "results/label_variance/CHEMBL226_Ki__butina__lv.parquet",
+      "rows": 824,
+      "sha256": "9bfd860b6ce1f0f869ffc20ed66943dd7207e224fa24fdf18c91e844f8a2b473"
+    },
+    {
+      "bytes": 27367,
+      "path": "results/label_variance/CHEMBL226_Ki__random__lv.parquet",
+      "rows": 824,
+      "sha256": "a660767d26030b0d20937077cfd81f572f15d4cdeaf513b221e3faaea8f6959b"
+    },
+    {
+      "bytes": 26609,
+      "path": "results/label_variance/CHEMBL226_Ki__scaffold__lv.parquet",
+      "rows": 824,
+      "sha256": "3b96a720e7690f61dc7381d0918fc5cb3ac9886dce2010a5fc32e67efd1b6b74"
+    },
+    {
+      "bytes": 28414,
+      "path": "results/label_variance/CHEMBL226_Ki__temporal__lv.parquet",
+      "rows": 873,
+      "sha256": "d60368b2a69f97b198332bfce015c9b24065792e1108c566622ef0849518fbba"
+    },
+    {
+      "bytes": 25919,
+      "path": "results/label_variance/CHEMBL226_Ki__umap__lv.parquet",
+      "rows": 773,
+      "sha256": "069550725db588f255ee072e3477b7f417ad427a48f5b85c19c776f0a44d802b"
+    },
+    {
+      "bytes": 26712,
+      "path": "results/label_variance/CHEMBL230_IC50__butina__lv.parquet",
+      "rows": 770,
+      "sha256": "83fae850a964afefe5f2e378807e982ce975b7302d3d867bc8c8cc921e700f10"
+    },
+    {
+      "bytes": 25940,
+      "path": "results/label_variance/CHEMBL230_IC50__random__lv.parquet",
+      "rows": 766,
+      "sha256": "5b7d90fbc09330b27b4a431d169fd183c61bb4fe1b2886b9a1e49cd789915b3c"
+    },
+    {
+      "bytes": 25934,
+      "path": "results/label_variance/CHEMBL230_IC50__scaffold__lv.parquet",
+      "rows": 767,
+      "sha256": "d67912697638bff05a33a6b177f2197e67259cb981fd87953567e68129b33dff"
+    },
+    {
+      "bytes": 27636,
+      "path": "results/label_variance/CHEMBL230_IC50__temporal__lv.parquet",
+      "rows": 821,
+      "sha256": "eeecf7c4cf3981a18839e19596f6b5f01a7448fd39f27f9aac8a94deeb23f03d"
+    },
+    {
+      "bytes": 24805,
+      "path": "results/label_variance/CHEMBL230_IC50__umap__lv.parquet",
+      "rows": 719,
+      "sha256": "b2d2f12803d104b37dfdd4e68456ab78975a25821d9a8f1bd80af2ea1999e12c"
+    },
+    {
+      "bytes": 27431,
+      "path": "results/label_variance/CHEMBL233_Ki__butina__lv.parquet",
+      "rows": 844,
+      "sha256": "cf4ca78ba0aa6737ac2c4103023348ffa0ca3a6726d47e514c93dc7fa1735a38"
+    },
+    {
+      "bytes": 26821,
+      "path": "results/label_variance/CHEMBL233_Ki__random__lv.parquet",
+      "rows": 843,
+      "sha256": "83d5669115b6086ab7c6c7aeb83a173c350418d8ea9e9ea1b897ebda0e16402a"
+    },
+    {
+      "bytes": 27557,
+      "path": "results/label_variance/CHEMBL233_Ki__scaffold__lv.parquet",
+      "rows": 843,
+      "sha256": "fb365e83a0d60e38ae9a1c9183c345f0f998a870957e4df4c379fb3d8427546d"
+    },
+    {
+      "bytes": 23851,
+      "path": "results/label_variance/CHEMBL233_Ki__temporal__lv.parquet",
+      "rows": 730,
+      "sha256": "0bcd76935fc48d959a109b4859399dd4dcd515b3777dfc6141334713be68caf0"
+    },
+    {
+      "bytes": 26440,
+      "path": "results/label_variance/CHEMBL233_Ki__umap__lv.parquet",
+      "rows": 858,
+      "sha256": "06ddcd1b38ff2812b04a6df112d7e7f896ec3bbd0fee5fc7ddbae8d0760325cf"
+    },
+    {
+      "bytes": 29946,
+      "path": "results/label_variance/CHEMBL234_Ki__butina__lv.parquet",
+      "rows": 923,
+      "sha256": "a898fea8dd75fc0df9e097d72794c96b9c3c7e462f0b9cadb125e14fd11fc117"
+    },
+    {
+      "bytes": 29449,
+      "path": "results/label_variance/CHEMBL234_Ki__random__lv.parquet",
+      "rows": 920,
+      "sha256": "8945f23104d86c2cb338e797894284d96e71cfba46e5b61227b26835906205bb"
+    },
+    {
+      "bytes": 29940,
+      "path": "results/label_variance/CHEMBL234_Ki__scaffold__lv.parquet",
+      "rows": 920,
+      "sha256": "5967c3affcb2a3148b2ece9a208ca0d8829c0b7f97d66fc3cb5219272e71e28a"
+    },
+    {
+      "bytes": 29735,
+      "path": "results/label_variance/CHEMBL234_Ki__temporal__lv.parquet",
+      "rows": 940,
+      "sha256": "8134ad85f0de7c4ef80e518856edfc3ae0545483382c8c08d2319df1eb805f68"
+    },
+    {
+      "bytes": 28801,
+      "path": "results/label_variance/CHEMBL234_Ki__umap__lv.parquet",
+      "rows": 932,
+      "sha256": "293b6abd357ba924d03fcb731ce5d29fb8abeda8310486ddb5178e65ae2170bd"
+    },
+    {
+      "bytes": 23932,
+      "path": "results/label_variance/CHEMBL237_Ki__butina__lv.parquet",
+      "rows": 702,
+      "sha256": "a3a5d9f12416eadbc0e70e05a756470de04e4a45aa6745caf5e56b4b93c8a847"
+    },
+    {
+      "bytes": 23710,
+      "path": "results/label_variance/CHEMBL237_Ki__random__lv.parquet",
+      "rows": 708,
+      "sha256": "8a8a74b85eb01459ac4899da861ee8baf6eaea6c4c8a9b54180db0f7b69f6d6a"
+    },
+    {
+      "bytes": 24124,
+      "path": "results/label_variance/CHEMBL237_Ki__scaffold__lv.parquet",
+      "rows": 708,
+      "sha256": "82e5446db57e857d288b79ee98301e0f7c25143491d6aefc500f7772938dec7f"
+    },
+    {
+      "bytes": 24606,
+      "path": "results/label_variance/CHEMBL237_Ki__temporal__lv.parquet",
+      "rows": 798,
+      "sha256": "fd76eee99d6d8eb43e704d2f516e91297e371793aa89f62b3fdad61d92c0281d"
+    },
+    {
+      "bytes": 21286,
+      "path": "results/label_variance/CHEMBL237_Ki__umap__lv.parquet",
+      "rows": 668,
+      "sha256": "27bc979cbd7b55bd9f2299346841cbd708a10690c9f562fe65c837817cb92cff"
+    },
+    {
+      "bytes": 45029,
+      "path": "results/label_variance/CHEMBL240_IC50__butina__lv.parquet",
+      "rows": 1451,
+      "sha256": "d7075e13581f435c91a96cf06c92b4b7e91d4b4c5bc09269549f90b1bd919be6"
+    },
+    {
+      "bytes": 43220,
+      "path": "results/label_variance/CHEMBL240_IC50__random__lv.parquet",
+      "rows": 1452,
+      "sha256": "f860840ae9cbd3f182e0bf71588ba4494fb11dfaa12eff71ea1b18ff468fb5e7"
+    },
+    {
+      "bytes": 44451,
+      "path": "results/label_variance/CHEMBL240_IC50__scaffold__lv.parquet",
+      "rows": 1452,
+      "sha256": "e063bb23e079a7261c53d7f7da2ff16ecefbf3b422f5922e9e712943164a3897"
+    },
+    {
+      "bytes": 44411,
+      "path": "results/label_variance/CHEMBL240_IC50__temporal__lv.parquet",
+      "rows": 1459,
+      "sha256": "16a24030bb002f7fbf513eb587460d3df4ec7adbef236964d34fc1fd22fced6b"
+    },
+    {
+      "bytes": 40342,
+      "path": "results/label_variance/CHEMBL240_IC50__umap__lv.parquet",
+      "rows": 1336,
+      "sha256": "92a08c07c963235d3dd5dd745846192720af02d679f3684288db74370590ee67"
+    },
+    {
+      "bytes": 24766,
+      "path": "results/label_variance/CHEMBL244_Ki__butina__lv.parquet",
+      "rows": 723,
+      "sha256": "9bfea7811d91268a64c296bb0524f87f173cedcdda5d2f8fa3e4e390a0951682"
+    },
+    {
+      "bytes": 24204,
+      "path": "results/label_variance/CHEMBL244_Ki__random__lv.parquet",
+      "rows": 715,
+      "sha256": "a7d22299d82d4c2b667c1c7c9b29f6379990a7fc30d669e5ae0b1330dae0a08a"
+    },
+    {
+      "bytes": 23500,
+      "path": "results/label_variance/CHEMBL244_Ki__scaffold__lv.parquet",
+      "rows": 715,
+      "sha256": "7387f26ea7597e07dfa90209a06ebb04abbeb0e4596973bc45c694e995b00eda"
+    },
+    {
+      "bytes": 25816,
+      "path": "results/label_variance/CHEMBL244_Ki__temporal__lv.parquet",
+      "rows": 797,
+      "sha256": "aa2bbe425b53e6c6eb105012218584f59c89ca9843c0ff972e48f7d9c750c6e6"
+    },
+    {
+      "bytes": 23803,
+      "path": "results/label_variance/CHEMBL244_Ki__umap__lv.parquet",
+      "rows": 696,
+      "sha256": "1d898c6a0472f2df7ce03c4c1725b8cca09a039e4d46badf8c058428bec727eb"
+    },
+    {
+      "bytes": 29314,
+      "path": "results/label_variance/CHEMBL251_Ki__butina__lv.parquet",
+      "rows": 893,
+      "sha256": "dbcc01ec03669b77b80a054b675c9a9750b7359182a5923298f04603bac78fa7"
+    },
+    {
+      "bytes": 29331,
+      "path": "results/label_variance/CHEMBL251_Ki__random__lv.parquet",
+      "rows": 899,
+      "sha256": "af7a23d0d3b77d28e0e769243bf74173dc95a13e2e09b4be1e6fb50717e0af74"
+    },
+    {
+      "bytes": 29361,
+      "path": "results/label_variance/CHEMBL251_Ki__scaffold__lv.parquet",
+      "rows": 899,
+      "sha256": "800eb4fa7ef6b533414afd71ca969df0176571f5a3da3dc7cf3492b571e14b52"
+    },
+    {
+      "bytes": 29083,
+      "path": "results/label_variance/CHEMBL251_Ki__temporal__lv.parquet",
+      "rows": 915,
+      "sha256": "cc3b803553ba2440c00207a382abd284cd45921aa49fbfd25abc9cfa8cb2206f"
+    },
+    {
+      "bytes": 29474,
+      "path": "results/label_variance/CHEMBL251_Ki__umap__lv.parquet",
+      "rows": 944,
+      "sha256": "c91cdd0c32381a95d6963b34c798d9f72aacfd47858006fa2a848463e10131fb"
+    },
+    {
+      "bytes": 26000,
+      "path": "results/label_variance/CHEMBL253_Ki__butina__lv.parquet",
+      "rows": 769,
+      "sha256": "8cceafa11b8dd9a9b1e526ee1fdd7b79a7cdaa0ec217885faff08d8bb36cb326"
+    },
+    {
+      "bytes": 25531,
+      "path": "results/label_variance/CHEMBL253_Ki__random__lv.parquet",
+      "rows": 768,
+      "sha256": "92fa141302a0bcd1ea9b2e754514f614e34f02157d8420cdb9a871481159eb12"
+    },
+    {
+      "bytes": 25148,
+      "path": "results/label_variance/CHEMBL253_Ki__scaffold__lv.parquet",
+      "rows": 768,
+      "sha256": "9ce126808d15d2867c1f072fe3cd92efe403aefd36d12dd39cab84a35d102655"
+    },
+    {
+      "bytes": 26257,
+      "path": "results/label_variance/CHEMBL253_Ki__temporal__lv.parquet",
+      "rows": 829,
+      "sha256": "b609bf57ddac8e9c51c637790acc0041392303ac8050364c3db0ff00ebd1b5f2"
+    },
+    {
+      "bytes": 24599,
+      "path": "results/label_variance/CHEMBL253_Ki__umap__lv.parquet",
+      "rows": 735,
+      "sha256": "153922240cb2dade89ed9ef8131c396b60162fce1d2537e81d65dbabadc7e7ca"
+    },
+    {
+      "bytes": 26642,
+      "path": "results/label_variance/CHEMBL260_IC50__butina__lv.parquet",
+      "rows": 783,
+      "sha256": "47dc011492094cc2597e7221d2ef235f008e434eec8b2b9960492d580c4e6067"
+    },
+    {
+      "bytes": 26610,
+      "path": "results/label_variance/CHEMBL260_IC50__random__lv.parquet",
+      "rows": 788,
+      "sha256": "105874ee7c076ae6841c8eea6f6b7c2338aadca320ddeeab02dfca78ad2b0855"
+    },
+    {
+      "bytes": 25930,
+      "path": "results/label_variance/CHEMBL260_IC50__scaffold__lv.parquet",
+      "rows": 788,
+      "sha256": "d6b7ac7a555ae30ffdf3be928b7d8d3f3e975566aacc96f2ce7d98534b19da25"
+    },
+    {
+      "bytes": 26044,
+      "path": "results/label_variance/CHEMBL260_IC50__temporal__lv.parquet",
+      "rows": 826,
+      "sha256": "022f1c8e98fea7fa26a9c6d99e5e0d791fb47dd7f1fea307e001b6002ce8f9d2"
+    },
+    {
+      "bytes": 25483,
+      "path": "results/label_variance/CHEMBL260_IC50__umap__lv.parquet",
+      "rows": 755,
+      "sha256": "7dd2da18b564e9fa301d94ad7bedc81c45da7dfb2699da44f2530bb350e8dc40"
+    },
+    {
+      "bytes": 39904,
+      "path": "results/label_variance/CHEMBL261_Ki__butina__lv.parquet",
+      "rows": 1260,
+      "sha256": "088cb575762b01ecfc0f82bd2e0b8f2992d1c65b330e08f9db0c82184826b4f0"
+    },
+    {
+      "bytes": 39228,
+      "path": "results/label_variance/CHEMBL261_Ki__random__lv.parquet",
+      "rows": 1262,
+      "sha256": "4f07a1fbda7828ae4f4ec4d455cf6f6a56ff1d9733663b25a7d84dd06953fcd1"
+    },
+    {
+      "bytes": 38749,
+      "path": "results/label_variance/CHEMBL261_Ki__scaffold__lv.parquet",
+      "rows": 1262,
+      "sha256": "60f5a9193780aa863ec5f9e9636cf913b2523031babea4d68c0cdc23660766b7"
+    },
+    {
+      "bytes": 40191,
+      "path": "results/label_variance/CHEMBL261_Ki__temporal__lv.parquet",
+      "rows": 1298,
+      "sha256": "2d7864f7fd3a1242cf8e118186d22c0ae880d24f60543289a94ae4b2a95786e0"
+    },
+    {
+      "bytes": 36048,
+      "path": "results/label_variance/CHEMBL261_Ki__umap__lv.parquet",
+      "rows": 1157,
+      "sha256": "44a8bac561f7f7f713435f9f0f8d6433d4ec07e43742a3a486cf9eae10cebe25"
+    },
+    {
+      "bytes": 48597,
+      "path": "results/label_variance/CHEMBL279_IC50__butina__lv.parquet",
+      "rows": 1548,
+      "sha256": "ae477a0032516f2781d0f93d79ec7a2dbc1b826dc623703e294f29e6119f582f"
+    },
+    {
+      "bytes": 47051,
+      "path": "results/label_variance/CHEMBL279_IC50__random__lv.parquet",
+      "rows": 1551,
+      "sha256": "ff4f9c3c368fc10ab34384a9927fc2ef84b51d2443e508641a50a654a31fdffe"
+    },
+    {
+      "bytes": 46189,
+      "path": "results/label_variance/CHEMBL279_IC50__scaffold__lv.parquet",
+      "rows": 1551,
+      "sha256": "557f5c2262e170a9b5edb96c889ccccaa39503ea84c0261b2b2873c48117ddae"
+    },
+    {
+      "bytes": 38925,
+      "path": "results/label_variance/CHEMBL279_IC50__temporal__lv.parquet",
+      "rows": 1237,
+      "sha256": "0038bf53a60ef1af0d450e6eceb10c7732eed162bf0405a2e97aee5287a57278"
+    },
+    {
+      "bytes": 44928,
+      "path": "results/label_variance/CHEMBL279_IC50__umap__lv.parquet",
+      "rows": 1487,
+      "sha256": "63301180f443ca8e23be1f0f8183dd655cc59fcbe1814b2826a4f14703530ed1"
+    },
+    {
+      "bytes": 26014,
+      "path": "results/label_variance/CHEMBL2835_IC50__butina__lv.parquet",
+      "rows": 779,
+      "sha256": "122b0e4fde917e41a1dc5777ac9b6f02b8ac8f9bfe877bfdf447c6bb8d743e0e"
+    },
+    {
+      "bytes": 24820,
+      "path": "results/label_variance/CHEMBL2835_IC50__random__lv.parquet",
+      "rows": 776,
+      "sha256": "cc53983a1c36826e099bde889e1e18c728a13cce1497082f5820b77b4fecb856"
+    },
+    {
+      "bytes": 25813,
+      "path": "results/label_variance/CHEMBL2835_IC50__scaffold__lv.parquet",
+      "rows": 777,
+      "sha256": "2bbd55b7a2a8c7a3c67016d24d88c1f53132fd62f87d65627bdbb0ef96f6a7d5"
+    },
+    {
+      "bytes": 25979,
+      "path": "results/label_variance/CHEMBL2835_IC50__temporal__lv.parquet",
+      "rows": 817,
+      "sha256": "6c32e4c8d43f08fd65a1ae117687e5b4531c1ed03a37ccbe0d0131e3bc840047"
+    },
+    {
+      "bytes": 26956,
+      "path": "results/label_variance/CHEMBL2835_IC50__umap__lv.parquet",
+      "rows": 810,
+      "sha256": "26fc893c60c259746632e12d85c2968c690ca2605e22a1280c02a54f268943b3"
+    },
+    {
+      "bytes": 27062,
+      "path": "results/label_variance/CHEMBL2842_IC50__butina__lv.parquet",
+      "rows": 802,
+      "sha256": "f93abdebef24588c921abe3407fa9870630519057d17913a5ae394ca12e49e2c"
+    },
+    {
+      "bytes": 26431,
+      "path": "results/label_variance/CHEMBL2842_IC50__random__lv.parquet",
+      "rows": 792,
+      "sha256": "8ac31e21dc5e73bbdfb6644158258e73c00a641211bfc0a54959320bcdc7ace8"
+    },
+    {
+      "bytes": 26018,
+      "path": "results/label_variance/CHEMBL2842_IC50__scaffold__lv.parquet",
+      "rows": 792,
+      "sha256": "2417cb6dc805f0807b772883c4a9ed186b344959f12483d306ffe8a5b6b21ca6"
+    },
+    {
+      "bytes": 28166,
+      "path": "results/label_variance/CHEMBL2842_IC50__temporal__lv.parquet",
+      "rows": 885,
+      "sha256": "855c3b4ee0be2a4bf92345a4dfd04343aa96991543092484a20a15bf477800a6"
+    },
+    {
+      "bytes": 25155,
+      "path": "results/label_variance/CHEMBL2842_IC50__umap__lv.parquet",
+      "rows": 771,
+      "sha256": "7b9ae93402f6c189860dce217e3e1dcab07a1fd53d12478f7ee6bac21c96b190"
+    },
+    {
+      "bytes": 24471,
+      "path": "results/label_variance/CHEMBL284_IC50__butina__lv.parquet",
+      "rows": 722,
+      "sha256": "78c512d974ee5b66dacde64d6b1fc33928242124777f6fbf70fdb039a0ec234b"
+    },
+    {
+      "bytes": 24453,
+      "path": "results/label_variance/CHEMBL284_IC50__random__lv.parquet",
+      "rows": 730,
+      "sha256": "8997b4bd2cfd9ca25cecd54768e70f8e87396f13cc3c1a1374dd34dcb783df99"
+    },
+    {
+      "bytes": 24555,
+      "path": "results/label_variance/CHEMBL284_IC50__scaffold__lv.parquet",
+      "rows": 729,
+      "sha256": "5a731d5a3838ffe7a62e490c23b918164e344fc6ec0cfdd7bdb15dcd10a464ea"
+    },
+    {
+      "bytes": 22673,
+      "path": "results/label_variance/CHEMBL284_IC50__temporal__lv.parquet",
+      "rows": 686,
+      "sha256": "1a680fc8bf1f2c4d7c235d4df59ec65a39bf8bc65d85bedf35f29ffc6db0e25f"
+    },
+    {
+      "bytes": 22787,
+      "path": "results/label_variance/CHEMBL284_IC50__umap__lv.parquet",
+      "rows": 677,
+      "sha256": "95f80ea714287fddb53699ca684e6ad5b085920fd4c8e0e908434147aef50a67"
+    },
+    {
+      "bytes": 31808,
+      "path": "results/label_variance/CHEMBL2971_IC50__butina__lv.parquet",
+      "rows": 998,
+      "sha256": "e4c321596a99e274e1c1dc90ff899f8bb7c6b32750ec9b5bceda22eb379508ad"
+    },
+    {
+      "bytes": 31031,
+      "path": "results/label_variance/CHEMBL2971_IC50__random__lv.parquet",
+      "rows": 992,
+      "sha256": "72455ef4b0a22c80299080596c134e1c41ff5ff6d52365ae11e0b50c32b03ac9"
+    },
+    {
+      "bytes": 31224,
+      "path": "results/label_variance/CHEMBL2971_IC50__scaffold__lv.parquet",
+      "rows": 992,
+      "sha256": "69d0c882a0898950ae6ebba507f42c7e9541c86ccd0e1d11dcdb264518a27bdb"
+    },
+    {
+      "bytes": 28549,
+      "path": "results/label_variance/CHEMBL2971_IC50__temporal__lv.parquet",
+      "rows": 939,
+      "sha256": "4db5faf781ffcc895ced30abf3612025bd13ed8d82c7404c129bcecb1263202b"
+    },
+    {
+      "bytes": 30700,
+      "path": "results/label_variance/CHEMBL2971_IC50__umap__lv.parquet",
+      "rows": 1015,
+      "sha256": "d43ae823046c0e3ef94c4f230fb61b47de957b4e8e8e06973854b071f738202e"
+    },
+    {
+      "bytes": 37305,
+      "path": "results/label_variance/CHEMBL325_IC50__butina__lv.parquet",
+      "rows": 1213,
+      "sha256": "a1192efafc098ca518c0c52273f1a0dafe7886c6257febb115effb076c0201e9"
+    },
+    {
+      "bytes": 38163,
+      "path": "results/label_variance/CHEMBL325_IC50__random__lv.parquet",
+      "rows": 1218,
+      "sha256": "82669f370828ce0a8b2d4b0eaeac62d0e0a3a724575ff623cec3d62301a8dd5c"
+    },
+    {
+      "bytes": 38103,
+      "path": "results/label_variance/CHEMBL325_IC50__scaffold__lv.parquet",
+      "rows": 1218,
+      "sha256": "0783716492e467376b72abefaa3036f88c5f3292ce97a5ddf04599ba3e81fe8b"
+    },
+    {
+      "bytes": 42571,
+      "path": "results/label_variance/CHEMBL325_IC50__temporal__lv.parquet",
+      "rows": 1425,
+      "sha256": "362ba70f70e81fa3c5342d2f9995cb675fc7e2076adf1e141a0db5aaa5092160"
+    },
+    {
+      "bytes": 34077,
+      "path": "results/label_variance/CHEMBL325_IC50__umap__lv.parquet",
+      "rows": 1132,
+      "sha256": "8bf22b09453da294ae820b789461b90bc8f111ea26c793c1765e452dfabacf61"
+    },
+    {
+      "bytes": 32529,
+      "path": "results/label_variance/CHEMBL4005_IC50__butina__lv.parquet",
+      "rows": 1009,
+      "sha256": "e5daa9243c7fe06fded7a4ca6dca09a8bd06e1fe4662af636d3e1ea4afa8c110"
+    },
+    {
+      "bytes": 32453,
+      "path": "results/label_variance/CHEMBL4005_IC50__random__lv.parquet",
+      "rows": 1010,
+      "sha256": "91c7dbc7d8178bed604a753064421f594b89ed77d4cc36a16e4aaee3a6aff8bf"
+    },
+    {
+      "bytes": 31673,
+      "path": "results/label_variance/CHEMBL4005_IC50__scaffold__lv.parquet",
+      "rows": 1010,
+      "sha256": "574c883bf62125115e2caec24b5e1788a4ff8fc64f04dff9c11e556960e7f816"
+    },
+    {
+      "bytes": 29117,
+      "path": "results/label_variance/CHEMBL4005_IC50__temporal__lv.parquet",
+      "rows": 952,
+      "sha256": "0ef7bf31e95cff850e1a1fac1acb9e50e34c29700668fc64eef5b3f68c0e1fd4"
+    },
+    {
+      "bytes": 33254,
+      "path": "results/label_variance/CHEMBL4005_IC50__umap__lv.parquet",
+      "rows": 1064,
+      "sha256": "a6a3a5e68ae805d96861a493454800704df9cbded96445bd43abdb2caedec0bf"
+    },
+    {
+      "bytes": 35205,
+      "path": "results/label_variance/CHEMBL4296_IC50__butina__lv.parquet",
+      "rows": 1119,
+      "sha256": "429f322eb05d0caaa6043077705c20b9c8657ec0167e877ec125863bdfa7f7c3"
+    },
+    {
+      "bytes": 35514,
+      "path": "results/label_variance/CHEMBL4296_IC50__random__lv.parquet",
+      "rows": 1111,
+      "sha256": "c13d283bf38a3daf779a31670e169c083ba05886ffe6c10a05e4bc0339b65ef2"
+    },
+    {
+      "bytes": 34750,
+      "path": "results/label_variance/CHEMBL4296_IC50__scaffold__lv.parquet",
+      "rows": 1111,
+      "sha256": "21bd9466a6f99094a1eac91df0626a3d0dc224b9862c03f9285c8006a995eddc"
+    },
+    {
+      "bytes": 20241,
+      "path": "results/label_variance/CHEMBL4296_IC50__temporal__lv.parquet",
+      "rows": 590,
+      "sha256": "1072103f2f8eeb6c59844e88936eb0451ad53c2b2788ad09ffa063d93cd144b2"
+    },
+    {
+      "bytes": 29134,
+      "path": "results/label_variance/CHEMBL4296_IC50__umap__lv.parquet",
+      "rows": 992,
+      "sha256": "95f1a9bf4f0873f226d0a509ff2660b9adef3097efaa4da3ab40150a12065de1"
+    },
+    {
+      "bytes": 24787,
+      "path": "results/label_variance/CHEMBL4409_IC50__butina__lv.parquet",
+      "rows": 718,
+      "sha256": "b379ebc8e468e2c90966bb2098ca8962013e746aed959cfc07319d2162407188"
+    },
+    {
+      "bytes": 24704,
+      "path": "results/label_variance/CHEMBL4409_IC50__random__lv.parquet",
+      "rows": 712,
+      "sha256": "be30772647bbc8ea93749d6c4b3e073fa069086a430a8ffd002e75f3795c7b3e"
+    },
+    {
+      "bytes": 24449,
+      "path": "results/label_variance/CHEMBL4409_IC50__scaffold__lv.parquet",
+      "rows": 712,
+      "sha256": "dc138baae31fa7c763b8da723c7a7499e53a6bcd7c625f4322c5a65c4799a266"
+    },
+    {
+      "bytes": 23063,
+      "path": "results/label_variance/CHEMBL4409_IC50__temporal__lv.parquet",
+      "rows": 677,
+      "sha256": "9bc320643687dceaf390e7d86f98df94aeca62568f6d304351ecec86f1f5ab5a"
+    },
+    {
+      "bytes": 25762,
+      "path": "results/label_variance/CHEMBL4409_IC50__umap__lv.parquet",
+      "rows": 775,
+      "sha256": "fce588292dec5d2d8b8d55be4493c6c6a39bbf1cc007d6a534b463199bbe3c7c"
+    },
+    {
+      "bytes": 40031,
+      "path": "results/label_variance/CHEMBL4822_IC50__butina__lv.parquet",
+      "rows": 1283,
+      "sha256": "40fe4abe0b1849de38d44cdee23e2f0214568b048ddcc0e03e65d756aee7d38e"
+    },
+    {
+      "bytes": 39190,
+      "path": "results/label_variance/CHEMBL4822_IC50__random__lv.parquet",
+      "rows": 1280,
+      "sha256": "031d97d3f569dc088b707ebf29b98eee836fb663b3daa3911253fc7574b90cac"
+    },
+    {
+      "bytes": 39275,
+      "path": "results/label_variance/CHEMBL4822_IC50__scaffold__lv.parquet",
+      "rows": 1280,
+      "sha256": "707f45170e0286fecc839df5385328555c95c358201572b2b3e15cb19fea1849"
+    },
+    {
+      "bytes": 42807,
+      "path": "results/label_variance/CHEMBL4822_IC50__temporal__lv.parquet",
+      "rows": 1405,
+      "sha256": "6f345a968513a32303a305ea945d640cd50a910dcc76c7d1f81d4cdb30d4b22a"
+    },
+    {
+      "bytes": 35500,
+      "path": "results/label_variance/CHEMBL4822_IC50__umap__lv.parquet",
+      "rows": 1171,
+      "sha256": "0a76de89f441e7d42b940be65db686e07d831aed0ac1c2e5ea9fac84fd70ab94"
+    },
+    {
+      "bytes": 25752,
+      "path": "results/label_variance/CHEMBL5145_IC50__butina__lv.parquet",
+      "rows": 749,
+      "sha256": "3e65953332a1b37f6422c491f716791505612b8cf19d84cc1c485fddc03514b8"
+    },
+    {
+      "bytes": 25270,
+      "path": "results/label_variance/CHEMBL5145_IC50__random__lv.parquet",
+      "rows": 742,
+      "sha256": "060e17161e81336f38a518cfc90d8eaae97c97927acaf168b5c29591008ee5ba"
+    },
+    {
+      "bytes": 24902,
+      "path": "results/label_variance/CHEMBL5145_IC50__scaffold__lv.parquet",
+      "rows": 742,
+      "sha256": "f9c011bf1dcfa5ebe2fd8ebc6bdec7e994d5880e339dff20c8808bc585f6689f"
+    },
+    {
+      "bytes": 17208,
+      "path": "results/label_variance/CHEMBL5145_IC50__temporal__lv.parquet",
+      "rows": 456,
+      "sha256": "7f459f7b0a91961abd6b7c00639fcb833a54dffaf7c8be8ff0f0b868c5d5bcf0"
+    },
+    {
+      "bytes": 25870,
+      "path": "results/label_variance/CHEMBL5145_IC50__umap__lv.parquet",
+      "rows": 756,
+      "sha256": "cff083d259780beceedea2934c312e41353edbbda0fd7ddef6bda41033b2ff04"
+    },
+    {
+      "bytes": 10654,
+      "path": "results/label_variance/caco2_wang__butina__lv.parquet",
+      "rows": 179,
+      "sha256": "22d795d7ecc22fdba971d025bf30a9cf7971a54829ea7267f9ea626fafc3f574"
+    },
+    {
+      "bytes": 9977,
+      "path": "results/label_variance/caco2_wang__random__lv.parquet",
+      "rows": 179,
+      "sha256": "7e05f1ed0475a7d3b2e8a2127137af15cb35ad533bd6f84b0c38bfe7390c6827"
+    },
+    {
+      "bytes": 10457,
+      "path": "results/label_variance/caco2_wang__scaffold__lv.parquet",
+      "rows": 179,
+      "sha256": "1bf64515207f916fc6b3773a5c244e99b08d8c748cec6aafc7770ec907cd9759"
+    },
+    {
+      "bytes": 10034,
+      "path": "results/label_variance/caco2_wang__umap__lv.parquet",
+      "rows": 165,
+      "sha256": "03f6d3d6423e5615d998d393f381a7a8d734caf528af621de4d6e582cf5c364c"
+    },
+    {
+      "bytes": 11200,
+      "path": "results/label_variance/clearance_hepatocyte_az__butina__lv.parquet",
+      "rows": 204,
+      "sha256": "76aaee312fd3a1061888847ec2df1bd47fbc2cdea8a704cbea8382cb8b74bd53"
+    },
+    {
+      "bytes": 10957,
+      "path": "results/label_variance/clearance_hepatocyte_az__random__lv.parquet",
+      "rows": 204,
+      "sha256": "40af388b37772526f53c80ed0ecc146c9f08eae4acf84fc2024206f7b356eabe"
+    },
+    {
+      "bytes": 11160,
+      "path": "results/label_variance/clearance_hepatocyte_az__scaffold__lv.parquet",
+      "rows": 204,
+      "sha256": "be56960821e59205dd9ceea65fecb4f946966ad88c11acb2f54cc8e8ec32c95e"
+    },
+    {
+      "bytes": 11016,
+      "path": "results/label_variance/clearance_hepatocyte_az__umap__lv.parquet",
+      "rows": 208,
+      "sha256": "b3ec649f8998edd7b4b16c62141683e28fe6677e0b3c93526e542165e645f829"
+    },
+    {
+      "bytes": 11524,
+      "path": "results/label_variance/clearance_microsome_az__butina__lv.parquet",
+      "rows": 221,
+      "sha256": "5045c84aa78aef526a8cc7cd11ae22ecbc84293d0472c43642107a50962cfe87"
+    },
+    {
+      "bytes": 11242,
+      "path": "results/label_variance/clearance_microsome_az__random__lv.parquet",
+      "rows": 221,
+      "sha256": "7dcfb75580c4002e4cd154633eb91a3245f47c7266650d32d2a157d45d5d8698"
+    },
+    {
+      "bytes": 11455,
+      "path": "results/label_variance/clearance_microsome_az__scaffold__lv.parquet",
+      "rows": 221,
+      "sha256": "fb04cbe3d8aa8f261dfcfdd45a2d590ebd3937342dd6ad30b33a08d6a3862dd4"
+    },
+    {
+      "bytes": 11657,
+      "path": "results/label_variance/clearance_microsome_az__umap__lv.parquet",
+      "rows": 230,
+      "sha256": "066a4b55950b0fc8e301f9b3d3a06627f01026e3bcaf3f91890dd00ec181cd15"
+    },
+    {
+      "bytes": 9048,
+      "path": "results/label_variance/half_life_obach__butina__lv.parquet",
+      "rows": 133,
+      "sha256": "fa5134fc036b4c2ffb800eb3713d157253917f5769c0b8a199848dd26e8d1142"
+    },
+    {
+      "bytes": 8960,
+      "path": "results/label_variance/half_life_obach__random__lv.parquet",
+      "rows": 133,
+      "sha256": "8050f621a434ab26114914e4010dc3dd324cc0b9231749428b77ee513392d60d"
+    },
+    {
+      "bytes": 9117,
+      "path": "results/label_variance/half_life_obach__scaffold__lv.parquet",
+      "rows": 133,
+      "sha256": "80a523be85f50f044b0bd47de36a441a9dfd804d55d77b73bc81df4ac4c9ffa0"
+    },
+    {
+      "bytes": 8720,
+      "path": "results/label_variance/half_life_obach__umap__lv.parquet",
+      "rows": 126,
+      "sha256": "96c87278a4396f6be388684c76a3878d16d223cafd1e0a541009435a7c70772e"
+    },
+    {
+      "bytes": 49837,
+      "path": "results/label_variance/ld50_zhu__butina__lv.parquet",
+      "rows": 1469,
+      "sha256": "9ad4def28fefcd8640cf91b918fcd8bf0320e2f5983d22e369ccf5399077dbe2"
+    },
+    {
+      "bytes": 48893,
+      "path": "results/label_variance/ld50_zhu__random__lv.parquet",
+      "rows": 1468,
+      "sha256": "bfe0ff1e33d729246ff26b9a7db047fc90ccfb9ae72fe9c4e49b28fc18a22c26"
+    },
+    {
+      "bytes": 48751,
+      "path": "results/label_variance/ld50_zhu__scaffold__lv.parquet",
+      "rows": 1468,
+      "sha256": "5d2141ac108ee1e6469abe86ae884b92b7a1302363e658cbeb510fe5a4f44840"
+    },
+    {
+      "bytes": 44931,
+      "path": "results/label_variance/ld50_zhu__umap__lv.parquet",
+      "rows": 1352,
+      "sha256": "00532ccdf01cbd68bebbc82a0f40d7614df832b30b05d5129b3ba7c3f89e221b"
+    },
+    {
+      "bytes": 28452,
+      "path": "results/label_variance/lipophilicity_astrazeneca__butina__lv.parquet",
+      "rows": 840,
+      "sha256": "bcb94d8d2b6987078be1d50e860de1e46bae64a5b428a3bea7cc0d2951a0769c"
+    },
+    {
+      "bytes": 27583,
+      "path": "results/label_variance/lipophilicity_astrazeneca__random__lv.parquet",
+      "rows": 840,
+      "sha256": "20565f4cc3505eee0cf3677759204192b551e1cdb963e4dcf50a0d1a0286e08f"
+    },
+    {
+      "bytes": 28154,
+      "path": "results/label_variance/lipophilicity_astrazeneca__scaffold__lv.parquet",
+      "rows": 840,
+      "sha256": "443276e35293d0ef805aa69f3d1b5cf79de77ba6c9fd3518f4a1a8d7f45a1b03"
+    },
+    {
+      "bytes": 25503,
+      "path": "results/label_variance/lipophilicity_astrazeneca__umap__lv.parquet",
+      "rows": 753,
+      "sha256": "c667288ba54998f5b79be7735d5f62cf5a4afeab16f72e1b257a407be31c485e"
+    },
+    {
+      "bytes": 14549,
+      "path": "results/label_variance/ppbr_az__butina__lv.parquet",
+      "rows": 323,
+      "sha256": "a9fd9fbb5d94f820ca926025e79b57bf27c03b4c08fcf599425dc3bf80087240"
+    },
+    {
+      "bytes": 14201,
+      "path": "results/label_variance/ppbr_az__random__lv.parquet",
+      "rows": 323,
+      "sha256": "6b12deae2fc307bf7071fa17f355481beb8dbed9ba80f5abb5d94e89675d6323"
+    },
+    {
+      "bytes": 14438,
+      "path": "results/label_variance/ppbr_az__scaffold__lv.parquet",
+      "rows": 323,
+      "sha256": "0b07fb40329db03322c3009af5e7622b766466e4b96ada32b014cbc25a40db35"
+    },
+    {
+      "bytes": 13747,
+      "path": "results/label_variance/ppbr_az__umap__lv.parquet",
+      "rows": 304,
+      "sha256": "ea38f534d7265de52d41b210d74d3ed79d77e507e8948d3e8958b424e168bbc3"
+    },
+    {
+      "bytes": 62860,
+      "path": "results/label_variance/solubility_aqsoldb__butina__lv.parquet",
+      "rows": 1870,
+      "sha256": "90d3fe3dfedabb8a0480fc1016e18652929bc17797a90e15b97f6d5abcf8b6a7"
+    },
+    {
+      "bytes": 61717,
+      "path": "results/label_variance/solubility_aqsoldb__random__lv.parquet",
+      "rows": 1870,
+      "sha256": "609d36ed34f0a804ef8987978f00f81c6530fe5bfdcd5ed5ed61a905a0b2b12e"
+    },
+    {
+      "bytes": 61023,
+      "path": "results/label_variance/solubility_aqsoldb__scaffold__lv.parquet",
+      "rows": 1869,
+      "sha256": "628fb4df6fe2af17f63faf9a58c1b24d887af60421b2f451f059502d183a5061"
+    },
+    {
+      "bytes": 55269,
+      "path": "results/label_variance/solubility_aqsoldb__umap__lv.parquet",
+      "rows": 1696,
+      "sha256": "cabacfff6dbbdf440225094baf239cf44e6fc2f5a5f2d3b78cbc4dd7fb53206c"
+    },
+    {
+      "bytes": 11590,
+      "path": "results/label_variance/vdss_lombardo__butina__lv.parquet",
+      "rows": 222,
+      "sha256": "9651b7d6cace863e9a05447033ce40b53a7ec750df09b5621ba5cfe24f037b25"
+    },
+    {
+      "bytes": 11532,
+      "path": "results/label_variance/vdss_lombardo__random__lv.parquet",
+      "rows": 222,
+      "sha256": "db4b628d70a543d2d8a67d015c8bce4b443fc8a65c0491f5f4717d8b1822407b"
+    },
+    {
+      "bytes": 11513,
+      "path": "results/label_variance/vdss_lombardo__scaffold__lv.parquet",
+      "rows": 222,
+      "sha256": "128606248e22621cae27d028467a1d45889cca4d320b6565c4e9eb5fbe658b5f"
+    },
+    {
+      "bytes": 11697,
+      "path": "results/label_variance/vdss_lombardo__umap__lv.parquet",
+      "rows": 228,
+      "sha256": "b41b2f3a8c4ddc30a4d6453da8d65f8a8a1503c67d977b9ddf4442490b036158"
+    },
+    {
+      "bytes": 50116027,
+      "path": "results/metrics/coverage_by_shift_decile.csv",
+      "rows": 649980,
+      "sha256": "0a0ada7f56c17f507a71d14a3377c48cd273c7ca684a17529b5d05448399c79c"
+    },
+    {
+      "bytes": 1391,
+      "path": "results/metrics/h1_coverage_decay.csv",
+      "rows": 8,
+      "sha256": "f562000292a60f3f3ad62708d03c77452fdfe9ed2c3cb93d22c22fb34a5d7e05"
+    },
+    {
+      "bytes": 1472,
+      "path": "results/metrics/h2_shift_predicts_miscoverage.csv",
+      "rows": 21,
+      "sha256": "8c4dd64144a4dd01bc960b105540bbee665f06f9a2e3e717494b37c3a6f550a0"
+    },
+    {
+      "bytes": 352636,
+      "path": "results/metrics/h2b_shift_vs_labelvar.csv",
+      "rows": 2790,
+      "sha256": "fc78c83f5ad51b82c8afc6392ec39bf9af751f2526f99ee732c7467295cc6f6a"
+    },
+    {
+      "bytes": 20560,
+      "path": "results/metrics/h3_repair.csv",
+      "rows": 90,
+      "sha256": "910a659dab5e5870be49d7c780887c95b906418627d11c1bb255368513649ea6"
+    },
+    {
+      "bytes": 1102,
+      "path": "results/metrics/h3_slopes.csv",
+      "rows": 5,
+      "sha256": "f5d67b4620aa5c7a0cbb93db35dda6e7b41620c5992d5d1122a8fab362b64142"
+    },
+    {
+      "bytes": 6750550,
+      "path": "results/metrics/p6_shift_vs_labelvar.parquet",
+      "rows": 2487150,
+      "sha256": "03a290bdd41a32f55dc0d099f64db7018fb0d56358076eecd79147e7eabe51ef"
+    },
+    {
+      "bytes": 301,
+      "path": "results/metrics/p6_weighted_summary.csv",
+      "rows": 5,
+      "sha256": "e6e2972c475fab6a1d82e02a3d981c902b4354813c3f8fa11a33d0e859e66ab5"
+    },
+    {
+      "bytes": 226976,
+      "path": "results/weighted/CHEMBL1865_IC50__butina__weighted.parquet",
+      "rows": 38430,
+      "sha256": "9b6057ef9ac75134768f7b91f0ba199df4943e21e8a86fac94ab2f2e55d027d6"
+    },
+    {
+      "bytes": 177103,
+      "path": "results/weighted/CHEMBL1865_IC50__random__weighted.parquet",
+      "rows": 38340,
+      "sha256": "f9fd588b74aecd36e7ff57508639fa101fd470ce014f3732f63558b5cd49705d"
+    },
+    {
+      "bytes": 177668,
+      "path": "results/weighted/CHEMBL1865_IC50__scaffold__weighted.parquet",
+      "rows": 38340,
+      "sha256": "f0ddba6b10d6480420ad3b6210b8ff342dc5ae45833c2f3ae1c895868ddb811e"
+    },
+    {
+      "bytes": 185136,
+      "path": "results/weighted/CHEMBL1865_IC50__temporal__weighted.parquet",
+      "rows": 24885,
+      "sha256": "788f63f13385ac3135f7de4dd9833571107ac765d132ef24b4458fc833018a54"
+    },
+    {
+      "bytes": 228619,
+      "path": "results/weighted/CHEMBL1865_IC50__umap__weighted.parquet",
+      "rows": 36450,
+      "sha256": "595a3abaa6720783908439a6c93414be5f9853a4f34d30d3b51e4b703c598317"
+    },
+    {
+      "bytes": 218817,
+      "path": "results/weighted/CHEMBL2039_IC50__butina__weighted.parquet",
+      "rows": 36135,
+      "sha256": "69c2ded19e2aac39d288ca996b9aa523056f2ad8f16569f1acd1c45528e898a9"
+    },
+    {
+      "bytes": 155484,
+      "path": "results/weighted/CHEMBL2039_IC50__random__weighted.parquet",
+      "rows": 36000,
+      "sha256": "5ae7d0689e168bc294ead75824c30fed3beef8bda174c59c02c729cb0fa09783"
+    },
+    {
+      "bytes": 161126,
+      "path": "results/weighted/CHEMBL2039_IC50__scaffold__weighted.parquet",
+      "rows": 36000,
+      "sha256": "fe4b95833c649e1785fd6f5dc33e13fc290a08cea4ea65448c982a97e13ca428"
+    },
+    {
+      "bytes": 247886,
+      "path": "results/weighted/CHEMBL2039_IC50__temporal__weighted.parquet",
+      "rows": 39555,
+      "sha256": "194da888d87ba76282554f20af6f9bcce8ac54c8f11a670cac939bd769d4167c"
+    },
+    {
+      "bytes": 247391,
+      "path": "results/weighted/CHEMBL2039_IC50__umap__weighted.parquet",
+      "rows": 34965,
+      "sha256": "6a010604b76e4631afb18845e5d35ef1c0bc61ffcf4fba52bdaf67b38cc78fbc"
+    },
+    {
+      "bytes": 466205,
+      "path": "results/weighted/CHEMBL203_IC50__butina__weighted.parquet",
+      "rows": 60705,
+      "sha256": "62dea500eebc02d6fe8fd27f4eb668ffa6ec5d128c0ecd1b191d72bbeaf6b63e"
+    },
+    {
+      "bytes": 467386,
+      "path": "results/weighted/CHEMBL203_IC50__random__weighted.parquet",
+      "rows": 60885,
+      "sha256": "19e528a9a3bf56ddbc0b990c50afd4d2bda27eb1f9a22fb271e40a66194a8bf1"
+    },
+    {
+      "bytes": 466923,
+      "path": "results/weighted/CHEMBL203_IC50__scaffold__weighted.parquet",
+      "rows": 60885,
+      "sha256": "25e8baf7cb9b3f04e8ef7ff687ac441c43a3217a865e894d6f39de28213af6a9"
+    },
+    {
+      "bytes": 474833,
+      "path": "results/weighted/CHEMBL203_IC50__temporal__weighted.parquet",
+      "rows": 57285,
+      "sha256": "ebdcf0c778b7aa51304de9d016f63f4b9fefec2a2ec03b6a927cb2b2f25027ef"
+    },
+    {
+      "bytes": 505119,
+      "path": "results/weighted/CHEMBL203_IC50__umap__weighted.parquet",
+      "rows": 63270,
+      "sha256": "0218d41037eaa8432889ceeaad315f8a9002445e106949c89c8e5b5e4c84f6a2"
+    },
+    {
+      "bytes": 460761,
+      "path": "results/weighted/CHEMBL205_Ki__butina__weighted.parquet",
+      "rows": 61065,
+      "sha256": "400f7ac86185d21734a089164815a7d5a6f819a76e59f71674c9ac26855a004d"
+    },
+    {
+      "bytes": 468266,
+      "path": "results/weighted/CHEMBL205_Ki__random__weighted.parquet",
+      "rows": 61065,
+      "sha256": "1da43bae92bc2f274dadcca7deb14ba0e93fbc270f47177655e9f9457b1dfc03"
+    },
+    {
+      "bytes": 467079,
+      "path": "results/weighted/CHEMBL205_Ki__scaffold__weighted.parquet",
+      "rows": 61110,
+      "sha256": "4ef7c9b12ffeb5baf342ded53e16eca81ff938a33903b3a45085f4929e8db760"
+    },
+    {
+      "bytes": 352516,
+      "path": "results/weighted/CHEMBL205_Ki__temporal__weighted.parquet",
+      "rows": 67680,
+      "sha256": "434761a987373fb23ece54180b504ea778582778aa48f25d882c50e8221e02a1"
+    },
+    {
+      "bytes": 501251,
+      "path": "results/weighted/CHEMBL205_Ki__umap__weighted.parquet",
+      "rows": 62415,
+      "sha256": "81c22db38d5f6942cc54f4a933f0b41f7f71a5be0113e807c5acbd57bfda0498"
+    },
+    {
+      "bytes": 226932,
+      "path": "results/weighted/CHEMBL214_Ki__butina__weighted.parquet",
+      "rows": 39150,
+      "sha256": "1374a9d805b2d00dde4a9ac03e0f658ff182602033aaa6ca2166ee85b855e2a1"
+    },
+    {
+      "bytes": 225882,
+      "path": "results/weighted/CHEMBL214_Ki__random__weighted.parquet",
+      "rows": 39375,
+      "sha256": "3450fa3fb4b4d1c46746ba5781874854102cb5e33d40220c2a2d8b96447c0f5a"
+    },
+    {
+      "bytes": 212771,
+      "path": "results/weighted/CHEMBL214_Ki__scaffold__weighted.parquet",
+      "rows": 39330,
+      "sha256": "c87644e91c44e8c45d38e1e4df082d213d57910295554f305731e1b45a72b34e"
+    },
+    {
+      "bytes": 252038,
+      "path": "results/weighted/CHEMBL214_Ki__temporal__weighted.parquet",
+      "rows": 40455,
+      "sha256": "30ca0fdca029970cc935ca50d291fab4b31299fc50785eea2409591ffc9b1253"
+    },
+    {
+      "bytes": 184388,
+      "path": "results/weighted/CHEMBL214_Ki__umap__weighted.parquet",
+      "rows": 36000,
+      "sha256": "b3c79b4b6d4f1d9467b36d99df1def9670254adb1e0d56eb0097b5e6b6250bd9"
+    },
+    {
+      "bytes": 366070,
+      "path": "results/weighted/CHEMBL217_Ki__butina__weighted.parquet",
+      "rows": 60390,
+      "sha256": "5f2b5106fd85b25c0001fb74b2fd847bd2303d406fa424053854491cf10e9654"
+    },
+    {
+      "bytes": 473175,
+      "path": "results/weighted/CHEMBL217_Ki__random__weighted.parquet",
+      "rows": 60570,
+      "sha256": "e5771cd923ed618c52ccb7edcddf187cf6339c85cfc4df57bc690ef07acb9988"
+    },
+    {
+      "bytes": 459802,
+      "path": "results/weighted/CHEMBL217_Ki__scaffold__weighted.parquet",
+      "rows": 60570,
+      "sha256": "96189e8cd17d8e1aad91c9e5914b3e37292f4df88b645f1e6985ba450c3b21e7"
+    },
+    {
+      "bytes": 484469,
+      "path": "results/weighted/CHEMBL217_Ki__temporal__weighted.parquet",
+      "rows": 64125,
+      "sha256": "76fdaf28e40e4b1cdd45b690ac74bdd3cae4fc0ed8a2372383f5c0e97f40696a"
+    },
+    {
+      "bytes": 474358,
+      "path": "results/weighted/CHEMBL217_Ki__umap__weighted.parquet",
+      "rows": 58905,
+      "sha256": "6b9282dacb397b34acfbcdde5326effa3f1c288fafa43ce03da2678d1763ae2d"
+    },
+    {
+      "bytes": 283702,
+      "path": "results/weighted/CHEMBL220_IC50__butina__weighted.parquet",
+      "rows": 46350,
+      "sha256": "2a35886660aee4a4fd3e7391d2c2a1ef3e17fe836c0c46acb43a1f1b70e427b0"
+    },
+    {
+      "bytes": 323257,
+      "path": "results/weighted/CHEMBL220_IC50__random__weighted.parquet",
+      "rows": 46215,
+      "sha256": "0e151b478f0a0d55d61832010703712c1841e0cbc6342b11d91b17fddc67e8d5"
+    },
+    {
+      "bytes": 317059,
+      "path": "results/weighted/CHEMBL220_IC50__scaffold__weighted.parquet",
+      "rows": 46215,
+      "sha256": "ddb3f367e3e5ee663f3eaa49112ed621566269ffe9697cdf650a33242c41394c"
+    },
+    {
+      "bytes": 318421,
+      "path": "results/weighted/CHEMBL220_IC50__temporal__weighted.parquet",
+      "rows": 48330,
+      "sha256": "76f7c168b4bafbc9b132eed3faf35cb08c888e0e1aac23c9ca17f5918be80de0"
+    },
+    {
+      "bytes": 351873,
+      "path": "results/weighted/CHEMBL220_IC50__umap__weighted.parquet",
+      "rows": 43065,
+      "sha256": "5cec3bf895a875bad07467c0e21c4f5f8f41aea7141d3161967d79dcfb7d2273"
+    },
+    {
+      "bytes": 240556,
+      "path": "results/weighted/CHEMBL224_Ki__butina__weighted.parquet",
+      "rows": 34065,
+      "sha256": "60b09c1ca748e061a8ac57c2789ef1f175dbdbd9e0442be5c94e0e409b995142"
+    },
+    {
+      "bytes": 199817,
+      "path": "results/weighted/CHEMBL224_Ki__random__weighted.parquet",
+      "rows": 33975,
+      "sha256": "21aec97de7c4f847cee09aaf935470e7ae8a15104213082bb090be8ace98a8b7"
+    },
+    {
+      "bytes": 192223,
+      "path": "results/weighted/CHEMBL224_Ki__scaffold__weighted.parquet",
+      "rows": 33975,
+      "sha256": "547b29b3d57656be018497e2d8b85552c54b2f1d16a3ff04e633ec0399e2c1ba"
+    },
+    {
+      "bytes": 229748,
+      "path": "results/weighted/CHEMBL224_Ki__temporal__weighted.parquet",
+      "rows": 35910,
+      "sha256": "6e8ef9a31b2c3b7772103ab8131d61d1bd9d50d8ff23535fff462ec9c283e334"
+    },
+    {
+      "bytes": 153448,
+      "path": "results/weighted/CHEMBL224_Ki__umap__weighted.parquet",
+      "rows": 32040,
+      "sha256": "06d149a56100ab94c174630317ab41f0031a134061431ce05a34b93dcd836903"
+    },
+    {
+      "bytes": 163395,
+      "path": "results/weighted/CHEMBL226_Ki__butina__weighted.parquet",
+      "rows": 37080,
+      "sha256": "21a80b4a012d4f347a2ba97137410fe63f1c895eea4e2159fef33a5559260542"
+    },
+    {
+      "bytes": 160597,
+      "path": "results/weighted/CHEMBL226_Ki__random__weighted.parquet",
+      "rows": 37080,
+      "sha256": "82ec7fca2576883138ffd4accf571a001e201ea11c386fbb30df11a2b4d65431"
+    },
+    {
+      "bytes": 158900,
+      "path": "results/weighted/CHEMBL226_Ki__scaffold__weighted.parquet",
+      "rows": 37080,
+      "sha256": "16df2daedd893d05ffce49160904b2a812cdc25185ac709d8544a008fc0468b4"
+    },
+    {
+      "bytes": 246276,
+      "path": "results/weighted/CHEMBL226_Ki__temporal__weighted.parquet",
+      "rows": 39285,
+      "sha256": "6c32f633854a315e85fb56690d7df1fb0206c36c93a46b850289c081321c0799"
+    },
+    {
+      "bytes": 242258,
+      "path": "results/weighted/CHEMBL226_Ki__umap__weighted.parquet",
+      "rows": 34785,
+      "sha256": "39d659a6801dd74fe3f070612dc09d5f392485a76425b828c2c7cc664af884b8"
+    },
+    {
+      "bytes": 191858,
+      "path": "results/weighted/CHEMBL230_IC50__butina__weighted.parquet",
+      "rows": 34650,
+      "sha256": "53b17475f6d9c55dd88442ad7b628ddad04a5b73e15d08f0efe691d0e39f6f64"
+    },
+    {
+      "bytes": 201161,
+      "path": "results/weighted/CHEMBL230_IC50__random__weighted.parquet",
+      "rows": 34470,
+      "sha256": "1d7108de2d4656ae1fbed0639177a6de16b6fabbb7936acdd12a8199511fa104"
+    },
+    {
+      "bytes": 200341,
+      "path": "results/weighted/CHEMBL230_IC50__scaffold__weighted.parquet",
+      "rows": 34515,
+      "sha256": "b4b5891e7dc02524d709e3848aa8d2b37312026954d25f26f8c8d706d4b85ed3"
+    },
+    {
+      "bytes": 248690,
+      "path": "results/weighted/CHEMBL230_IC50__temporal__weighted.parquet",
+      "rows": 36945,
+      "sha256": "c6c16416ef73cc1445c9ee7e3b03974b6f13aa406d8af65aab2e6a15f66c513d"
+    },
+    {
+      "bytes": 263575,
+      "path": "results/weighted/CHEMBL230_IC50__umap__weighted.parquet",
+      "rows": 32355,
+      "sha256": "3fca65f64dcd8e5d620a7c5c397a41a135a938fd8c227392d4f291cb34922945"
+    },
+    {
+      "bytes": 187442,
+      "path": "results/weighted/CHEMBL233_Ki__butina__weighted.parquet",
+      "rows": 37980,
+      "sha256": "990af91185a1365021099f2813e24af593f3822bfaa4cc1f254cf18e5ba0e055"
+    },
+    {
+      "bytes": 241532,
+      "path": "results/weighted/CHEMBL233_Ki__random__weighted.parquet",
+      "rows": 37935,
+      "sha256": "e8c1043ac6f9e7caba8fad1bbc2a95b3ccc1ced8a27cb7ee559f4dc12f62c9b9"
+    },
+    {
+      "bytes": 235892,
+      "path": "results/weighted/CHEMBL233_Ki__scaffold__weighted.parquet",
+      "rows": 37935,
+      "sha256": "16d39e5666c8039641b43e7be6ca50bc3a770c3dbf3de76ddd5b3e5d625f40c6"
+    },
+    {
+      "bytes": 194570,
+      "path": "results/weighted/CHEMBL233_Ki__temporal__weighted.parquet",
+      "rows": 32850,
+      "sha256": "e015412eb06ba3d925f589771ba879b806f0028c1f855ea9a89f7186874e6697"
+    },
+    {
+      "bytes": 242623,
+      "path": "results/weighted/CHEMBL233_Ki__umap__weighted.parquet",
+      "rows": 38610,
+      "sha256": "e53e5ef0c27c7eca3e1ae1c6f7d692ea435fd26e17410b468b5452be6b9016da"
+    },
+    {
+      "bytes": 251976,
+      "path": "results/weighted/CHEMBL234_Ki__butina__weighted.parquet",
+      "rows": 41535,
+      "sha256": "5e153adf596ad99e9f44262da5ae5acd9d70c97ec539095aaa9ee4c7d20e7257"
+    },
+    {
+      "bytes": 178924,
+      "path": "results/weighted/CHEMBL234_Ki__random__weighted.parquet",
+      "rows": 41400,
+      "sha256": "c5851a8b1464c52abdcf94d28f488a4eb9703b8ddce00b78f30f3fc5ddc4f30c"
+    },
+    {
+      "bytes": 177114,
+      "path": "results/weighted/CHEMBL234_Ki__scaffold__weighted.parquet",
+      "rows": 41400,
+      "sha256": "2a1fd8367ddfed349f3a1d45593217d8fb1cb96ef98dd4a777fb9e45f88faaaa"
+    },
+    {
+      "bytes": 199680,
+      "path": "results/weighted/CHEMBL234_Ki__temporal__weighted.parquet",
+      "rows": 42300,
+      "sha256": "899adc5c0885c97f12b3b4f81f3df2aac55a3bbeaf7777618168593a095f9bee"
+    },
+    {
+      "bytes": 223784,
+      "path": "results/weighted/CHEMBL234_Ki__umap__weighted.parquet",
+      "rows": 41940,
+      "sha256": "829c9df4eb84b37d27a5fae39ea8fc1edcbd7634a1bb09c99bc45796ca5bb5cb"
+    },
+    {
+      "bytes": 196312,
+      "path": "results/weighted/CHEMBL237_Ki__butina__weighted.parquet",
+      "rows": 31590,
+      "sha256": "9b0871e7615a86f3a3cfc2eafbe324257dd4982fe93cb0be51316dc7ae7cfef0"
+    },
+    {
+      "bytes": 150874,
+      "path": "results/weighted/CHEMBL237_Ki__random__weighted.parquet",
+      "rows": 31860,
+      "sha256": "5286aacb8686b3e0a5ab65ab9065533f39b9c8a25c860b0bfbf17e19d937dd8d"
+    },
+    {
+      "bytes": 153124,
+      "path": "results/weighted/CHEMBL237_Ki__scaffold__weighted.parquet",
+      "rows": 31860,
+      "sha256": "f41f968a90731a8471d1aa8188016385ba87b55662118b608130a95d8cc18f82"
+    },
+    {
+      "bytes": 247214,
+      "path": "results/weighted/CHEMBL237_Ki__temporal__weighted.parquet",
+      "rows": 35910,
+      "sha256": "66bc038acb6a84ddac22f0b7bccd819c2e15f07bcd4d2685e859874975c60a58"
+    },
+    {
+      "bytes": 182840,
+      "path": "results/weighted/CHEMBL237_Ki__umap__weighted.parquet",
+      "rows": 30060,
+      "sha256": "3f0acefa6f86be98d4b7455b1d365d35525ec5b7e7645a7aecaa3ce77692a383"
+    },
+    {
+      "bytes": 498364,
+      "path": "results/weighted/CHEMBL240_IC50__butina__weighted.parquet",
+      "rows": 65295,
+      "sha256": "5d5f075f1c9c98cc564b323577a404ac7d2ccf74d54a031964db0c0dcf6472e3"
+    },
+    {
+      "bytes": 352208,
+      "path": "results/weighted/CHEMBL240_IC50__random__weighted.parquet",
+      "rows": 65340,
+      "sha256": "295414735b8f3d0aaf0cbc7560d19c5a1ae5cff79a2b29b11bfe4a92e1ce1c37"
+    },
+    {
+      "bytes": 385213,
+      "path": "results/weighted/CHEMBL240_IC50__scaffold__weighted.parquet",
+      "rows": 65340,
+      "sha256": "16238e470740642d2ebc41c19f010c3d8f30b840576f49a753da2b2bb174de4e"
+    },
+    {
+      "bytes": 520059,
+      "path": "results/weighted/CHEMBL240_IC50__temporal__weighted.parquet",
+      "rows": 65655,
+      "sha256": "74b864995ecf46227fe248ba02caf263fa2905049ed7bf8e027aefc39f8cdd1a"
+    },
+    {
+      "bytes": 276066,
+      "path": "results/weighted/CHEMBL240_IC50__umap__weighted.parquet",
+      "rows": 60120,
+      "sha256": "6c396c36210a519c5b4fcfff5f653576c5f36def13162fd38e6cf37fa391da74"
+    },
+    {
+      "bytes": 189200,
+      "path": "results/weighted/CHEMBL244_Ki__butina__weighted.parquet",
+      "rows": 32535,
+      "sha256": "c718cafbb46c7951eada3773953352e9c05eec74ad65f119beed863a73ac960a"
+    },
+    {
+      "bytes": 185160,
+      "path": "results/weighted/CHEMBL244_Ki__random__weighted.parquet",
+      "rows": 32175,
+      "sha256": "51a1059a59a0341e03c62cc0a68d5d450e2f7ae16b8a1827d3d3d2092cd0c63d"
+    },
+    {
+      "bytes": 192597,
+      "path": "results/weighted/CHEMBL244_Ki__scaffold__weighted.parquet",
+      "rows": 32175,
+      "sha256": "0a60f3cf231469b3fc574423360f5c8ca658ec64aace7d2316f256c38a7b4a22"
+    },
+    {
+      "bytes": 251215,
+      "path": "results/weighted/CHEMBL244_Ki__temporal__weighted.parquet",
+      "rows": 35865,
+      "sha256": "b8ce24230e80b4aa6b446d286af3484a2ab0951dce544c1c175a15de5c1665d9"
+    },
+    {
+      "bytes": 168774,
+      "path": "results/weighted/CHEMBL244_Ki__umap__weighted.parquet",
+      "rows": 31320,
+      "sha256": "274ccd8a4a912751aec849c901086f3174b3897c1a6fe4d737ffdc8a8814ef95"
+    },
+    {
+      "bytes": 243146,
+      "path": "results/weighted/CHEMBL251_Ki__butina__weighted.parquet",
+      "rows": 40185,
+      "sha256": "ee0a9d35752c4fa91dfde19bac4bb468a3a5a5fc3d2256fa2c89799e252b4465"
+    },
+    {
+      "bytes": 252022,
+      "path": "results/weighted/CHEMBL251_Ki__random__weighted.parquet",
+      "rows": 40455,
+      "sha256": "b2f7a0b7098fd086cc9fe4c696a64fb0a747e8a47c54bdec584a9caf905e4358"
+    },
+    {
+      "bytes": 250288,
+      "path": "results/weighted/CHEMBL251_Ki__scaffold__weighted.parquet",
+      "rows": 40455,
+      "sha256": "d1343bdd0e59762e6d6636d100dbf12efaab85e1490bd3f66869643973d86ccc"
+    },
+    {
+      "bytes": 261794,
+      "path": "results/weighted/CHEMBL251_Ki__temporal__weighted.parquet",
+      "rows": 41175,
+      "sha256": "7ef4965d079d258f6dc452fa8c23f44ea04f1576f19909321cc6ace849e7fbbc"
+    },
+    {
+      "bytes": 200123,
+      "path": "results/weighted/CHEMBL251_Ki__umap__weighted.parquet",
+      "rows": 42480,
+      "sha256": "cdf46604d5c58267e7f4aa28fbdfe862dc20dc87629983d70e3dc8f3af96cbe2"
+    },
+    {
+      "bytes": 219466,
+      "path": "results/weighted/CHEMBL253_Ki__butina__weighted.parquet",
+      "rows": 34605,
+      "sha256": "10687f67ebf3551b900b072f37b0ccd2f3cab6abee8f089fa37a7c9233bf80e9"
+    },
+    {
+      "bytes": 168707,
+      "path": "results/weighted/CHEMBL253_Ki__random__weighted.parquet",
+      "rows": 34560,
+      "sha256": "4b0294b295ede3d81dcbdbed50780e007f7c54669fd22220cd9023c363177f28"
+    },
+    {
+      "bytes": 169190,
+      "path": "results/weighted/CHEMBL253_Ki__scaffold__weighted.parquet",
+      "rows": 34560,
+      "sha256": "469fc2872bc1249af5c7485759d1ca8c146da15c847d9877c36f0097074bba29"
+    },
+    {
+      "bytes": 253189,
+      "path": "results/weighted/CHEMBL253_Ki__temporal__weighted.parquet",
+      "rows": 37305,
+      "sha256": "b8604160d729361541fea8eac65d2eed5f17e023ae51382014a88389698ae001"
+    },
+    {
+      "bytes": 237899,
+      "path": "results/weighted/CHEMBL253_Ki__umap__weighted.parquet",
+      "rows": 33075,
+      "sha256": "babe00953c994f5539e323ba0c2e3eed28067e4a82801c6e5d7d7c27e7b27520"
+    },
+    {
+      "bytes": 232525,
+      "path": "results/weighted/CHEMBL260_IC50__butina__weighted.parquet",
+      "rows": 35235,
+      "sha256": "dfcf842a892309f75f8b9ec5c0a2a06b5b6e4ca9b4ce541d0c2c84aa052f0c30"
+    },
+    {
+      "bytes": 171060,
+      "path": "results/weighted/CHEMBL260_IC50__random__weighted.parquet",
+      "rows": 35460,
+      "sha256": "25f17f238795953e82e5e468c4db3680c2179fd1e82a55aac2fba94a1dde385d"
+    },
+    {
+      "bytes": 165163,
+      "path": "results/weighted/CHEMBL260_IC50__scaffold__weighted.parquet",
+      "rows": 35460,
+      "sha256": "c0c8cfacb16a7147f029b435d900f00ec946e44bb16bc71593c02f5eb379b801"
+    },
+    {
+      "bytes": 227728,
+      "path": "results/weighted/CHEMBL260_IC50__temporal__weighted.parquet",
+      "rows": 37170,
+      "sha256": "6503e10835dab4e48fd122b5ae19e1117a2a3cade9978e5c899ea23ac955df37"
+    },
+    {
+      "bytes": 231673,
+      "path": "results/weighted/CHEMBL260_IC50__umap__weighted.parquet",
+      "rows": 33975,
+      "sha256": "f8a1370cb3ec1145f158e434fba59444686a2e1903940b9ceefee2c2883f0eb4"
+    },
+    {
+      "bytes": 318841,
+      "path": "results/weighted/CHEMBL261_Ki__butina__weighted.parquet",
+      "rows": 56700,
+      "sha256": "20ada5c294a202275385401d5d8930dc26ceee59c5af76b36e773ed8628b2d9d"
+    },
+    {
+      "bytes": 384185,
+      "path": "results/weighted/CHEMBL261_Ki__random__weighted.parquet",
+      "rows": 56790,
+      "sha256": "dc8196b7736c0b6a6d0a9985c22169b63decc0b4f77c0189d1a9b3b163c0442b"
+    },
+    {
+      "bytes": 378329,
+      "path": "results/weighted/CHEMBL261_Ki__scaffold__weighted.parquet",
+      "rows": 56790,
+      "sha256": "f1eb9ccd9362c52af1be629ffd0ea54d04061346da6cc8731cfbdaebff187610"
+    },
+    {
+      "bytes": 384544,
+      "path": "results/weighted/CHEMBL261_Ki__temporal__weighted.parquet",
+      "rows": 58410,
+      "sha256": "19662e41ecfbb59d3617eba1100050f74e4b9e6317cb9edeff9fcaf3720c5bef"
+    },
+    {
+      "bytes": 433012,
+      "path": "results/weighted/CHEMBL261_Ki__umap__weighted.parquet",
+      "rows": 52065,
+      "sha256": "b99d34c2831413f6639cdeaf121ca4af22a5c7214228adac64a8b647b372372a"
+    },
+    {
+      "bytes": 410341,
+      "path": "results/weighted/CHEMBL279_IC50__butina__weighted.parquet",
+      "rows": 69660,
+      "sha256": "dfc7e67897833b7a201894a49df3df51f7ab8197007b2ff55021a0ef5bac0fcf"
+    },
+    {
+      "bytes": 529058,
+      "path": "results/weighted/CHEMBL279_IC50__random__weighted.parquet",
+      "rows": 69795,
+      "sha256": "f7e8d4860a4045d34ed951ae81fc4dc304c4cd0e3f6c9f7739dca5c535b55395"
+    },
+    {
+      "bytes": 531989,
+      "path": "results/weighted/CHEMBL279_IC50__scaffold__weighted.parquet",
+      "rows": 69795,
+      "sha256": "cd5fb73e58fa37da186e509d1d7ad91c745d39b9c3696f8623b45e7f86b62227"
+    },
+    {
+      "bytes": 429842,
+      "path": "results/weighted/CHEMBL279_IC50__temporal__weighted.parquet",
+      "rows": 55665,
+      "sha256": "099546d601c90e4e99c56844d432ff79b031b228180d3fc002feefeb36dcd275"
+    },
+    {
+      "bytes": 542295,
+      "path": "results/weighted/CHEMBL279_IC50__umap__weighted.parquet",
+      "rows": 66915,
+      "sha256": "16aa883de0124293aa40a35f858a7d104be0da18aefd562bd46c62a7735b43e1"
+    },
+    {
+      "bytes": 205371,
+      "path": "results/weighted/CHEMBL2835_IC50__butina__weighted.parquet",
+      "rows": 35055,
+      "sha256": "5f603c50cafe11b8ebf513e17385a980f5753df633d117dc20e1d0388a457b78"
+    },
+    {
+      "bytes": 152237,
+      "path": "results/weighted/CHEMBL2835_IC50__random__weighted.parquet",
+      "rows": 34920,
+      "sha256": "910e2ea54d7ec9c64324aaa87041726f2dea16752b5060a8f16e90238c77b4a4"
+    },
+    {
+      "bytes": 202389,
+      "path": "results/weighted/CHEMBL2835_IC50__scaffold__weighted.parquet",
+      "rows": 34965,
+      "sha256": "cfe9fcc38db6c48a77eb941e257dcc20e667896eb197582af5cf61055b5973e9"
+    },
+    {
+      "bytes": 265806,
+      "path": "results/weighted/CHEMBL2835_IC50__temporal__weighted.parquet",
+      "rows": 36765,
+      "sha256": "808f30fc55183ef7f3f8db3407274992e6c2daa46425b9faa0cd3aebaaf043a2"
+    },
+    {
+      "bytes": 219821,
+      "path": "results/weighted/CHEMBL2835_IC50__umap__weighted.parquet",
+      "rows": 36450,
+      "sha256": "2208117c1993bd93fb75655ed6ee2a70d3bb7b7fbe85bbb82f6be6d6423e2cf5"
+    },
+    {
+      "bytes": 203030,
+      "path": "results/weighted/CHEMBL2842_IC50__butina__weighted.parquet",
+      "rows": 36090,
+      "sha256": "acd9adf54c4b4f939a479dec497664477d3ff968d74a0d6d191ee722ab3b75dc"
+    },
+    {
+      "bytes": 157912,
+      "path": "results/weighted/CHEMBL2842_IC50__random__weighted.parquet",
+      "rows": 35640,
+      "sha256": "bb901a2543bc02ca4c45586c343d6ac809870c395f748d6ade7c8e2c9f447cf7"
+    },
+    {
+      "bytes": 162512,
+      "path": "results/weighted/CHEMBL2842_IC50__scaffold__weighted.parquet",
+      "rows": 35640,
+      "sha256": "496689a214bf96725cee07326fe4afd8f6d7adec6cd2b11386009ffa18f864f1"
+    },
+    {
+      "bytes": 291572,
+      "path": "results/weighted/CHEMBL2842_IC50__temporal__weighted.parquet",
+      "rows": 39825,
+      "sha256": "200d87672497d64c5290849fb562626bf98075d489a244540cebc08036caa855"
+    },
+    {
+      "bytes": 251210,
+      "path": "results/weighted/CHEMBL2842_IC50__umap__weighted.parquet",
+      "rows": 34695,
+      "sha256": "dbfa6ce8b428d836fd49e9c98e3e1c0c20f6dffb3ec1acbf0431464974a97568"
+    },
+    {
+      "bytes": 193982,
+      "path": "results/weighted/CHEMBL284_IC50__butina__weighted.parquet",
+      "rows": 32490,
+      "sha256": "692f27c6fa8a2e8252752a41d563d94f0ab4e59fae742a18c668149902774ae6"
+    },
+    {
+      "bytes": 185136,
+      "path": "results/weighted/CHEMBL284_IC50__random__weighted.parquet",
+      "rows": 32850,
+      "sha256": "cb621fbe5feb7868b46f975afdfd52bfa5f998eababef7146ea8ac93b56bbdd9"
+    },
+    {
+      "bytes": 192383,
+      "path": "results/weighted/CHEMBL284_IC50__scaffold__weighted.parquet",
+      "rows": 32805,
+      "sha256": "f3a0191e05aa3810d6352e0b205be274f0b00c1e65ca67072285e49d49875912"
+    },
+    {
+      "bytes": 171635,
+      "path": "results/weighted/CHEMBL284_IC50__temporal__weighted.parquet",
+      "rows": 30870,
+      "sha256": "c9fcec557e4d6e2ab52b3cab3d2ed210f545b91424e1025585213698eb657f86"
+    },
+    {
+      "bytes": 202796,
+      "path": "results/weighted/CHEMBL284_IC50__umap__weighted.parquet",
+      "rows": 30465,
+      "sha256": "6bbf8696927970c551098a91c7a154be1df7bbf23e9780008cfba79be5e8fc3e"
+    },
+    {
+      "bytes": 260090,
+      "path": "results/weighted/CHEMBL2971_IC50__butina__weighted.parquet",
+      "rows": 44910,
+      "sha256": "612e010b83e520bc2137f7d74e4e3c9e9ca030d766340a3b497679458277bded"
+    },
+    {
+      "bytes": 217411,
+      "path": "results/weighted/CHEMBL2971_IC50__random__weighted.parquet",
+      "rows": 44640,
+      "sha256": "68d05f486b3d194d98b4654532ec82ce15944697a9689f9c86db96c820be3178"
+    },
+    {
+      "bytes": 205846,
+      "path": "results/weighted/CHEMBL2971_IC50__scaffold__weighted.parquet",
+      "rows": 44640,
+      "sha256": "410a4e468bc10f36f1c3c74b7a0b856dd54b2b9110ad709f3494b5c42ef0ad38"
+    },
+    {
+      "bytes": 299262,
+      "path": "results/weighted/CHEMBL2971_IC50__temporal__weighted.parquet",
+      "rows": 42255,
+      "sha256": "fcb5e2849c227eb53d6ce3947c73ae1ea4af075d3a3a08e938c2d45fb3eca13c"
+    },
+    {
+      "bytes": 354962,
+      "path": "results/weighted/CHEMBL2971_IC50__umap__weighted.parquet",
+      "rows": 45675,
+      "sha256": "af2a65a64d89698ec09f40a3c2b0af8283931baf02399b39d9a04478f8f56cf3"
+    },
+    {
+      "bytes": 415922,
+      "path": "results/weighted/CHEMBL325_IC50__butina__weighted.parquet",
+      "rows": 54585,
+      "sha256": "61ced19a969accf8003458058dd9dd8ed8bb344335dd665b34dffaf1eaf60327"
+    },
+    {
+      "bytes": 366866,
+      "path": "results/weighted/CHEMBL325_IC50__random__weighted.parquet",
+      "rows": 54810,
+      "sha256": "90677f65e9372cb005a7694b13d3de496fa34d29119173acb5dddf4bc8120781"
+    },
+    {
+      "bytes": 389910,
+      "path": "results/weighted/CHEMBL325_IC50__scaffold__weighted.parquet",
+      "rows": 54810,
+      "sha256": "82fac5169a8ffe3380e18452b25b29a7f93ce497a6d71db2a947ad7d13b1bb40"
+    },
+    {
+      "bytes": 511053,
+      "path": "results/weighted/CHEMBL325_IC50__temporal__weighted.parquet",
+      "rows": 64125,
+      "sha256": "97d9bf6ce112caaa559b7b3cc50854c2d605ad9ed6887768a1e43e93dfe29a4b"
+    },
+    {
+      "bytes": 311666,
+      "path": "results/weighted/CHEMBL325_IC50__umap__weighted.parquet",
+      "rows": 50940,
+      "sha256": "fe73b8cff1fd56a4e643efdc9d1a5d5fe2f0f67554f12bc78a8b8657013c2fe2"
+    },
+    {
+      "bytes": 275848,
+      "path": "results/weighted/CHEMBL4005_IC50__butina__weighted.parquet",
+      "rows": 45405,
+      "sha256": "ef1710fc6534ded6d1132aa2e24fbdf84c185144f7751c9465a829d243f4027b"
+    },
+    {
+      "bytes": 240391,
+      "path": "results/weighted/CHEMBL4005_IC50__random__weighted.parquet",
+      "rows": 45450,
+      "sha256": "f1efd414f9e10572c9c1c113a3a2538054474cb30968011dd238b6666b40630e"
+    },
+    {
+      "bytes": 262913,
+      "path": "results/weighted/CHEMBL4005_IC50__scaffold__weighted.parquet",
+      "rows": 45450,
+      "sha256": "e78f9a9a0da4162cb416057668ab0b8de30c72a19fba1380f937d2056954bd74"
+    },
+    {
+      "bytes": 227972,
+      "path": "results/weighted/CHEMBL4005_IC50__temporal__weighted.parquet",
+      "rows": 42840,
+      "sha256": "2899b087fcecbe43ac96e82b623c8b3d454f9debf731bc159f45e48bc6581bf2"
+    },
+    {
+      "bytes": 257241,
+      "path": "results/weighted/CHEMBL4005_IC50__umap__weighted.parquet",
+      "rows": 47880,
+      "sha256": "f817273082f7818697a8816cf19e3c8879d969b4605c3d3f9f1ff4aa6fd9b7fa"
+    },
+    {
+      "bytes": 395171,
+      "path": "results/weighted/CHEMBL4296_IC50__butina__weighted.parquet",
+      "rows": 50355,
+      "sha256": "9a16951f55957a58a0fa77da94e4fba462d50caa25eca4870378941bc15bf43e"
+    },
+    {
+      "bytes": 366401,
+      "path": "results/weighted/CHEMBL4296_IC50__random__weighted.parquet",
+      "rows": 49995,
+      "sha256": "cf2d248dd144ad1b675939e683a177dff85189ccad24b4bbcab27ddb4061ed56"
+    },
+    {
+      "bytes": 366778,
+      "path": "results/weighted/CHEMBL4296_IC50__scaffold__weighted.parquet",
+      "rows": 49995,
+      "sha256": "14b08d3a9fc2f9cdfb71863f0148867a20e363ad11e75ee95a8a9ca6e9dfddef"
+    },
+    {
+      "bytes": 180243,
+      "path": "results/weighted/CHEMBL4296_IC50__temporal__weighted.parquet",
+      "rows": 26550,
+      "sha256": "f15aa725995472ae7e0f17d4df7e12eb51a97343138fcd8d9c8b2ed2691013f9"
+    },
+    {
+      "bytes": 227893,
+      "path": "results/weighted/CHEMBL4296_IC50__umap__weighted.parquet",
+      "rows": 44640,
+      "sha256": "ee942fc9a04514dd9740c0f26790bd3848044e9803607166917169dd1c2a5e64"
+    },
+    {
+      "bytes": 203694,
+      "path": "results/weighted/CHEMBL4409_IC50__butina__weighted.parquet",
+      "rows": 32310,
+      "sha256": "e57b42a8d9d663e3eb862629eb0d03e7e06eeb9f34a76a918e3d25b24c1a3ccd"
+    },
+    {
+      "bytes": 147395,
+      "path": "results/weighted/CHEMBL4409_IC50__random__weighted.parquet",
+      "rows": 32040,
+      "sha256": "d7616923d0f48c42659a68770c1088ac1c6a940a0c0d2245691a53dd74f6de10"
+    },
+    {
+      "bytes": 135908,
+      "path": "results/weighted/CHEMBL4409_IC50__scaffold__weighted.parquet",
+      "rows": 32040,
+      "sha256": "2e091caee9b3f3ce10ecdc7aabfc193b1fafd9ef58af880bcf55c1a65791a8dd"
+    },
+    {
+      "bytes": 221994,
+      "path": "results/weighted/CHEMBL4409_IC50__temporal__weighted.parquet",
+      "rows": 30465,
+      "sha256": "577a83ed1f4eac3cf460a94d8459d6e0d64b3cf704d878d83a0b1ce97954c1b6"
+    },
+    {
+      "bytes": 228461,
+      "path": "results/weighted/CHEMBL4409_IC50__umap__weighted.parquet",
+      "rows": 34875,
+      "sha256": "52ef074e3a6b523d223a79b15a6a9e3d14b4a03b8fcc4dfe76ff3b16d9fcdf61"
+    },
+    {
+      "bytes": 442410,
+      "path": "results/weighted/CHEMBL4822_IC50__butina__weighted.parquet",
+      "rows": 57735,
+      "sha256": "8277b0d5bf4118e11c3f1143eb717cefc246a834b710170d7adeba2d9f7f8484"
+    },
+    {
+      "bytes": 247424,
+      "path": "results/weighted/CHEMBL4822_IC50__random__weighted.parquet",
+      "rows": 57600,
+      "sha256": "94af6cde1cc347b690d4132cb9e6860b52f007d8d8e9cb6a65f4f1bc89cbd043"
+    },
+    {
+      "bytes": 243308,
+      "path": "results/weighted/CHEMBL4822_IC50__scaffold__weighted.parquet",
+      "rows": 57600,
+      "sha256": "711d2f0c9800e6a51f31b183a3e3ca9e39f77de867a36bdee82d594f9f6605f3"
+    },
+    {
+      "bytes": 500749,
+      "path": "results/weighted/CHEMBL4822_IC50__temporal__weighted.parquet",
+      "rows": 63225,
+      "sha256": "62fa9d560a00a933f7f5aa5e67ccd6602d0196e9af4c024797136e911e0878e5"
+    },
+    {
+      "bytes": 431207,
+      "path": "results/weighted/CHEMBL4822_IC50__umap__weighted.parquet",
+      "rows": 52695,
+      "sha256": "701f3842f3698afb2434b3ce0afcbac07a0d939a10b94a8e15a2cc81c3608c86"
+    },
+    {
+      "bytes": 194012,
+      "path": "results/weighted/CHEMBL5145_IC50__butina__weighted.parquet",
+      "rows": 33705,
+      "sha256": "0f838d3136bd1553b7a2348e8ceaceab0d06080de7607632d227347a99f9d63e"
+    },
+    {
+      "bytes": 176501,
+      "path": "results/weighted/CHEMBL5145_IC50__random__weighted.parquet",
+      "rows": 33390,
+      "sha256": "ea8e565c0f8ff7710158dee1fd1c9f288d3f9c63aaa4a26b39534247d4dcc03a"
+    },
+    {
+      "bytes": 188614,
+      "path": "results/weighted/CHEMBL5145_IC50__scaffold__weighted.parquet",
+      "rows": 33390,
+      "sha256": "c23f3771e4438ef088609a6817ff39cdd0756d4be319b8cc9e148155b7cc66cb"
+    },
+    {
+      "bytes": 124877,
+      "path": "results/weighted/CHEMBL5145_IC50__temporal__weighted.parquet",
+      "rows": 20520,
+      "sha256": "9d43eb43d4c7dfb746042e78592c6884270e8580d89cd37445a8397089453dcb"
+    },
+    {
+      "bytes": 203136,
+      "path": "results/weighted/CHEMBL5145_IC50__umap__weighted.parquet",
+      "rows": 34020,
+      "sha256": "349537c7588b0efb6503c2c9d8a5eb670bcddefdf8fde2f7ffeb446c0c62a4ae"
+    },
+    {
+      "bytes": 50804,
+      "path": "results/weighted/caco2_wang__butina__weighted.parquet",
+      "rows": 8055,
+      "sha256": "8278846ea8b3bb140c366bbebc21b6d8a18a0f361aee553110344abc88811f53"
+    },
+    {
+      "bytes": 46454,
+      "path": "results/weighted/caco2_wang__random__weighted.parquet",
+      "rows": 8055,
+      "sha256": "f64a4a897ce1b307706eac903db2285153b7fde12ccaadd5af860903d8b3cdd2"
+    },
+    {
+      "bytes": 45361,
+      "path": "results/weighted/caco2_wang__scaffold__weighted.parquet",
+      "rows": 8055,
+      "sha256": "e78724ffe3003a90086b6349c979b36d4adfce4e898338ed9140831e3d2fe28d"
+    },
+    {
+      "bytes": 47673,
+      "path": "results/weighted/caco2_wang__umap__weighted.parquet",
+      "rows": 7425,
+      "sha256": "635631cefa77855e8118bb1f86bfbde943da28fd37d08956251f94d206732b54"
+    },
+    {
+      "bytes": 38819,
+      "path": "results/weighted/clearance_hepatocyte_az__butina__weighted.parquet",
+      "rows": 7110,
+      "sha256": "e4580e64e1a553ff9710c622d35af73e0633860037738074c250e255688fa6d5"
+    },
+    {
+      "bytes": 37944,
+      "path": "results/weighted/clearance_hepatocyte_az__random__weighted.parquet",
+      "rows": 7110,
+      "sha256": "b535fa4e12cf3be6c83b8b989a6564552b43bdf1e852dfecc195113f924d6c2d"
+    },
+    {
+      "bytes": 41684,
+      "path": "results/weighted/clearance_hepatocyte_az__scaffold__weighted.parquet",
+      "rows": 6840,
+      "sha256": "ad53557247b3378dcb1ef1fdb213a80547900e46de8eb14ff61ef81555a91b40"
+    },
+    {
+      "bytes": 39649,
+      "path": "results/weighted/clearance_hepatocyte_az__umap__weighted.parquet",
+      "rows": 7200,
+      "sha256": "ce80c99a2a16caaa14d6296b7d77375108af28075068ca13f8f4454b0ba73280"
+    },
+    {
+      "bytes": 43888,
+      "path": "results/weighted/clearance_microsome_az__butina__weighted.parquet",
+      "rows": 6705,
+      "sha256": "4752adff516ae93715cd906324d33237cec71a7a3d55ecff86b9c7322fb78b60"
+    },
+    {
+      "bytes": 35014,
+      "path": "results/weighted/clearance_microsome_az__random__weighted.parquet",
+      "rows": 6750,
+      "sha256": "fdc33f15ca80745b0bdc02f5087c0f2e6f320cd0d7dee5292138be887d5a2896"
+    },
+    {
+      "bytes": 42898,
+      "path": "results/weighted/clearance_microsome_az__scaffold__weighted.parquet",
+      "rows": 7155,
+      "sha256": "f6ba54df447e17a49d553d20888f0762e8013a0042574354a0bf37b1878523e4"
+    },
+    {
+      "bytes": 41043,
+      "path": "results/weighted/clearance_microsome_az__umap__weighted.parquet",
+      "rows": 7245,
+      "sha256": "2fd40c55c19b341beaa289b0becb6b1f825e4b7aa848ac076afe9460bc0c8d4d"
+    },
+    {
+      "bytes": 36575,
+      "path": "results/weighted/half_life_obach__butina__weighted.parquet",
+      "rows": 5985,
+      "sha256": "7ce8ff152f35215563201e360bb403ba0afe3f501874bb16950f3ba60b54ad9f"
+    },
+    {
+      "bytes": 36931,
+      "path": "results/weighted/half_life_obach__random__weighted.parquet",
+      "rows": 5985,
+      "sha256": "6aa0904eba0af8a750a9f1d80a2f062cfd81e45d281ab517bdcbeacd787a6522"
+    },
+    {
+      "bytes": 39448,
+      "path": "results/weighted/half_life_obach__scaffold__weighted.parquet",
+      "rows": 5985,
+      "sha256": "505386fdb394579c270c164500cb697b3d84bce965599a2ff9d86b2f63b0e5a5"
+    },
+    {
+      "bytes": 41847,
+      "path": "results/weighted/half_life_obach__umap__weighted.parquet",
+      "rows": 5670,
+      "sha256": "c8bb3cc8a67edfa0ea4e3e3c72ddcba5d0076e4605385299e30a87e55e4552a9"
+    },
+    {
+      "bytes": 527018,
+      "path": "results/weighted/ld50_zhu__butina__weighted.parquet",
+      "rows": 66105,
+      "sha256": "7ac24b9fc1d1a117e8d7a94e09caad0cb3b18d776414de9ce2913433ff98689c"
+    },
+    {
+      "bytes": 368858,
+      "path": "results/weighted/ld50_zhu__random__weighted.parquet",
+      "rows": 66060,
+      "sha256": "3d67c1b4d6f5369180ce6eff584f07134189af773b74aae254e5a5001263d5dc"
+    },
+    {
+      "bytes": 372226,
+      "path": "results/weighted/ld50_zhu__scaffold__weighted.parquet",
+      "rows": 66060,
+      "sha256": "5f96696336f76c4a43082167c03e6d68fb247fc587cf62981d8260e9a62d6405"
+    },
+    {
+      "bytes": 332310,
+      "path": "results/weighted/ld50_zhu__umap__weighted.parquet",
+      "rows": 60840,
+      "sha256": "fbe522c8216e238c3dd6d4941dd1bbc95b50aca88e6d616cbcf96e7aa2c142c5"
+    },
+    {
+      "bytes": 164793,
+      "path": "results/weighted/lipophilicity_astrazeneca__butina__weighted.parquet",
+      "rows": 37800,
+      "sha256": "c385630a2d8be83c8704e13df11c6db71059676c8889b66a8c3fab9b1033b3ff"
+    },
+    {
+      "bytes": 166333,
+      "path": "results/weighted/lipophilicity_astrazeneca__random__weighted.parquet",
+      "rows": 37800,
+      "sha256": "02f377e99fb918da3072ef16fcf97d7c56b01ef39f764dcd3842ef2a144017d5"
+    },
+    {
+      "bytes": 177189,
+      "path": "results/weighted/lipophilicity_astrazeneca__scaffold__weighted.parquet",
+      "rows": 37800,
+      "sha256": "ff73a6f0a37ff99b69914a476583863e26010acf9fbb809f004668ebea3607fe"
+    },
+    {
+      "bytes": 220524,
+      "path": "results/weighted/lipophilicity_astrazeneca__umap__weighted.parquet",
+      "rows": 33885,
+      "sha256": "489f8a7df0c9472a032c4c7a4e0918a8b86c442194b1bee3da02809b41be62e6"
+    },
+    {
+      "bytes": 96427,
+      "path": "results/weighted/ppbr_az__butina__weighted.parquet",
+      "rows": 14535,
+      "sha256": "9225558b637dd46df095af04db80fb1cc2e0017bce5767f0a4c0e2e465ff1591"
+    },
+    {
+      "bytes": 91390,
+      "path": "results/weighted/ppbr_az__random__weighted.parquet",
+      "rows": 14535,
+      "sha256": "1f23daf3dbc34ba7d492fd2e7cfb7a8c8cd98b72eedc51663e991cca13f92b50"
+    },
+    {
+      "bytes": 96794,
+      "path": "results/weighted/ppbr_az__scaffold__weighted.parquet",
+      "rows": 14535,
+      "sha256": "ae3f89671eb5dee52e3b77926e0e04b8d05a8530569c5f0ff1aefa184a69f0d3"
+    },
+    {
+      "bytes": 68375,
+      "path": "results/weighted/ppbr_az__umap__weighted.parquet",
+      "rows": 13680,
+      "sha256": "c6974dafe145a29f2c5f90e97e1d4d3b27618e8f4e8bfeb63bee91bb464b4cdd"
+    },
+    {
+      "bytes": 697528,
+      "path": "results/weighted/solubility_aqsoldb__butina__weighted.parquet",
+      "rows": 84150,
+      "sha256": "a9eeacd21f9fe2293265702caf17be2416431a8f08ef35470843a82309e9ed96"
+    },
+    {
+      "bytes": 673801,
+      "path": "results/weighted/solubility_aqsoldb__random__weighted.parquet",
+      "rows": 84150,
+      "sha256": "1bbc577cbbdd6133913b6ccd38c1c5abc34a1ccc1242b3573d7e6b86d676974c"
+    },
+    {
+      "bytes": 669783,
+      "path": "results/weighted/solubility_aqsoldb__scaffold__weighted.parquet",
+      "rows": 84105,
+      "sha256": "5c6552b69039f8959235831959c0a182072b77322917acaa49838f8bd9d0b4ae"
+    },
+    {
+      "bytes": 424072,
+      "path": "results/weighted/solubility_aqsoldb__umap__weighted.parquet",
+      "rows": 76320,
+      "sha256": "6ee0efadd9dae75162e1356716ffda4b2180762b06e030d43606945fb8e3fac1"
+    },
+    {
+      "bytes": 51520,
+      "path": "results/weighted/vdss_lombardo__butina__weighted.parquet",
+      "rows": 9990,
+      "sha256": "88f16cc4c58a458a0bdb8e367fa9073d5022c16aa5ce7375382e77dc04face1d"
+    },
+    {
+      "bytes": 48775,
+      "path": "results/weighted/vdss_lombardo__random__weighted.parquet",
+      "rows": 9990,
+      "sha256": "18e0dfc4544dd97e8547bf57d031e441951b4d9024a1598714fdca8cf66a0db9"
+    },
+    {
+      "bytes": 53690,
+      "path": "results/weighted/vdss_lombardo__scaffold__weighted.parquet",
+      "rows": 9990,
+      "sha256": "cdd7f6a2205cf0c1e0199ed5885820ed1ef3e0fa92e8d2e33413f58232696681"
+    },
+    {
+      "bytes": 50630,
+      "path": "results/weighted/vdss_lombardo__umap__weighted.parquet",
+      "rows": 10260,
+      "sha256": "b5de74ca8796b93aae4dde9873a062f32f4918d60b82685d99651997be0607c3"
+    },
+    {
+      "bytes": 327,
+      "path": "src/conformal/__init__.py",
+      "rows": null,
+      "sha256": "d53100632b582d8ab4b7791b3f5f67c1942d27ee559bbefbd41142d6070e3803"
+    },
+    {
+      "bytes": 6846,
+      "path": "src/conformal/by_decile.py",
+      "rows": null,
+      "sha256": "0bb220da2040f31abcc84a610973b1749244cf8f73507a94abd3b5d561079ad9"
+    },
+    {
+      "bytes": 5807,
+      "path": "src/conformal/classification.py",
+      "rows": null,
+      "sha256": "5c058a57b58674d37eb5f780bd3ea4b4ffe5d49445d6624908c29d6c0e0bf52b"
+    },
+    {
+      "bytes": 3779,
+      "path": "src/conformal/core.py",
+      "rows": null,
+      "sha256": "4a6ccb7f7b34dd7cb3ee08d348c7c21e9cbaef1abbc74576e7cf680ed946abd3"
+    },
+    {
+      "bytes": 5904,
+      "path": "src/conformal/difficulty.py",
+      "rows": null,
+      "sha256": "7413ee7f824901e2b12a6e4e7305bf4abf259d8dfe9d2666a9b838ea774cd6b0"
+    },
+    {
+      "bytes": 6981,
+      "path": "src/conformal/h1.py",
+      "rows": null,
+      "sha256": "d4e6d0489992ba6f6157f02dd554e5f39c8841869c505e43567e19afd92a9899"
+    },
+    {
+      "bytes": 7294,
+      "path": "src/conformal/h2.py",
+      "rows": null,
+      "sha256": "a2cf7afb6578a9ca4dc2f1e6dc0893202b1ec9fe25753642a9d4ed84f3e96f6a"
+    },
+    {
+      "bytes": 6495,
+      "path": "src/conformal/h2b.py",
+      "rows": null,
+      "sha256": "c1e0297f0b336918e603dd4a5d4bd56aef97ff6cccb9e968acf73a5d5e063053"
+    },
+    {
+      "bytes": 5992,
+      "path": "src/conformal/h3.py",
+      "rows": null,
+      "sha256": "955f5c59be3880274e213f799b4bae9fdaafaf34c8e032610fb18e03186479f3"
+    },
+    {
+      "bytes": 3237,
+      "path": "src/conformal/h3_slopes.py",
+      "rows": null,
+      "sha256": "7532b3ed73048dfceec9009dcac1352bc0c8d696e762dd3b25b4ce2ff3907973"
+    },
+    {
+      "bytes": 4540,
+      "path": "src/conformal/label_variance.py",
+      "rows": null,
+      "sha256": "7fb2cdb713578a54692af9756c8c95e0d3f99971f4ab56288bab78e6d1d14644"
+    },
+    {
+      "bytes": 10147,
+      "path": "src/conformal/lock_phase5.py",
+      "rows": null,
+      "sha256": "b75941465461c73a08d6a047e807742b303c33443959e2ad2a840a899bba0522"
+    },
+    {
+      "bytes": 9357,
+      "path": "src/conformal/lock_phase6.py",
+      "rows": null,
+      "sha256": "00e62bec62d763b71efb21d395e921e36801ea082d2747a897c3cdf9bfd19998"
+    },
+    {
+      "bytes": 8023,
+      "path": "src/conformal/mondrian.py",
+      "rows": null,
+      "sha256": "52071ff9c01d85e1042d0a4f499ea07ba54ad375116f567d4778ca4d3091f87a"
+    },
+    {
+      "bytes": 5310,
+      "path": "src/conformal/normalised.py",
+      "rows": null,
+      "sha256": "cabcaf39bad0c89b84a587eb9090575533f910adcd1dabe0fb4fb3ae3a93be27"
+    },
+    {
+      "bytes": 7983,
+      "path": "src/conformal/sweep.py",
+      "rows": null,
+      "sha256": "aef54e8d5e5ea1d3f682e0ce870012ad6861442a7f88b0bc24c5db292af2b675"
+    },
+    {
+      "bytes": 4449,
+      "path": "src/conformal/validate.py",
+      "rows": null,
+      "sha256": "7a778ee23475f88d6e36ba26cc3ef3d9d8086dfa53faf6fe4d011523df653694"
+    },
+    {
+      "bytes": 10497,
+      "path": "src/conformal/weighted.py",
+      "rows": null,
+      "sha256": "7aea0bafac3c5dfae718e84324e1571d9710ed1b71d9cf8d1328c50e8ea3ca7c"
+    }
+  ],
+  "configs": [],
+  "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
+  "git_commit": "0c10120c0d51de1a80d7f0359d04e379a37bd0a7-dirty",
+  "notes": "Phase 6 locked. H1 supported, H2 refuted in its pre-registered form and supported per molecule, H3 supported for partition repair only.",
+  "phase": "6",
+  "written": "2026-12-14T08:55:27+00:00"
+}

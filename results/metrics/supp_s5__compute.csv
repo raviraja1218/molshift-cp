@@ -1,0 +1,4 @@
+model,runs,molecules_fitted,wall_median_s,wall_max_s,wall_total_h,peak_vram_mb,peak_rss_mb,epochs_median,device,concurrency
+dmpnn,1170,2810180.0,81.96,200.544,25.295,237.766,3048.191,37.0,"RTX 4050 Laptop, 6 GB",3
+rf,1170,2810180.0,1.446,4.364,0.521,,1626.938,500.0,CPU (16 threads),1
+xgb,1170,2810180.0,4.224,13.599,1.395,,1609.047,474.0,CPU (16 threads),1

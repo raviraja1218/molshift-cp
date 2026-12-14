@@ -35,7 +35,7 @@ def main(models=("rf", "xgb")) -> None:
     checks, rows = [], []
 
     print("=" * 66)
-    print("PHASE 4.3 AUDIT - classical sweep")
+    print(f"PHASE 4.3 AUDIT - {', '.join(models)}")
     print("=" * 66)
 
     files = sorted(f for f in PRED.glob("*__predictions.parquet")
@@ -43,8 +43,8 @@ def main(models=("rf", "xgb")) -> None:
     checks.append(("prediction files present",
                    len(files), len(man), len(files) == len(man)))
     checks.append(("residual files present",
-                   len(list(RESID.glob("*__residuals.parquet"))), len(man),
-                   len(list(RESID.glob("*__residuals.parquet"))) >= len(files)))
+                   len([p for p in RESID.glob("*__residuals.parquet") if any(f"__{m}__" in p.name for m in models)]), len(man),
+                   len([p for p in RESID.glob("*__residuals.parquet") if any(f"__{m}__" in p.name for m in models)]) >= len(files)))
 
     n_invalid = n_cfg_mismatch = n_resid_mismatch = 0
     seen = set()

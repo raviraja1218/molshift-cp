@@ -20,3 +20,4 @@ mlruns/
 # never, under any circumstances
 venv/
 .venv/
+results/ensemble_var/

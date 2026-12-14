@@ -1,0 +1,4522 @@
+{
+  "artifacts": [
+    {
+      "bytes": 5063,
+      "path": "reports/phase5_mondrian.md",
+      "rows": null,
+      "sha256": "043d02ced5da08a20ba54343be885c4959a6d3c2fd1e8fbbc36be3018384fb61"
+    },
+    {
+      "bytes": 6329,
+      "path": "reports/phase5_normalised.md",
+      "rows": null,
+      "sha256": "ab109d77da695e649441599831d5a31f4611027007549f4707e874f939743ac7"
+    },
+    {
+      "bytes": 4238,
+      "path": "reports/phase5_validation.md",
+      "rows": null,
+      "sha256": "37adcc53c85fe0437f4471698fb47168d5c902cb6af81cc57c755584999e8eb8"
+    },
+    {
+      "bytes": 894344,
+      "path": "results/conformal/classification_sets.csv",
+      "rows": 4140,
+      "sha256": "f7b0af98776ed6a217617ec725c665e5613af8a5a2b2de3d8340073526c2fee3"
+    },
+    {
+      "bytes": 3519652,
+      "path": "results/conformal/coverage.csv",
+      "rows": 39294,
+      "sha256": "9bba6320517065e283334c4d9da19c2d3f1d3448f71151fde76954f6f4e7514b"
+    },
+    {
+      "bytes": 3968593,
+      "path": "results/conformal/efficiency.csv",
+      "rows": 39294,
+      "sha256": "25308a51595b18d1d4ec7f55a5bf3eea75e446ef3769b46cc2da8c7936cb59d5"
+    },
+    {
+      "bytes": 261366,
+      "path": "results/conformal/mondrian_thresholds.csv",
+      "rows": 1674,
+      "sha256": "88bda06fa9fc6f80d85b55afc962751e3539a81b72bbccec37f0890c46ffb4ca"
+    },
+    {
+      "bytes": 1086744,
+      "path": "results/conformal/normalised_thresholds.csv",
+      "rows": 6696,
+      "sha256": "482f019d35369f3cd80ae489c317945718030d6c5c429a853255d65bedc20972"
+    },
+    {
+      "bytes": 95941,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1700,
+      "sha256": "55c2fa040a5e620e2212cf1183ba597bd791964ff06f76ccd22f1e679bcf5337"
+    },
+    {
+      "bytes": 98807,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__butina__rf__sigma.parquet",
+      "rows": 1700,
+      "sha256": "dde61e61e96d8e5f7f0fea296fc1da2dbee4b993f9382291a541d2fdb39fbd24"
+    },
+    {
+      "bytes": 95355,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__butina__xgb__sigma.parquet",
+      "rows": 1700,
+      "sha256": "7a2631efa0abbffdaf02b6dac34164fbd8fbabe7aa7ff4d3fdc8e6fcc9e82324"
+    },
+    {
+      "bytes": 94302,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1704,
+      "sha256": "93e6217070a317de1074a352b7427bdbc7b21b944cba51d800bb06af019159b9"
+    },
+    {
+      "bytes": 97081,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__random__rf__sigma.parquet",
+      "rows": 1704,
+      "sha256": "a00b17234d62363df662645544fdd0869f6409d77d7c3dfeed7cf60bddea6185"
+    },
+    {
+      "bytes": 93671,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__random__xgb__sigma.parquet",
+      "rows": 1704,
+      "sha256": "1a1c1b2131ab573544675da6ec837f4aa359fd1fe2bad6b3cde777ff374803fa"
+    },
+    {
+      "bytes": 96811,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1704,
+      "sha256": "e80ec8b2454efbe21c4fbddc1ef09a0cf82038984a79c0a52750eed2a933b623"
+    },
+    {
+      "bytes": 99915,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1704,
+      "sha256": "b0ffcbf3c6cab33f2e9f784b019df0d263c5208f9f9e7b6772d068d78ebd2e59"
+    },
+    {
+      "bytes": 96448,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1704,
+      "sha256": "0ae851cefcdf694ef04539c478d6dc512f0f912da90aea7d8bc3cde8c69ab8b9"
+    },
+    {
+      "bytes": 99187,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1786,
+      "sha256": "cea0f6a077ca34fe3d4421fde1482c81b6ea0ef733308c92b8521cfe8933e18c"
+    },
+    {
+      "bytes": 102436,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__temporal__rf__sigma.parquet",
+      "rows": 1786,
+      "sha256": "2d8610f1801d44059a7adc70005b6134ed0d0d6bb5604105cf7993dc03cd1d45"
+    },
+    {
+      "bytes": 98836,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1786,
+      "sha256": "f3a5ca7cd45108ab5cd36fc11e970d27129031f8060a279b6e48a8a067461c73"
+    },
+    {
+      "bytes": 89337,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1593,
+      "sha256": "1b2baa3af9c9efb900203576e7a37eb75ba11d1953293186893332b04eb21932"
+    },
+    {
+      "bytes": 91897,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__umap__rf__sigma.parquet",
+      "rows": 1593,
+      "sha256": "c81012cdf1988dfa21903df6ede407d0c30195b0c0c23f57ac2d5ca342fd92cf"
+    },
+    {
+      "bytes": 88680,
+      "path": "results/ensemble_var/CHEMBL1865_IC50__umap__xgb__sigma.parquet",
+      "rows": 1593,
+      "sha256": "cb2ef45c0927bcb8d61cc4e9f5848f3ee13fb01c44910eb73c73aef218175fce"
+    },
+    {
+      "bytes": 90329,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1601,
+      "sha256": "d1e66693469a723e142a5368f8115b0e014eeaca951d84f621a388953879be36"
+    },
+    {
+      "bytes": 93016,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__butina__rf__sigma.parquet",
+      "rows": 1601,
+      "sha256": "f969c4dd577ae14a7db7595160389db5b3397628a5f7451d48b3705e0cff7e58"
+    },
+    {
+      "bytes": 89762,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__butina__xgb__sigma.parquet",
+      "rows": 1601,
+      "sha256": "32ba3d33202d49c1e0da5fef8b775687f8149f54b7fc49b613435e5a93ea1c25"
+    },
+    {
+      "bytes": 87952,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1601,
+      "sha256": "27b89dddb47fa8ff39451727206adf83b8f9d0e16c06ff780e9c410d20dc094f"
+    },
+    {
+      "bytes": 90026,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__random__rf__sigma.parquet",
+      "rows": 1601,
+      "sha256": "606014b51a9924dc56e58d860a71071f1c44a7cad8b621e4588c0eb4e979aa7e"
+    },
+    {
+      "bytes": 86893,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__random__xgb__sigma.parquet",
+      "rows": 1601,
+      "sha256": "7cb55219f69dd2b5c6d5c66324ce96dfb7469ed3252e9c8cc6ae147eda1999b1"
+    },
+    {
+      "bytes": 89839,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1602,
+      "sha256": "2ef172cab1450c50da9eb06cd5b1704b753fe99f6ba62017aa557867c18cb230"
+    },
+    {
+      "bytes": 92454,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1602,
+      "sha256": "188561f1f5477cca8e0a62d832d947a5d0661709c14c7def8df1beed6ba4c89b"
+    },
+    {
+      "bytes": 89227,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1602,
+      "sha256": "9cc194a575164add6e37f638b55e7a9d58b6affe0ff7b8daa2eda3f9904f67f2"
+    },
+    {
+      "bytes": 80570,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1409,
+      "sha256": "04d5849a35f35dbdf5c8676cfbcdd924eb3f50060775c817c3fa2f6eb2d4046d"
+    },
+    {
+      "bytes": 82595,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__temporal__rf__sigma.parquet",
+      "rows": 1409,
+      "sha256": "2322a34a8ab1790366c0d267975814b9474f1c2e941b2670db1ba738ab08b2a3"
+    },
+    {
+      "bytes": 79800,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1409,
+      "sha256": "3b8d7f370bb63c9283c34e4b26b40c4697a043e21e53fb7de75bc80614bd2c14"
+    },
+    {
+      "bytes": 86793,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1571,
+      "sha256": "d8cb3359b48df429bb32d0c842a94fe141d64dc70f01ff7357deba7e4a92ba34"
+    },
+    {
+      "bytes": 88503,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__umap__rf__sigma.parquet",
+      "rows": 1571,
+      "sha256": "de7a2149709ebcb60eed7d841f38bafb830ba8d5f9ac80bc6e6e4a7d2624f233"
+    },
+    {
+      "bytes": 85394,
+      "path": "results/ensemble_var/CHEMBL2039_IC50__umap__xgb__sigma.parquet",
+      "rows": 1571,
+      "sha256": "485f5111329b00590a87b6fe21e1b39b2227d7d383bb50f53ba1c9e519049be5"
+    },
+    {
+      "bytes": 149811,
+      "path": "results/ensemble_var/CHEMBL203_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 2702,
+      "sha256": "eb727e26a2cc70a063cc47ef52f585b6d33b67af5c6fe5ed2e74705cb212126d"
+    },
+    {
+      "bytes": 154556,
+      "path": "results/ensemble_var/CHEMBL203_IC50__butina__rf__sigma.parquet",
+      "rows": 2702,
+      "sha256": "51e3367495ecf6d0aec05837c6d71f87e6f7fe15351683b34f0c9be601899350"
+    },
+    {
+      "bytes": 149053,
+      "path": "results/ensemble_var/CHEMBL203_IC50__butina__xgb__sigma.parquet",
+      "rows": 2702,
+      "sha256": "3285aba68042af589d85885bb824bc68895bcc25af0090fbe3273d771d1ae6e7"
+    },
+    {
+      "bytes": 145483,
+      "path": "results/ensemble_var/CHEMBL203_IC50__random__dmpnn__sigma.parquet",
+      "rows": 2707,
+      "sha256": "4cde72a00dfe39c064aed5ac69c3d71edd74de740acd86407348bb5a418fb181"
+    },
+    {
+      "bytes": 149942,
+      "path": "results/ensemble_var/CHEMBL203_IC50__random__rf__sigma.parquet",
+      "rows": 2707,
+      "sha256": "d02c07e10598c3db8184c749c9748632da1f776953f4459bab83d83ac3f83fac"
+    },
+    {
+      "bytes": 144517,
+      "path": "results/ensemble_var/CHEMBL203_IC50__random__xgb__sigma.parquet",
+      "rows": 2707,
+      "sha256": "8f1727bf97adb195baabc1e9a24a864cbdfa7c591369393cd78b7dd0a6c4e790"
+    },
+    {
+      "bytes": 149152,
+      "path": "results/ensemble_var/CHEMBL203_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 2707,
+      "sha256": "51d68eef508f81954cf3a317367aa9ab16b7775e64b1d3110438b60cad991e71"
+    },
+    {
+      "bytes": 153806,
+      "path": "results/ensemble_var/CHEMBL203_IC50__scaffold__rf__sigma.parquet",
+      "rows": 2707,
+      "sha256": "89289987778f0c6db0fb7b032d16b1e3096958251263620bc8a32bba3fd1d7c2"
+    },
+    {
+      "bytes": 148362,
+      "path": "results/ensemble_var/CHEMBL203_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 2707,
+      "sha256": "e983fc31c65a353ddefdf927d5d7538f4429f1651a8952556bb454818e2f8562"
+    },
+    {
+      "bytes": 157888,
+      "path": "results/ensemble_var/CHEMBL203_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 2870,
+      "sha256": "5be4b3cbabbe9bf4fcfc55debe760d2007887f52a9913ac210b1f317174dd231"
+    },
+    {
+      "bytes": 162900,
+      "path": "results/ensemble_var/CHEMBL203_IC50__temporal__rf__sigma.parquet",
+      "rows": 2870,
+      "sha256": "52a1a670b9c94ee448c1a6e46a5e4fec5b94baf767e10a48a0ef232df52e1726"
+    },
+    {
+      "bytes": 157095,
+      "path": "results/ensemble_var/CHEMBL203_IC50__temporal__xgb__sigma.parquet",
+      "rows": 2870,
+      "sha256": "5f03eb11ed80a48feb114f8bac7f88659d7eff11ad48e47596fd0d85229840f9"
+    },
+    {
+      "bytes": 155872,
+      "path": "results/ensemble_var/CHEMBL203_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 2885,
+      "sha256": "2ef062965a82721b12f376f98abeaa26f1c6531dc780883e0f1f5e83982e2c28"
+    },
+    {
+      "bytes": 160480,
+      "path": "results/ensemble_var/CHEMBL203_IC50__umap__rf__sigma.parquet",
+      "rows": 2885,
+      "sha256": "d89e8c2d474d2b88fc459c72888b3bfea942e67395fee9df2d77324a0276e223"
+    },
+    {
+      "bytes": 154624,
+      "path": "results/ensemble_var/CHEMBL203_IC50__umap__xgb__sigma.parquet",
+      "rows": 2885,
+      "sha256": "1f8d4af36c94faf6fee45433500aa77f72125072e6f73a38d961ce1c30e5d318"
+    },
+    {
+      "bytes": 145198,
+      "path": "results/ensemble_var/CHEMBL205_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 2706,
+      "sha256": "3f905e19fd39d7de46e4dc61cf646e6b6e67bd7df415b284fbadd2e000e80d7d"
+    },
+    {
+      "bytes": 65711,
+      "path": "results/ensemble_var/CHEMBL205_Ki__butina__ens_var.parquet",
+      "rows": 2706,
+      "sha256": "97f7cfd53f16cd78e7abaea1930d4cda1d7eed5880c3bd7d61d836cb662c2bba"
+    },
+    {
+      "bytes": 149560,
+      "path": "results/ensemble_var/CHEMBL205_Ki__butina__rf__sigma.parquet",
+      "rows": 2706,
+      "sha256": "c28b94d181d71c7a316c63a4faaf4b5bc349ba2b680665a80cd2ff3119ae1963"
+    },
+    {
+      "bytes": 143987,
+      "path": "results/ensemble_var/CHEMBL205_Ki__butina__xgb__sigma.parquet",
+      "rows": 2706,
+      "sha256": "d92f8690239455a6908e551495a335c9a56777f5d3376924d14c83a82a1eb73f"
+    },
+    {
+      "bytes": 142268,
+      "path": "results/ensemble_var/CHEMBL205_Ki__random__dmpnn__sigma.parquet",
+      "rows": 2714,
+      "sha256": "a110bf2a3538fd35f970bb32124515cf98857df4c2d1b91b2bc86c04fb5bb8af"
+    },
+    {
+      "bytes": 65960,
+      "path": "results/ensemble_var/CHEMBL205_Ki__random__ens_var.parquet",
+      "rows": 2714,
+      "sha256": "ef5626140b9ef2aa8cd102155ca2f59d35df653b41d8929e867dfb8d0e18bdf6"
+    },
+    {
+      "bytes": 145691,
+      "path": "results/ensemble_var/CHEMBL205_Ki__random__rf__sigma.parquet",
+      "rows": 2714,
+      "sha256": "de94d2777959f55451dea4db432ff2d37d3d6e05c85d671d505f5f11ef1be0e4"
+    },
+    {
+      "bytes": 140324,
+      "path": "results/ensemble_var/CHEMBL205_Ki__random__xgb__sigma.parquet",
+      "rows": 2714,
+      "sha256": "cf052dbe0184ded2a1379fe6b3e602b6ef4117987a82076b22dec59efc218c05"
+    },
+    {
+      "bytes": 144553,
+      "path": "results/ensemble_var/CHEMBL205_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 2717,
+      "sha256": "d661a709799c1421264ab61b282b628d6d27722ed48027018491802ad7be372b"
+    },
+    {
+      "bytes": 65973,
+      "path": "results/ensemble_var/CHEMBL205_Ki__scaffold__ens_var.parquet",
+      "rows": 2717,
+      "sha256": "55c5b50ead73901c708979230809820400e3a20e187ff7fc4a6a37c6e78181f2"
+    },
+    {
+      "bytes": 148136,
+      "path": "results/ensemble_var/CHEMBL205_Ki__scaffold__rf__sigma.parquet",
+      "rows": 2717,
+      "sha256": "63ca82c1a44d13db16bb133dbe07aedcac52f9dfb2941e1c194e1b3c3f91c96e"
+    },
+    {
+      "bytes": 142719,
+      "path": "results/ensemble_var/CHEMBL205_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 2717,
+      "sha256": "a732e792ccae1a32df177309a97643bc38f535683e76da6c166d5d707e614bbf"
+    },
+    {
+      "bytes": 139640,
+      "path": "results/ensemble_var/CHEMBL205_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 2633,
+      "sha256": "3ba7e82d709441f9d37d6b1d6a2d6b62857cc7e84442ad04ef66800d989e2a0b"
+    },
+    {
+      "bytes": 64006,
+      "path": "results/ensemble_var/CHEMBL205_Ki__temporal__ens_var.parquet",
+      "rows": 2633,
+      "sha256": "9b2b419f0fa8aff3f0326d8b8f49acc92001e2855698ea6c4eeb4a7215327ccc"
+    },
+    {
+      "bytes": 143614,
+      "path": "results/ensemble_var/CHEMBL205_Ki__temporal__rf__sigma.parquet",
+      "rows": 2633,
+      "sha256": "8c59fb3c80df0fd171a49a394e4885e4f304406b3dc98eb552a7dfa8ec632476"
+    },
+    {
+      "bytes": 138278,
+      "path": "results/ensemble_var/CHEMBL205_Ki__temporal__xgb__sigma.parquet",
+      "rows": 2633,
+      "sha256": "5c65325c435db4b5575ba98d3d0c44249bcf1411ca40f2631e275ed1276e39cf"
+    },
+    {
+      "bytes": 150168,
+      "path": "results/ensemble_var/CHEMBL205_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 2869,
+      "sha256": "ba0ba3dce36cf6ac9776dcccbfd9276ce83768b34b0c8a3b7ce28431fd8a01e1"
+    },
+    {
+      "bytes": 69334,
+      "path": "results/ensemble_var/CHEMBL205_Ki__umap__ens_var.parquet",
+      "rows": 2869,
+      "sha256": "e13d100a260f4fe6b1571b8e104fb4d5175f91cfbecaa5243e6a3f52f52c4e53"
+    },
+    {
+      "bytes": 154785,
+      "path": "results/ensemble_var/CHEMBL205_Ki__umap__rf__sigma.parquet",
+      "rows": 2869,
+      "sha256": "ecd1babb183418fde4700fa705207c4598c0ee0759caebe87f0ba5c7105a6fed"
+    },
+    {
+      "bytes": 148945,
+      "path": "results/ensemble_var/CHEMBL205_Ki__umap__xgb__sigma.parquet",
+      "rows": 2869,
+      "sha256": "fabbc2af5a386593261bc8a0ba88ca8754f52f4ac5a4efcb2767e32170012f29"
+    },
+    {
+      "bytes": 98015,
+      "path": "results/ensemble_var/CHEMBL214_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1756,
+      "sha256": "36c88be162ad83cf67daff34e779b9b423ee0fcc20fe64fdef5877ce3bef01f8"
+    },
+    {
+      "bytes": 99951,
+      "path": "results/ensemble_var/CHEMBL214_Ki__butina__rf__sigma.parquet",
+      "rows": 1756,
+      "sha256": "7c45df233f0536ff0e7f1f1973255e76af31f156f8357cec24082363bfc6963f"
+    },
+    {
+      "bytes": 96383,
+      "path": "results/ensemble_var/CHEMBL214_Ki__butina__xgb__sigma.parquet",
+      "rows": 1756,
+      "sha256": "1fceef185c2f17548c0726df0f1d15df7e34c86d1a15fbfe42fc94ccf86b222f"
+    },
+    {
+      "bytes": 95272,
+      "path": "results/ensemble_var/CHEMBL214_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1747,
+      "sha256": "53757558e8cf1fce8a163e33a82804b9e3752dfbd82f79c921f13b69bcf92663"
+    },
+    {
+      "bytes": 96853,
+      "path": "results/ensemble_var/CHEMBL214_Ki__random__rf__sigma.parquet",
+      "rows": 1747,
+      "sha256": "a399316b5235252b9f9b66ffdf4ec4343046c9ba5820ed68b233f10471447968"
+    },
+    {
+      "bytes": 93462,
+      "path": "results/ensemble_var/CHEMBL214_Ki__random__xgb__sigma.parquet",
+      "rows": 1747,
+      "sha256": "85eb9da571596508b7ba8cc3fe2f7c34b893588539311aa5a0616bad9c2c9e67"
+    },
+    {
+      "bytes": 97211,
+      "path": "results/ensemble_var/CHEMBL214_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1747,
+      "sha256": "aa34b3c349242344602529b4dac71ecfe0931fa6aa9b54d1e3343a3d7817255f"
+    },
+    {
+      "bytes": 99270,
+      "path": "results/ensemble_var/CHEMBL214_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1747,
+      "sha256": "7b0331a118242ad90ecb28b64089b272c5ed95776127cf2bd68abc5a6f138bf1"
+    },
+    {
+      "bytes": 95808,
+      "path": "results/ensemble_var/CHEMBL214_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1747,
+      "sha256": "de1314871719d8ab86894b0087756260f303811d03be3fc68c6dfef1c9df98c6"
+    },
+    {
+      "bytes": 93514,
+      "path": "results/ensemble_var/CHEMBL214_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1666,
+      "sha256": "6a6c79a452b7b0e2c37f799f65283af6d950c83f8c912d25bb1674e7d278fa36"
+    },
+    {
+      "bytes": 95877,
+      "path": "results/ensemble_var/CHEMBL214_Ki__temporal__rf__sigma.parquet",
+      "rows": 1666,
+      "sha256": "0d44bcee870a7574cd56efe3e2f610d98ffb153d2d7be460e6ecd80a9d313cb6"
+    },
+    {
+      "bytes": 92533,
+      "path": "results/ensemble_var/CHEMBL214_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1666,
+      "sha256": "f19695c3d1a30514f1f72e79a9ddf07ce71666bb439556589721143b085b0f27"
+    },
+    {
+      "bytes": 97048,
+      "path": "results/ensemble_var/CHEMBL214_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1782,
+      "sha256": "556dc407d06ef95ab8631bd40e249ef6d6228f7839847c1a2a3320a53d46ddb5"
+    },
+    {
+      "bytes": 97975,
+      "path": "results/ensemble_var/CHEMBL214_Ki__umap__rf__sigma.parquet",
+      "rows": 1782,
+      "sha256": "8b9fde096d5e2a2a1755f724f529ddebf39515dc4fa868d05afd46a200a72692"
+    },
+    {
+      "bytes": 94507,
+      "path": "results/ensemble_var/CHEMBL214_Ki__umap__xgb__sigma.parquet",
+      "rows": 1782,
+      "sha256": "5a21ed4520952deaf5546735ae0306f9e9643d936bfc8c233b31f6f98384bd02"
+    },
+    {
+      "bytes": 145099,
+      "path": "results/ensemble_var/CHEMBL217_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 2681,
+      "sha256": "21bd40bd05f2d83f98cb96d61f5d61fc4134283f64a66769e3d57f96471e3a10"
+    },
+    {
+      "bytes": 65112,
+      "path": "results/ensemble_var/CHEMBL217_Ki__butina__ens_var.parquet",
+      "rows": 2681,
+      "sha256": "bf1737fae10f0b66a83213948c30f9e37a40bce73346aef6b945e492622e7640"
+    },
+    {
+      "bytes": 147395,
+      "path": "results/ensemble_var/CHEMBL217_Ki__butina__rf__sigma.parquet",
+      "rows": 2681,
+      "sha256": "7e694f110ba8ad52d4f1b1fbd493c423ccefff94a5d53ba871f9b80a346ea53b"
+    },
+    {
+      "bytes": 142140,
+      "path": "results/ensemble_var/CHEMBL217_Ki__butina__xgb__sigma.parquet",
+      "rows": 2681,
+      "sha256": "2101ec8a9e86869f0add8289d6c39c62176ea5d029bbbdbb755bbd72cdea1219"
+    },
+    {
+      "bytes": 141828,
+      "path": "results/ensemble_var/CHEMBL217_Ki__random__dmpnn__sigma.parquet",
+      "rows": 2692,
+      "sha256": "42f51719071c5c2db3828029dfe65bfd373926509a85f9809839a74b3e200855"
+    },
+    {
+      "bytes": 65399,
+      "path": "results/ensemble_var/CHEMBL217_Ki__random__ens_var.parquet",
+      "rows": 2692,
+      "sha256": "2100bf22d4f78ce5e602cd938aac6e722ce2db99b3df6727ef169e896a8320b8"
+    },
+    {
+      "bytes": 143917,
+      "path": "results/ensemble_var/CHEMBL217_Ki__random__rf__sigma.parquet",
+      "rows": 2692,
+      "sha256": "e0ed89fb3b4a1f1a38b6a0e221770399e36b5e00fab9898b8a60fd6e78992f5a"
+    },
+    {
+      "bytes": 138652,
+      "path": "results/ensemble_var/CHEMBL217_Ki__random__xgb__sigma.parquet",
+      "rows": 2692,
+      "sha256": "4e16bb350000b6b380750ba21a695dcb16393ab3ccdf7c9a6cd9e709a504de88"
+    },
+    {
+      "bytes": 144248,
+      "path": "results/ensemble_var/CHEMBL217_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 2691,
+      "sha256": "45219243100dfd50a43191d17000374144c0d7b093440e0f842a48f1113024ad"
+    },
+    {
+      "bytes": 65263,
+      "path": "results/ensemble_var/CHEMBL217_Ki__scaffold__ens_var.parquet",
+      "rows": 2691,
+      "sha256": "4405f18e5759fcd132f3fb1b3aae1648ad1ed1f9414dba1302e7e9dd3c3e8dd3"
+    },
+    {
+      "bytes": 147946,
+      "path": "results/ensemble_var/CHEMBL217_Ki__scaffold__rf__sigma.parquet",
+      "rows": 2691,
+      "sha256": "b0fdc34857b6a9a59b05ba281daaae6c7e3684ad7217e408bfe33da9c70a1a15"
+    },
+    {
+      "bytes": 142526,
+      "path": "results/ensemble_var/CHEMBL217_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 2691,
+      "sha256": "1549d0513eeadd901cc18b361b7dbf9323a60706f9489ab58aa6e82cd174e976"
+    },
+    {
+      "bytes": 143363,
+      "path": "results/ensemble_var/CHEMBL217_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 2679,
+      "sha256": "5fa23141af3681a861c9fd606169d10d1536c749606d1ad6b6b8c50f3f212749"
+    },
+    {
+      "bytes": 64992,
+      "path": "results/ensemble_var/CHEMBL217_Ki__temporal__ens_var.parquet",
+      "rows": 2679,
+      "sha256": "6d444942a935f6771743dc0a4af6e7f042b4b3f2ee9d4c16b09b16f48ada42af"
+    },
+    {
+      "bytes": 146205,
+      "path": "results/ensemble_var/CHEMBL217_Ki__temporal__rf__sigma.parquet",
+      "rows": 2679,
+      "sha256": "c10e36fc7d5b2e4c12654b0c58a1fca37959921a3ae62e8863c843bd7e04241b"
+    },
+    {
+      "bytes": 140865,
+      "path": "results/ensemble_var/CHEMBL217_Ki__temporal__xgb__sigma.parquet",
+      "rows": 2679,
+      "sha256": "b383ca211be4577bb6f4435144f1bc5dd3513c1ca9dca7fb84e1ecdf9c29ae05"
+    },
+    {
+      "bytes": 134731,
+      "path": "results/ensemble_var/CHEMBL217_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 2552,
+      "sha256": "ee8604a03b3d70fdbd2e67a7597341451809b96c9161b573f683d672e128e30a"
+    },
+    {
+      "bytes": 62119,
+      "path": "results/ensemble_var/CHEMBL217_Ki__umap__ens_var.parquet",
+      "rows": 2552,
+      "sha256": "1963d6f3cdf6c1e08ddc6488e2df07380167463ce3059f465dc007df1102d2a2"
+    },
+    {
+      "bytes": 135517,
+      "path": "results/ensemble_var/CHEMBL217_Ki__umap__rf__sigma.parquet",
+      "rows": 2552,
+      "sha256": "597d1dcc74bf4cdfb162032a7a3ec37b3e76b4f1561ea925929e3b58b2acbc99"
+    },
+    {
+      "bytes": 130600,
+      "path": "results/ensemble_var/CHEMBL217_Ki__umap__xgb__sigma.parquet",
+      "rows": 2552,
+      "sha256": "3767968921e5102a3543c411b1125dd30fe0a68ba9d406ed73aebd26a3970a6b"
+    },
+    {
+      "bytes": 114188,
+      "path": "results/ensemble_var/CHEMBL220_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 2055,
+      "sha256": "7ffc51b8aab0da10b0af8c0cfece88f08f3b809d0c317bb145e640c2dd94dd42"
+    },
+    {
+      "bytes": 116756,
+      "path": "results/ensemble_var/CHEMBL220_IC50__butina__rf__sigma.parquet",
+      "rows": 2055,
+      "sha256": "a9908264f1490719bbefbc15d03a6d70032c508c1c084e7f9744633e4b8c5149"
+    },
+    {
+      "bytes": 112595,
+      "path": "results/ensemble_var/CHEMBL220_IC50__butina__xgb__sigma.parquet",
+      "rows": 2055,
+      "sha256": "9a8ceee4c4ef8e40d08e258bb94d8270f4cc214583eafbe222c90e468856e428"
+    },
+    {
+      "bytes": 111573,
+      "path": "results/ensemble_var/CHEMBL220_IC50__random__dmpnn__sigma.parquet",
+      "rows": 2054,
+      "sha256": "5da47336ee543f0efe68eb69c1fa0d256ac142c0274758f124daac5bea08ed95"
+    },
+    {
+      "bytes": 114167,
+      "path": "results/ensemble_var/CHEMBL220_IC50__random__rf__sigma.parquet",
+      "rows": 2054,
+      "sha256": "2e4c7034f29e4d05addc19bfbaf902fb65e80bc5cbab29bb78b2af788c3b7393"
+    },
+    {
+      "bytes": 110094,
+      "path": "results/ensemble_var/CHEMBL220_IC50__random__xgb__sigma.parquet",
+      "rows": 2054,
+      "sha256": "3a2d4d7500d9412effce693140aa918b02e1df290a4ea33b0569331db75d93de"
+    },
+    {
+      "bytes": 113138,
+      "path": "results/ensemble_var/CHEMBL220_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 2055,
+      "sha256": "18eb3c0a45dd8b5351f6424d0e35772c644d74e1c04658ab1327c7943312282c"
+    },
+    {
+      "bytes": 116129,
+      "path": "results/ensemble_var/CHEMBL220_IC50__scaffold__rf__sigma.parquet",
+      "rows": 2055,
+      "sha256": "290e9e2229cc9ffa14ee5b3096f8926c22b6af6828986fbbea3cd230ed8cdbed"
+    },
+    {
+      "bytes": 112007,
+      "path": "results/ensemble_var/CHEMBL220_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 2055,
+      "sha256": "ad47b88cc251e9d843e854672ced4a986b3cd436b96dad627ccd5ae2ebe532e8"
+    },
+    {
+      "bytes": 106275,
+      "path": "results/ensemble_var/CHEMBL220_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1929,
+      "sha256": "c87e01df8766b088389621c10eb0beff7b7b3d6a46c14713b7f3625ff193257c"
+    },
+    {
+      "bytes": 109645,
+      "path": "results/ensemble_var/CHEMBL220_IC50__temporal__rf__sigma.parquet",
+      "rows": 1929,
+      "sha256": "587f69b05ae77c4c4a9bc5e457da79d4644a8b72cf780dd21504b8826de3577c"
+    },
+    {
+      "bytes": 105787,
+      "path": "results/ensemble_var/CHEMBL220_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1929,
+      "sha256": "20f851973ee7b4ea92705ff906bf7cbf6f2a4ede60480d6be2e13ac0bc6ab9f1"
+    },
+    {
+      "bytes": 108551,
+      "path": "results/ensemble_var/CHEMBL220_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 2010,
+      "sha256": "0afe4aa2450eee7d3d8dc32909f3ccc91ee1b25ee91beaaaf007c3ce27766886"
+    },
+    {
+      "bytes": 111841,
+      "path": "results/ensemble_var/CHEMBL220_IC50__umap__rf__sigma.parquet",
+      "rows": 2010,
+      "sha256": "854178bcfae231e21e79d627cfe11c50f8d83c0621dc1e91aa62a8dae4aaa842"
+    },
+    {
+      "bytes": 107441,
+      "path": "results/ensemble_var/CHEMBL220_IC50__umap__xgb__sigma.parquet",
+      "rows": 2010,
+      "sha256": "302b0ae538fe89f53bc7fa108f83279a2fe9a1060b7dbab52f593fbcb976a361"
+    },
+    {
+      "bytes": 86295,
+      "path": "results/ensemble_var/CHEMBL224_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1509,
+      "sha256": "ac9b023c78340e8dce06124b3a5f51cbb8215375e07867ef25b359733da4dc6c"
+    },
+    {
+      "bytes": 88340,
+      "path": "results/ensemble_var/CHEMBL224_Ki__butina__rf__sigma.parquet",
+      "rows": 1509,
+      "sha256": "8abc72eaf9c2828aff27b4989b7fdf98b3b5e9e7734dd661953cc14a8163051c"
+    },
+    {
+      "bytes": 85319,
+      "path": "results/ensemble_var/CHEMBL224_Ki__butina__xgb__sigma.parquet",
+      "rows": 1509,
+      "sha256": "096725d1b08f30e65f3a9dd7f28418b697087dad8f236b34dcc25ffc4342937f"
+    },
+    {
+      "bytes": 84382,
+      "path": "results/ensemble_var/CHEMBL224_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1509,
+      "sha256": "85a2337d4ee779ec8603072015381bb11574c693bca0bc8af53a09d4bf7df6a3"
+    },
+    {
+      "bytes": 86128,
+      "path": "results/ensemble_var/CHEMBL224_Ki__random__rf__sigma.parquet",
+      "rows": 1509,
+      "sha256": "93d7c2aaa7c2efb5ae511b04def4eff8a81575712ebd27bc1e29ce9535428fb3"
+    },
+    {
+      "bytes": 83173,
+      "path": "results/ensemble_var/CHEMBL224_Ki__random__xgb__sigma.parquet",
+      "rows": 1509,
+      "sha256": "60b89fb832047f816e9ee41185fcdafa3477ffaf10d55b2f6416ecf7cc8c5f6f"
+    },
+    {
+      "bytes": 86306,
+      "path": "results/ensemble_var/CHEMBL224_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1509,
+      "sha256": "44a08b14b5198fcaa25c8ace333fe5a77843cb2e1a413708af1b62554fa26582"
+    },
+    {
+      "bytes": 88364,
+      "path": "results/ensemble_var/CHEMBL224_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1509,
+      "sha256": "f80c525f3beaac7116f0d8163534cee84a101de5cb14d91d1b4eb69ba3bf9679"
+    },
+    {
+      "bytes": 85384,
+      "path": "results/ensemble_var/CHEMBL224_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1509,
+      "sha256": "736c27c8510da7fc096f9b859ad358b1507d6d241f352c19784512ba7c9a9a13"
+    },
+    {
+      "bytes": 73372,
+      "path": "results/ensemble_var/CHEMBL224_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1259,
+      "sha256": "3704e59ec6e7c603fd8dcbf1b7d11403c7b4ab37e116b0cf87c123cffbd056dd"
+    },
+    {
+      "bytes": 74438,
+      "path": "results/ensemble_var/CHEMBL224_Ki__temporal__rf__sigma.parquet",
+      "rows": 1259,
+      "sha256": "7ed5d11981c2ac15530de4fba88c8d183edb83338b50bede7939258f347aba16"
+    },
+    {
+      "bytes": 71945,
+      "path": "results/ensemble_var/CHEMBL224_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1259,
+      "sha256": "2e885fc48b73cf873fb4fe007eccacd58db99bb9372e038a5c96ce14f56e2d07"
+    },
+    {
+      "bytes": 89098,
+      "path": "results/ensemble_var/CHEMBL224_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1602,
+      "sha256": "1d4a18660d67407f656100939ef68b57b4d6814c22baf742e06b165cf92c62bc"
+    },
+    {
+      "bytes": 90458,
+      "path": "results/ensemble_var/CHEMBL224_Ki__umap__rf__sigma.parquet",
+      "rows": 1602,
+      "sha256": "7682805295fa9ec5cc57eb856a8d94630322322a858faac7102333fb5ee34fe4"
+    },
+    {
+      "bytes": 87308,
+      "path": "results/ensemble_var/CHEMBL224_Ki__umap__xgb__sigma.parquet",
+      "rows": 1602,
+      "sha256": "c03098281265913ec65536ebb094231e0040d80756d37b1b2f5add903de51523"
+    },
+    {
+      "bytes": 93421,
+      "path": "results/ensemble_var/CHEMBL226_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1655,
+      "sha256": "c158579025f6996f7047c82885db64e8a0fdb6cf0536ba96ee89e4e3045d35e3"
+    },
+    {
+      "bytes": 96220,
+      "path": "results/ensemble_var/CHEMBL226_Ki__butina__rf__sigma.parquet",
+      "rows": 1655,
+      "sha256": "1e23e755d355fd3142444975f1dcd4434b214ba25d527f30af6b0b456d101bb8"
+    },
+    {
+      "bytes": 92805,
+      "path": "results/ensemble_var/CHEMBL226_Ki__butina__xgb__sigma.parquet",
+      "rows": 1655,
+      "sha256": "e552218f1808e7b0429c5b2be23b649f74ee4056c3f343972ec6985be3c7cd58"
+    },
+    {
+      "bytes": 90932,
+      "path": "results/ensemble_var/CHEMBL226_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1648,
+      "sha256": "629e359f9f160a0361b1399adc6705d40e76a0495b27dada1ca2e30cea03f379"
+    },
+    {
+      "bytes": 93728,
+      "path": "results/ensemble_var/CHEMBL226_Ki__random__rf__sigma.parquet",
+      "rows": 1648,
+      "sha256": "faca2d9dab7363f0529c9422f87239515095456a4489db9fc195c815765aa70b"
+    },
+    {
+      "bytes": 90237,
+      "path": "results/ensemble_var/CHEMBL226_Ki__random__xgb__sigma.parquet",
+      "rows": 1648,
+      "sha256": "21a5dc735df0945e8d51d6eac1c855fb9d377eabf554c474a5d289c4ef547841"
+    },
+    {
+      "bytes": 92565,
+      "path": "results/ensemble_var/CHEMBL226_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1648,
+      "sha256": "302836f77a25e216c1c9db7abbd0f931aa7dcea8970d3319e146ffedba70aaed"
+    },
+    {
+      "bytes": 95521,
+      "path": "results/ensemble_var/CHEMBL226_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1648,
+      "sha256": "885163f3fb009e89dd61293609ae03493c701ff69410b51104098207c70de745"
+    },
+    {
+      "bytes": 92156,
+      "path": "results/ensemble_var/CHEMBL226_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1648,
+      "sha256": "7a5c75bcb9f06cc913dda939a30387cce126f97a526449a79497186ad0e89a85"
+    },
+    {
+      "bytes": 95207,
+      "path": "results/ensemble_var/CHEMBL226_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1695,
+      "sha256": "71639abebdb859aaa6e4b86f9bdf62f1abe4efb1b8802f378b5169bf3b68b081"
+    },
+    {
+      "bytes": 98209,
+      "path": "results/ensemble_var/CHEMBL226_Ki__temporal__rf__sigma.parquet",
+      "rows": 1695,
+      "sha256": "9d600c5ff9a839a37b9f6fc11dd8b8e1024e0010eff3178b710f95ec46be6264"
+    },
+    {
+      "bytes": 94698,
+      "path": "results/ensemble_var/CHEMBL226_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1695,
+      "sha256": "4e88d70a694946370ab75da224d6a18d7e5c3aea8680678a0184b48e13520f27"
+    },
+    {
+      "bytes": 95202,
+      "path": "results/ensemble_var/CHEMBL226_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1726,
+      "sha256": "360f22af74e2c6ff69db8c6764c584b26d870ba33167a005df10cbc2fbcb2d14"
+    },
+    {
+      "bytes": 98110,
+      "path": "results/ensemble_var/CHEMBL226_Ki__umap__rf__sigma.parquet",
+      "rows": 1726,
+      "sha256": "907373a55f40f84648fcb3252ab72a268921ec27be65481c199a5e36af74b4aa"
+    },
+    {
+      "bytes": 94571,
+      "path": "results/ensemble_var/CHEMBL226_Ki__umap__xgb__sigma.parquet",
+      "rows": 1726,
+      "sha256": "f9f45bc1ceb6e671c0be4acd266bec154febc4c8ebc636f6d2beeaf1c5bcba53"
+    },
+    {
+      "bytes": 87412,
+      "path": "results/ensemble_var/CHEMBL230_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1538,
+      "sha256": "ac0071f012c1454c65ef084bde3375be112c32351feb83889793d0a981fc3ec7"
+    },
+    {
+      "bytes": 90147,
+      "path": "results/ensemble_var/CHEMBL230_IC50__butina__rf__sigma.parquet",
+      "rows": 1538,
+      "sha256": "f91b9e1fa02d3400d0b497051eebe520a106eb168cc8044ee0b596f3674d0d20"
+    },
+    {
+      "bytes": 86976,
+      "path": "results/ensemble_var/CHEMBL230_IC50__butina__xgb__sigma.parquet",
+      "rows": 1538,
+      "sha256": "c24669117bb65fccf4c02586f11166134393a997d7e80da4c8585d63694854b0"
+    },
+    {
+      "bytes": 85207,
+      "path": "results/ensemble_var/CHEMBL230_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1534,
+      "sha256": "1257f10e90b3cf191519f37230c2a7bbd1daece894ea595cf29da061722a6085"
+    },
+    {
+      "bytes": 87754,
+      "path": "results/ensemble_var/CHEMBL230_IC50__random__rf__sigma.parquet",
+      "rows": 1534,
+      "sha256": "c53aa263c4f194552b14a3ad86616b6a8a0cff2c089c3caa631d906432699563"
+    },
+    {
+      "bytes": 84690,
+      "path": "results/ensemble_var/CHEMBL230_IC50__random__xgb__sigma.parquet",
+      "rows": 1534,
+      "sha256": "600fb991381eb5331d066d12f09f15e4a2069bf332bebd21b130f7c7519dee0e"
+    },
+    {
+      "bytes": 87422,
+      "path": "results/ensemble_var/CHEMBL230_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1533,
+      "sha256": "30720e55716dad62bc8fd252211d2c5f1d44cde32549a879bb407f309723370f"
+    },
+    {
+      "bytes": 90150,
+      "path": "results/ensemble_var/CHEMBL230_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1533,
+      "sha256": "8464619b942afd8d0bec3bbe4ff961064dadf30eb3b8ca91bcb3a9e95bebbf63"
+    },
+    {
+      "bytes": 87025,
+      "path": "results/ensemble_var/CHEMBL230_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1533,
+      "sha256": "ca206c4193c7c3b32a3a073bb5f68428ccc9b23f902e6c24b3cddca066179984"
+    },
+    {
+      "bytes": 88537,
+      "path": "results/ensemble_var/CHEMBL230_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1572,
+      "sha256": "231cf534cff27c35027e0992347e8cdc9c486a838e8e8e4b9085a85670d57e78"
+    },
+    {
+      "bytes": 91364,
+      "path": "results/ensemble_var/CHEMBL230_IC50__temporal__rf__sigma.parquet",
+      "rows": 1572,
+      "sha256": "8845ffbf8689ba4f46e9a5b7c5ed74d5ff2e9197189e406e5f0c257fefb824e3"
+    },
+    {
+      "bytes": 88131,
+      "path": "results/ensemble_var/CHEMBL230_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1572,
+      "sha256": "5fbd78583a4b6ce58922dce07070fead8e8da69d4cb2d5732e01c6a2d5878faf"
+    },
+    {
+      "bytes": 82146,
+      "path": "results/ensemble_var/CHEMBL230_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1453,
+      "sha256": "68a37558ebeeb20e0da80c7841d7a8376b1d49aa10c5d48f14f9704fd815f43f"
+    },
+    {
+      "bytes": 84580,
+      "path": "results/ensemble_var/CHEMBL230_IC50__umap__rf__sigma.parquet",
+      "rows": 1453,
+      "sha256": "3d8a8b86a59d00b5035fa357022daeca0a04f2a611ca48b73a994969654e4727"
+    },
+    {
+      "bytes": 81608,
+      "path": "results/ensemble_var/CHEMBL230_IC50__umap__xgb__sigma.parquet",
+      "rows": 1453,
+      "sha256": "58017d1f0691ed327d430c37799f559b2edfc79392977255000e65156da0b287"
+    },
+    {
+      "bytes": 93814,
+      "path": "results/ensemble_var/CHEMBL233_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1667,
+      "sha256": "1db57f120a2532261c30498c3a00004079f37ad9d17feebc80708cd713f40007"
+    },
+    {
+      "bytes": 94599,
+      "path": "results/ensemble_var/CHEMBL233_Ki__butina__rf__sigma.parquet",
+      "rows": 1667,
+      "sha256": "6c6ccb0fa3b97ded22ef3a514f10c9ee547835797492c64f7244421de82022ae"
+    },
+    {
+      "bytes": 91268,
+      "path": "results/ensemble_var/CHEMBL233_Ki__butina__xgb__sigma.parquet",
+      "rows": 1667,
+      "sha256": "a476f3c82bbba38641765b8a20c677aad60e44d738e8b753e1769735e3515b0f"
+    },
+    {
+      "bytes": 92700,
+      "path": "results/ensemble_var/CHEMBL233_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1686,
+      "sha256": "fa03e69a683eba33eb1ab522ab705c648f7577805bc871a409f0d4686d4bc50f"
+    },
+    {
+      "bytes": 93922,
+      "path": "results/ensemble_var/CHEMBL233_Ki__random__rf__sigma.parquet",
+      "rows": 1686,
+      "sha256": "f3ea384d134f50c7844e23081e57737276d74c9835af2654ae0460be0cfb7db8"
+    },
+    {
+      "bytes": 90685,
+      "path": "results/ensemble_var/CHEMBL233_Ki__random__xgb__sigma.parquet",
+      "rows": 1686,
+      "sha256": "2cd159dd9c9e116cb85ca4d0fe008319814fee54c5777b914687c655e7961058"
+    },
+    {
+      "bytes": 95271,
+      "path": "results/ensemble_var/CHEMBL233_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1687,
+      "sha256": "87c4c5e3f701de93691bc8347c33b574f435c2844598276eeb10ed9e4202e77d"
+    },
+    {
+      "bytes": 97529,
+      "path": "results/ensemble_var/CHEMBL233_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1687,
+      "sha256": "abe4aa10f42a3a8a8e947f2406ae98655fde5a183a7df78da4e3fdeead8f9d30"
+    },
+    {
+      "bytes": 94162,
+      "path": "results/ensemble_var/CHEMBL233_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1687,
+      "sha256": "ddec8d056f9c740eea716c7c9318fb32ed78a50fc8f1aabb9b22af04fb1be77d"
+    },
+    {
+      "bytes": 98032,
+      "path": "results/ensemble_var/CHEMBL233_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1753,
+      "sha256": "76fbeda9049e0ceb3db2088fdae2a0e27c7f7e7d810fef0957821e369aeceaee"
+    },
+    {
+      "bytes": 100308,
+      "path": "results/ensemble_var/CHEMBL233_Ki__temporal__rf__sigma.parquet",
+      "rows": 1753,
+      "sha256": "82ab8bcdeddbf071859e17e37a699e2c62d8cc5d06ba7f19ac85b1a0122a39b3"
+    },
+    {
+      "bytes": 96780,
+      "path": "results/ensemble_var/CHEMBL233_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1753,
+      "sha256": "d09981661f69e157c6f467840bb28d1eda89425e44dfd357f60e3f0d8a5aed1a"
+    },
+    {
+      "bytes": 90973,
+      "path": "results/ensemble_var/CHEMBL233_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1638,
+      "sha256": "7e38ab85ab0c320648f51f47ac3ba86e46e2abdca23eb3f0a4b04a16556b6bd7"
+    },
+    {
+      "bytes": 92287,
+      "path": "results/ensemble_var/CHEMBL233_Ki__umap__rf__sigma.parquet",
+      "rows": 1638,
+      "sha256": "4e7393a265dad11bda803d2fbcf17387382975aa6db402e5cdfc00e75d91fa7c"
+    },
+    {
+      "bytes": 89086,
+      "path": "results/ensemble_var/CHEMBL233_Ki__umap__xgb__sigma.parquet",
+      "rows": 1638,
+      "sha256": "4f09f9ea8172a17c59f41df4839587462b259623d19c3462fb6ebf7a62ea002e"
+    },
+    {
+      "bytes": 102438,
+      "path": "results/ensemble_var/CHEMBL234_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1846,
+      "sha256": "50e6b4d5ae2915a1c4f329d9d3ddce46c512f6b8a894777fac5612ba7b5361e1"
+    },
+    {
+      "bytes": 103465,
+      "path": "results/ensemble_var/CHEMBL234_Ki__butina__rf__sigma.parquet",
+      "rows": 1846,
+      "sha256": "b50036e087ba27c1444b9cdc5c7fc0983b9ee4a797238c522565f6bdad72f0db"
+    },
+    {
+      "bytes": 99886,
+      "path": "results/ensemble_var/CHEMBL234_Ki__butina__xgb__sigma.parquet",
+      "rows": 1846,
+      "sha256": "e02dbc6fae6de995169415471a346454ff99e27f384585ba1a8363bf37bc8b45"
+    },
+    {
+      "bytes": 100247,
+      "path": "results/ensemble_var/CHEMBL234_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1840,
+      "sha256": "982a43d97785403d2e62c027646025d30c5dc884fc53d8532e045e68c1c5fed6"
+    },
+    {
+      "bytes": 101855,
+      "path": "results/ensemble_var/CHEMBL234_Ki__random__rf__sigma.parquet",
+      "rows": 1840,
+      "sha256": "78ee413b00b6612576b1820fb9c4d74afc7ecc3d71d63cd9f350042a321b60e1"
+    },
+    {
+      "bytes": 98272,
+      "path": "results/ensemble_var/CHEMBL234_Ki__random__xgb__sigma.parquet",
+      "rows": 1840,
+      "sha256": "2e9d6743fc107d50045dbb0390a21a7b0cca66d0dbd97486e53ce1e3e4a5bd16"
+    },
+    {
+      "bytes": 102279,
+      "path": "results/ensemble_var/CHEMBL234_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1840,
+      "sha256": "06ed5ba06bb68e9680a7b11f3e1c75a284f3d6183e801cc351a9cf5147088cb6"
+    },
+    {
+      "bytes": 104943,
+      "path": "results/ensemble_var/CHEMBL234_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1840,
+      "sha256": "936ec2feb88653c5670fb54c1c6ef478084167501e186f36e0926d1902e5eada"
+    },
+    {
+      "bytes": 101266,
+      "path": "results/ensemble_var/CHEMBL234_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1840,
+      "sha256": "2f21dc45c7f36fddf78b7c8bc6d8f4650d28e3251873d6692ed23d3059708790"
+    },
+    {
+      "bytes": 109256,
+      "path": "results/ensemble_var/CHEMBL234_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1991,
+      "sha256": "8f9cf5af040bfff7896138d6e26109cf8725a6051e8250727a53a5c5364b5961"
+    },
+    {
+      "bytes": 111173,
+      "path": "results/ensemble_var/CHEMBL234_Ki__temporal__rf__sigma.parquet",
+      "rows": 1991,
+      "sha256": "e2699b1cb0d5f06069c4b63b425eda49e88411a6164ee300d613ffb9b42b0d67"
+    },
+    {
+      "bytes": 107216,
+      "path": "results/ensemble_var/CHEMBL234_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1991,
+      "sha256": "716150b899307bdd029c5c1b8c2266ab63071473798c113d284779d148693b2d"
+    },
+    {
+      "bytes": 96682,
+      "path": "results/ensemble_var/CHEMBL234_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1755,
+      "sha256": "30050a96e869a0037011fc705c05600b069608368a7189995235112a2a848de1"
+    },
+    {
+      "bytes": 97314,
+      "path": "results/ensemble_var/CHEMBL234_Ki__umap__rf__sigma.parquet",
+      "rows": 1755,
+      "sha256": "f1c6321d6ef38dbc64940f820960c559c03ef7e04baf31e33a128a4e3cfa1004"
+    },
+    {
+      "bytes": 93917,
+      "path": "results/ensemble_var/CHEMBL234_Ki__umap__xgb__sigma.parquet",
+      "rows": 1755,
+      "sha256": "ea256d494338de62a88bbfee6a159897f2ef9c555ab1b64cee29dbcb44a9153c"
+    },
+    {
+      "bytes": 80124,
+      "path": "results/ensemble_var/CHEMBL237_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1392,
+      "sha256": "89f845f9da0805e6b461d11658e852d1544e150b23b70a7c6cc28a64f4f56edb"
+    },
+    {
+      "bytes": 80793,
+      "path": "results/ensemble_var/CHEMBL237_Ki__butina__rf__sigma.parquet",
+      "rows": 1392,
+      "sha256": "261cc4f25be8657718a21dcc894a870a61537500a7b48e9bfa9e03453693b0d8"
+    },
+    {
+      "bytes": 78072,
+      "path": "results/ensemble_var/CHEMBL237_Ki__butina__xgb__sigma.parquet",
+      "rows": 1392,
+      "sha256": "739f0831b6251e859d6089284d5a4ed1f9cf70b6eac7cf7c2ca2a2160026c911"
+    },
+    {
+      "bytes": 79753,
+      "path": "results/ensemble_var/CHEMBL237_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1415,
+      "sha256": "8b58fe76fac9e69df0b59ce624e754fb44819b0e28d8a730e6433394dd1fde94"
+    },
+    {
+      "bytes": 80728,
+      "path": "results/ensemble_var/CHEMBL237_Ki__random__rf__sigma.parquet",
+      "rows": 1415,
+      "sha256": "cbb325ef7b414a8be88c9a3edab97e0d33e20a814448d1fded4683d04486063c"
+    },
+    {
+      "bytes": 78031,
+      "path": "results/ensemble_var/CHEMBL237_Ki__random__xgb__sigma.parquet",
+      "rows": 1415,
+      "sha256": "46e4ba3ca73d4624276bac9e14a13fc65dbee204a784114e599c338f3087db32"
+    },
+    {
+      "bytes": 82018,
+      "path": "results/ensemble_var/CHEMBL237_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1416,
+      "sha256": "b0e45bcaa246d40038ee86d1dcb2ecf66fe7257bec9ae52a697ca3d92b20a04c"
+    },
+    {
+      "bytes": 83916,
+      "path": "results/ensemble_var/CHEMBL237_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1416,
+      "sha256": "cd989e34b2786294e2ad9aabb864efc537f31447cc124fb9907df74df5faeebb"
+    },
+    {
+      "bytes": 81045,
+      "path": "results/ensemble_var/CHEMBL237_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1416,
+      "sha256": "6b6a9c01e2ae50e90705a36eb51b4d69e7cc0410b6ee71801976de70099f453c"
+    },
+    {
+      "bytes": 80567,
+      "path": "results/ensemble_var/CHEMBL237_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1390,
+      "sha256": "7d8c1319f87ef2159827072e7ba1bb153bfdbf6c764d19ab13771525d3878ede"
+    },
+    {
+      "bytes": 82395,
+      "path": "results/ensemble_var/CHEMBL237_Ki__temporal__rf__sigma.parquet",
+      "rows": 1390,
+      "sha256": "45292519732f498c58dbce73112fe8fb9bf16f51060d0c0789fbb1a89d38bcf5"
+    },
+    {
+      "bytes": 79587,
+      "path": "results/ensemble_var/CHEMBL237_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1390,
+      "sha256": "a0b79206774a24d3bc52824d67b0cefee490494baf40838e3bad0fb1a1e1d051"
+    },
+    {
+      "bytes": 78750,
+      "path": "results/ensemble_var/CHEMBL237_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1370,
+      "sha256": "2d2d7a3c83be9842cbc635117ee244569fb7423de2c35102e5e7ca459a04203d"
+    },
+    {
+      "bytes": 79573,
+      "path": "results/ensemble_var/CHEMBL237_Ki__umap__rf__sigma.parquet",
+      "rows": 1370,
+      "sha256": "5cbfb2c18962bf532db5c30fe36160a86098c92e4dbb513fb6ee08b306f13170"
+    },
+    {
+      "bytes": 76877,
+      "path": "results/ensemble_var/CHEMBL237_Ki__umap__xgb__sigma.parquet",
+      "rows": 1370,
+      "sha256": "a723e1a5c5e7725c7d48c0ba8d3c51420f2ad831538f52fe685c0c5f252bbfde"
+    },
+    {
+      "bytes": 153697,
+      "path": "results/ensemble_var/CHEMBL240_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 2901,
+      "sha256": "e3304ecd7258d0ca678e42dc27db6b962d6e2682ffeca802dd99b2aab53afff7"
+    },
+    {
+      "bytes": 69996,
+      "path": "results/ensemble_var/CHEMBL240_IC50__butina__ens_var.parquet",
+      "rows": 2901,
+      "sha256": "11ed6b2f54ffe07aff4dba5aa577763b02f9b308736735cf30a24cfe4f68d407"
+    },
+    {
+      "bytes": 158620,
+      "path": "results/ensemble_var/CHEMBL240_IC50__butina__rf__sigma.parquet",
+      "rows": 2901,
+      "sha256": "c32a4432646f3af1263b3dafb2a7eacf558226f3d08582d6c79a34acf568a6f6"
+    },
+    {
+      "bytes": 152581,
+      "path": "results/ensemble_var/CHEMBL240_IC50__butina__xgb__sigma.parquet",
+      "rows": 2901,
+      "sha256": "5148e905d4a10fcd252b5cd8fc1090f759a8d9e68b2da53a99eb89cfb386e7ca"
+    },
+    {
+      "bytes": 153480,
+      "path": "results/ensemble_var/CHEMBL240_IC50__random__dmpnn__sigma.parquet",
+      "rows": 2903,
+      "sha256": "e09263520dbab015a8f35a2e675c2c17447b62b3030d1b981acdf86cd31bfac5"
+    },
+    {
+      "bytes": 70072,
+      "path": "results/ensemble_var/CHEMBL240_IC50__random__ens_var.parquet",
+      "rows": 2903,
+      "sha256": "01db512a16e16a5e2ca2a99f14b36d0c57b350a0ff970907cc149c85eff5c506"
+    },
+    {
+      "bytes": 157434,
+      "path": "results/ensemble_var/CHEMBL240_IC50__random__rf__sigma.parquet",
+      "rows": 2903,
+      "sha256": "0493b29c10e66e99778e3ddcf4db1c8fa4ef65c076f9753597f64cecb255287a"
+    },
+    {
+      "bytes": 151622,
+      "path": "results/ensemble_var/CHEMBL240_IC50__random__xgb__sigma.parquet",
+      "rows": 2903,
+      "sha256": "501746d72710ade03973d32f00ae3ff6d598c8f234555726cf7d9cfff7f43576"
+    },
+    {
+      "bytes": 156929,
+      "path": "results/ensemble_var/CHEMBL240_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 2904,
+      "sha256": "f4d1307915573dc86fa1225573e4bb0a06f4330f62de8dd895b978a43046ea84"
+    },
+    {
+      "bytes": 69924,
+      "path": "results/ensemble_var/CHEMBL240_IC50__scaffold__ens_var.parquet",
+      "rows": 2904,
+      "sha256": "458e849202e7614820320ce63be7a3b83ecb7d157438acf85ecaab7de3abe122"
+    },
+    {
+      "bytes": 162510,
+      "path": "results/ensemble_var/CHEMBL240_IC50__scaffold__rf__sigma.parquet",
+      "rows": 2904,
+      "sha256": "743a29000ab2ff57c0fe120a3fedc5a8e61384914e6688e14170b372a9eb7568"
+    },
+    {
+      "bytes": 156519,
+      "path": "results/ensemble_var/CHEMBL240_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 2904,
+      "sha256": "e04408bf4a9d35d57d556f1857a615d72cd18b92831a903adc94eb12a2d8f278"
+    },
+    {
+      "bytes": 159649,
+      "path": "results/ensemble_var/CHEMBL240_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 3006,
+      "sha256": "3e1e4b3c2e7262968c6e3a7432b4e38ef555afee313c844fbd2ecea710ce446f"
+    },
+    {
+      "bytes": 72350,
+      "path": "results/ensemble_var/CHEMBL240_IC50__temporal__ens_var.parquet",
+      "rows": 3006,
+      "sha256": "273ffe5f5ebcddfd354aeb9cc0ad1481c2920a5581f2393985ba6a0706811cb5"
+    },
+    {
+      "bytes": 163636,
+      "path": "results/ensemble_var/CHEMBL240_IC50__temporal__rf__sigma.parquet",
+      "rows": 3006,
+      "sha256": "25f53b6b4f7ceeda6576b97b351106015567c553379544df366e2889f1c702d0"
+    },
+    {
+      "bytes": 157455,
+      "path": "results/ensemble_var/CHEMBL240_IC50__temporal__xgb__sigma.parquet",
+      "rows": 3006,
+      "sha256": "2134bfff6766190c42d956d4556adfbebd7d38298f36fa56bf237dfb7fbdd0f7"
+    },
+    {
+      "bytes": 155181,
+      "path": "results/ensemble_var/CHEMBL240_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 2986,
+      "sha256": "e37d767d4803f18a38b78357c0bac85065d90925cf04a5380a48464f2cb5fc1f"
+    },
+    {
+      "bytes": 71871,
+      "path": "results/ensemble_var/CHEMBL240_IC50__umap__ens_var.parquet",
+      "rows": 2986,
+      "sha256": "bf8bf38a3ad0cfa3df6fdf85c8b228b217c82480ba2c651023db7fb293289181"
+    },
+    {
+      "bytes": 158624,
+      "path": "results/ensemble_var/CHEMBL240_IC50__umap__rf__sigma.parquet",
+      "rows": 2986,
+      "sha256": "dcc3dcd847f9aa3530c781e82df4545a800708e9afe60c64cac6cd0b7ace3e78"
+    },
+    {
+      "bytes": 152452,
+      "path": "results/ensemble_var/CHEMBL240_IC50__umap__xgb__sigma.parquet",
+      "rows": 2986,
+      "sha256": "8d0dcd57c68298c15bb996ccb114072a9bc5365a3a78fe03ff22459f555d50c6"
+    },
+    {
+      "bytes": 82473,
+      "path": "results/ensemble_var/CHEMBL244_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1409,
+      "sha256": "41e894c31e5f41cda731f4bd841dbf88e50ff555e200a223245ae3dbd88def6a"
+    },
+    {
+      "bytes": 84237,
+      "path": "results/ensemble_var/CHEMBL244_Ki__butina__rf__sigma.parquet",
+      "rows": 1409,
+      "sha256": "e99abecc9a75387ff77cdd8078d30b2c9cb1e20c01b9e65f7215350cadd9f326"
+    },
+    {
+      "bytes": 81478,
+      "path": "results/ensemble_var/CHEMBL244_Ki__butina__xgb__sigma.parquet",
+      "rows": 1409,
+      "sha256": "a5384fa952cfc8437c92062035ff41bc47983b3d38734fea0916276ffd629be9"
+    },
+    {
+      "bytes": 80558,
+      "path": "results/ensemble_var/CHEMBL244_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1430,
+      "sha256": "a9b648361d69f0b673fae862eaec2318a1ab99396fcde2cade2aab11b9ebacc8"
+    },
+    {
+      "bytes": 82616,
+      "path": "results/ensemble_var/CHEMBL244_Ki__random__rf__sigma.parquet",
+      "rows": 1430,
+      "sha256": "14bad71eae0cb5c9c5c5742280fd69c678b810e7f405ae7c222598abdd31a913"
+    },
+    {
+      "bytes": 79792,
+      "path": "results/ensemble_var/CHEMBL244_Ki__random__xgb__sigma.parquet",
+      "rows": 1430,
+      "sha256": "a364c71b0db12ec300e3d50c4be7b7a54d429817d96cc4639f2507c5a0b52123"
+    },
+    {
+      "bytes": 82531,
+      "path": "results/ensemble_var/CHEMBL244_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1431,
+      "sha256": "b805100dd8c3c3ea05af38322a550764599f3a6a89b5469e98ab0ef6f6768204"
+    },
+    {
+      "bytes": 84818,
+      "path": "results/ensemble_var/CHEMBL244_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1431,
+      "sha256": "8137ff70a9939fbdee0f99463d1f227b8ace668805798fef237ae635f7da5e8e"
+    },
+    {
+      "bytes": 81967,
+      "path": "results/ensemble_var/CHEMBL244_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1431,
+      "sha256": "b6cca1c8a208a19b91845e564587feac686181680e61c4ea19a89b2e52a161a7"
+    },
+    {
+      "bytes": 87334,
+      "path": "results/ensemble_var/CHEMBL244_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1521,
+      "sha256": "e6c4ffd940676b210b6c9240bc0054380796ad5d8439145102e647058b8b7eb4"
+    },
+    {
+      "bytes": 89565,
+      "path": "results/ensemble_var/CHEMBL244_Ki__temporal__rf__sigma.parquet",
+      "rows": 1521,
+      "sha256": "6cc92e5986ce7b02343de64d6c27177abad5239250b9e6d8b5c954a94df59788"
+    },
+    {
+      "bytes": 86503,
+      "path": "results/ensemble_var/CHEMBL244_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1521,
+      "sha256": "4cdf8dfb7efb5d7d25bae1ec947d6154ec9c1dfe36ee27ca8ee7994dd71d634d"
+    },
+    {
+      "bytes": 83564,
+      "path": "results/ensemble_var/CHEMBL244_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1477,
+      "sha256": "c3b5b05e100345bbca260ce3cc0ad007b22e46475b67d4e296f6e4ae03723908"
+    },
+    {
+      "bytes": 85184,
+      "path": "results/ensemble_var/CHEMBL244_Ki__umap__rf__sigma.parquet",
+      "rows": 1477,
+      "sha256": "ad7253b2c2cea9a24d719d44dd790b33a7ae4b149bf99e25b81e85656dd3dfd8"
+    },
+    {
+      "bytes": 82254,
+      "path": "results/ensemble_var/CHEMBL244_Ki__umap__xgb__sigma.parquet",
+      "rows": 1477,
+      "sha256": "0c225af4eed7f92e67719c93cc01c49686b4ba13ef451bc84af43ddd11c4b82f"
+    },
+    {
+      "bytes": 101118,
+      "path": "results/ensemble_var/CHEMBL251_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1806,
+      "sha256": "831db115b535323f2b0ed8d180fe77344535a7aaa51b6441b16a3d80f321300b"
+    },
+    {
+      "bytes": 104384,
+      "path": "results/ensemble_var/CHEMBL251_Ki__butina__rf__sigma.parquet",
+      "rows": 1806,
+      "sha256": "68f6ea8bc0772439a41bc3f4130e164b4923835991c0bbbcfd292813ac8b1ae3"
+    },
+    {
+      "bytes": 100715,
+      "path": "results/ensemble_var/CHEMBL251_Ki__butina__xgb__sigma.parquet",
+      "rows": 1806,
+      "sha256": "543258d68b991c65e8f4e9b0a946ee98940912c837ff9f3ef6ab2e6bf65e2978"
+    },
+    {
+      "bytes": 98044,
+      "path": "results/ensemble_var/CHEMBL251_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1797,
+      "sha256": "f00cc48b20974a134e94ccd67b4ce67c275b533483cad38bcf218990be4604d5"
+    },
+    {
+      "bytes": 100923,
+      "path": "results/ensemble_var/CHEMBL251_Ki__random__rf__sigma.parquet",
+      "rows": 1797,
+      "sha256": "40ac4777ea552225726a843319c69793cef0a4325246ae0cdbec7aa3c680b64f"
+    },
+    {
+      "bytes": 97349,
+      "path": "results/ensemble_var/CHEMBL251_Ki__random__xgb__sigma.parquet",
+      "rows": 1797,
+      "sha256": "97be837286db3a6152ac82704ca4a62d6d7897db0bf4b3f8eb94981619d290e7"
+    },
+    {
+      "bytes": 100123,
+      "path": "results/ensemble_var/CHEMBL251_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1799,
+      "sha256": "71144814a171b443b710e1ad0df532d8336eaf2c76574e2ef3182d9961f96d89"
+    },
+    {
+      "bytes": 103391,
+      "path": "results/ensemble_var/CHEMBL251_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1799,
+      "sha256": "e70a26db17457eec4a1c5f392dc41423c4734bb58d60ecd1cf437dd6ee4d3b9d"
+    },
+    {
+      "bytes": 99734,
+      "path": "results/ensemble_var/CHEMBL251_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1799,
+      "sha256": "23c07f42c524704980882286cbcb61a612cd16d86f174d20fa08667eff30c63a"
+    },
+    {
+      "bytes": 104690,
+      "path": "results/ensemble_var/CHEMBL251_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1885,
+      "sha256": "6bb5f1e787ee1bca1ce424e1ad732cd1e6282ae11d081d15fbcc0c2e469fdd57"
+    },
+    {
+      "bytes": 108078,
+      "path": "results/ensemble_var/CHEMBL251_Ki__temporal__rf__sigma.parquet",
+      "rows": 1885,
+      "sha256": "b249c026c9ddba16f5280cd57172b105851d8a39cd1b66488f43e210750cc99d"
+    },
+    {
+      "bytes": 104073,
+      "path": "results/ensemble_var/CHEMBL251_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1885,
+      "sha256": "6a0fbf059a1f6337029d7c93a8ef41ee07719f7aef6b612678e04b209a4d0d04"
+    },
+    {
+      "bytes": 100544,
+      "path": "results/ensemble_var/CHEMBL251_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1838,
+      "sha256": "ecd9b7158b6eb10648b4f4b3523682de08f109a16310f16b9b7b53ea39b97236"
+    },
+    {
+      "bytes": 103637,
+      "path": "results/ensemble_var/CHEMBL251_Ki__umap__rf__sigma.parquet",
+      "rows": 1838,
+      "sha256": "3623cb896305f2532d6196ea1c04efc6974c1876e841f6c8dbe23be7f32380b1"
+    },
+    {
+      "bytes": 99885,
+      "path": "results/ensemble_var/CHEMBL251_Ki__umap__xgb__sigma.parquet",
+      "rows": 1838,
+      "sha256": "7a620aa4721f4c94abdecfed2712f9e6237ae6bc527b017ba1dd9f7ac2498235"
+    },
+    {
+      "bytes": 87354,
+      "path": "results/ensemble_var/CHEMBL253_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 1541,
+      "sha256": "ceb987af99a577f928531dc21ea21fbecb3e1b3625e0033522591495ec2746cf"
+    },
+    {
+      "bytes": 89365,
+      "path": "results/ensemble_var/CHEMBL253_Ki__butina__rf__sigma.parquet",
+      "rows": 1541,
+      "sha256": "c5066bbdb0948cf8e33c43b66057cfe9ecd0725ae06eaf7c192255dc138fc645"
+    },
+    {
+      "bytes": 86322,
+      "path": "results/ensemble_var/CHEMBL253_Ki__butina__xgb__sigma.parquet",
+      "rows": 1541,
+      "sha256": "3fe6d11f0746c7abe21d2948f192aceb05c4352f8172f7cb1020f814f4d1216c"
+    },
+    {
+      "bytes": 85181,
+      "path": "results/ensemble_var/CHEMBL253_Ki__random__dmpnn__sigma.parquet",
+      "rows": 1536,
+      "sha256": "19f77d5e3c7c6e891e013e68f8e766709897c27d09016dd4b4a048bf7472d806"
+    },
+    {
+      "bytes": 87121,
+      "path": "results/ensemble_var/CHEMBL253_Ki__random__rf__sigma.parquet",
+      "rows": 1536,
+      "sha256": "a0bf08bb684340f445d3adb90f5fea2bfd8be7794c948658babc00e4e9599b16"
+    },
+    {
+      "bytes": 84042,
+      "path": "results/ensemble_var/CHEMBL253_Ki__random__xgb__sigma.parquet",
+      "rows": 1536,
+      "sha256": "5b94a43192f4f51c925625292f890483ba14cd09c402863c98b0f5273ef5ba98"
+    },
+    {
+      "bytes": 86685,
+      "path": "results/ensemble_var/CHEMBL253_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 1535,
+      "sha256": "104777989165b77b17264eb503873cc33ac19c369ace9b2c847a7b57125255eb"
+    },
+    {
+      "bytes": 89162,
+      "path": "results/ensemble_var/CHEMBL253_Ki__scaffold__rf__sigma.parquet",
+      "rows": 1535,
+      "sha256": "c406e19b8ea0fe819bedc07628883748ebfe0beccf08780317002bf0358d6375"
+    },
+    {
+      "bytes": 85996,
+      "path": "results/ensemble_var/CHEMBL253_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 1535,
+      "sha256": "24b5dd0877ab276b5a06789e4668b97f2abd34b3491b2eff10a57aa7d3c2a9a3"
+    },
+    {
+      "bytes": 76732,
+      "path": "results/ensemble_var/CHEMBL253_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 1320,
+      "sha256": "5e7da3b699f4cfac0716de637fc59b7a3b9938abe46e928bc05a3e5a959dbc6d"
+    },
+    {
+      "bytes": 78307,
+      "path": "results/ensemble_var/CHEMBL253_Ki__temporal__rf__sigma.parquet",
+      "rows": 1320,
+      "sha256": "cc28f1e021f4b595697638696e9338348f8424d05722f59ff00dfe03b0360bc3"
+    },
+    {
+      "bytes": 75711,
+      "path": "results/ensemble_var/CHEMBL253_Ki__temporal__xgb__sigma.parquet",
+      "rows": 1320,
+      "sha256": "8cdff6769d6caa88792597278ee7c60f6e5798f1235088d48723399ca10f8612"
+    },
+    {
+      "bytes": 81767,
+      "path": "results/ensemble_var/CHEMBL253_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 1452,
+      "sha256": "d0aa53ff885109693e76f8022e402d815507fa3ecd7462f75cd36349de72bb27"
+    },
+    {
+      "bytes": 83901,
+      "path": "results/ensemble_var/CHEMBL253_Ki__umap__rf__sigma.parquet",
+      "rows": 1452,
+      "sha256": "08172423b36cd761148cec6bb2c11c597d742a53168c9b19d04deea6f4989887"
+    },
+    {
+      "bytes": 80893,
+      "path": "results/ensemble_var/CHEMBL253_Ki__umap__xgb__sigma.parquet",
+      "rows": 1452,
+      "sha256": "f7212889befe7451b46e2328c6668fccfd8c63ad868cd69284f84e0b5be04271"
+    },
+    {
+      "bytes": 89569,
+      "path": "results/ensemble_var/CHEMBL260_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1563,
+      "sha256": "6cae94bc8efc9de9890f5b0f684a0abc5d761f3a509c38a3164417f0dc67fcec"
+    },
+    {
+      "bytes": 92074,
+      "path": "results/ensemble_var/CHEMBL260_IC50__butina__rf__sigma.parquet",
+      "rows": 1563,
+      "sha256": "7eb3a3e1495000b5f7974a3c3a04eeccabeca1e1131c624e867a15eb3decdc6e"
+    },
+    {
+      "bytes": 88886,
+      "path": "results/ensemble_var/CHEMBL260_IC50__butina__xgb__sigma.parquet",
+      "rows": 1563,
+      "sha256": "3caa4c076da5c4ac84e24840d97fd15b3ed3fbd7413ba618bfa8e1078baaea98"
+    },
+    {
+      "bytes": 87778,
+      "path": "results/ensemble_var/CHEMBL260_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1576,
+      "sha256": "c70c079227aba457b2ee2e16e78949ef2d2ce3a0a34c4d4fcd6c09e0aece18d7"
+    },
+    {
+      "bytes": 90353,
+      "path": "results/ensemble_var/CHEMBL260_IC50__random__rf__sigma.parquet",
+      "rows": 1576,
+      "sha256": "d2df6eac3eddf8f7b950bce675c1aade89243df8efa1395cd4fda8bafa6d048f"
+    },
+    {
+      "bytes": 87217,
+      "path": "results/ensemble_var/CHEMBL260_IC50__random__xgb__sigma.parquet",
+      "rows": 1576,
+      "sha256": "d080a047962bddfdeabbbc3e56e2b62c1f4d2dba7e80b20f247d2b8348b6b9ca"
+    },
+    {
+      "bytes": 90108,
+      "path": "results/ensemble_var/CHEMBL260_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1577,
+      "sha256": "4e66f116a65273d78f9a0c666d6ceeb751a18bc74a6d6056a29e2109b1e67c17"
+    },
+    {
+      "bytes": 92952,
+      "path": "results/ensemble_var/CHEMBL260_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1577,
+      "sha256": "a52cfa0d49fc922451905c8fde92333442ee1ffd21accb5f0117fcef97508586"
+    },
+    {
+      "bytes": 89742,
+      "path": "results/ensemble_var/CHEMBL260_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1577,
+      "sha256": "291525b5d18547a2283196129d9b3e286da03a7c6a17058652f593196b61cbcc"
+    },
+    {
+      "bytes": 85147,
+      "path": "results/ensemble_var/CHEMBL260_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1495,
+      "sha256": "3969caca4879e57fffaa5c08cad1daeecf6f3ab48048ebd1a932f2ef8c92b57b"
+    },
+    {
+      "bytes": 87624,
+      "path": "results/ensemble_var/CHEMBL260_IC50__temporal__rf__sigma.parquet",
+      "rows": 1495,
+      "sha256": "05af64f13442c605fd5d3f85b060ca56adb1a544131f12291d76e9a6dddef21f"
+    },
+    {
+      "bytes": 84588,
+      "path": "results/ensemble_var/CHEMBL260_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1495,
+      "sha256": "54f615d07f39b0c5204f7ebf976808627f46154a6ecaf3ce35b7cde6b5a573c1"
+    },
+    {
+      "bytes": 92958,
+      "path": "results/ensemble_var/CHEMBL260_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1655,
+      "sha256": "b53dcb94c81e07b8f5d7d504274f788efa029778b562989192c92195c8519c4d"
+    },
+    {
+      "bytes": 95937,
+      "path": "results/ensemble_var/CHEMBL260_IC50__umap__rf__sigma.parquet",
+      "rows": 1655,
+      "sha256": "097ff2ccae84ee841dd3f967a1d0b2904c330ed6d81706367d52af657ed718d4"
+    },
+    {
+      "bytes": 92558,
+      "path": "results/ensemble_var/CHEMBL260_IC50__umap__xgb__sigma.parquet",
+      "rows": 1655,
+      "sha256": "749f11c7d0e692e91937e793287eb2f8809c8c82f65240305f7dfa4c88e6bed4"
+    },
+    {
+      "bytes": 135576,
+      "path": "results/ensemble_var/CHEMBL261_Ki__butina__dmpnn__sigma.parquet",
+      "rows": 2515,
+      "sha256": "bafc87809491342ddcc72e0e813c9732bf2fe770c765e4acd719d726001c1ad4"
+    },
+    {
+      "bytes": 139493,
+      "path": "results/ensemble_var/CHEMBL261_Ki__butina__rf__sigma.parquet",
+      "rows": 2515,
+      "sha256": "e18dfd3f72b8f8218b010d392c4ff4f26996402011cd4a9f933d3e55b9c3c910"
+    },
+    {
+      "bytes": 134361,
+      "path": "results/ensemble_var/CHEMBL261_Ki__butina__xgb__sigma.parquet",
+      "rows": 2515,
+      "sha256": "699784bf2fdfe816abf1c12bf037956daeb7b744622613c405d6abe67e78b681"
+    },
+    {
+      "bytes": 133107,
+      "path": "results/ensemble_var/CHEMBL261_Ki__random__dmpnn__sigma.parquet",
+      "rows": 2525,
+      "sha256": "bde32f717bb7099743be03d3391defa1c82a669387896cd3605a49a916127d0e"
+    },
+    {
+      "bytes": 136257,
+      "path": "results/ensemble_var/CHEMBL261_Ki__random__rf__sigma.parquet",
+      "rows": 2525,
+      "sha256": "09ddca6c60b9857050b299d559f93b79a15d64f13f9c724e7f45a310aaf83679"
+    },
+    {
+      "bytes": 131293,
+      "path": "results/ensemble_var/CHEMBL261_Ki__random__xgb__sigma.parquet",
+      "rows": 2525,
+      "sha256": "639177dde5ade63b09206f01043551c8e69d955117505cd36684e901f3bc4d3a"
+    },
+    {
+      "bytes": 135117,
+      "path": "results/ensemble_var/CHEMBL261_Ki__scaffold__dmpnn__sigma.parquet",
+      "rows": 2524,
+      "sha256": "73fb1ab6870ead843a58a51050e06b91959a9b39e23fa0216306680fa9c6f71c"
+    },
+    {
+      "bytes": 138428,
+      "path": "results/ensemble_var/CHEMBL261_Ki__scaffold__rf__sigma.parquet",
+      "rows": 2524,
+      "sha256": "741fba3566b4d237f95c8299ff0a3644303dbe7a820896ecb54c2e537cae0884"
+    },
+    {
+      "bytes": 133346,
+      "path": "results/ensemble_var/CHEMBL261_Ki__scaffold__xgb__sigma.parquet",
+      "rows": 2524,
+      "sha256": "0c3923969ed7d1dca597362f9df7fe67664387304a3a9d5ec90888a3c79cbb37"
+    },
+    {
+      "bytes": 139375,
+      "path": "results/ensemble_var/CHEMBL261_Ki__temporal__dmpnn__sigma.parquet",
+      "rows": 2639,
+      "sha256": "c1904dfaab720b7b37ac734879b79942c278c802009d970cef63dc10c094ca50"
+    },
+    {
+      "bytes": 143315,
+      "path": "results/ensemble_var/CHEMBL261_Ki__temporal__rf__sigma.parquet",
+      "rows": 2639,
+      "sha256": "5ce03fdf5448e3286e943935554edb155681c91648310393bf14db0feb5ece93"
+    },
+    {
+      "bytes": 137936,
+      "path": "results/ensemble_var/CHEMBL261_Ki__temporal__xgb__sigma.parquet",
+      "rows": 2639,
+      "sha256": "35b548afb0e2f603f90cb770262d936d68159f419297082b472ae9aefe5688a6"
+    },
+    {
+      "bytes": 124643,
+      "path": "results/ensemble_var/CHEMBL261_Ki__umap__dmpnn__sigma.parquet",
+      "rows": 2331,
+      "sha256": "f843c49adb82c04205306ca2926bb320b27d6554a170cef51685e6843b3d583e"
+    },
+    {
+      "bytes": 128208,
+      "path": "results/ensemble_var/CHEMBL261_Ki__umap__rf__sigma.parquet",
+      "rows": 2331,
+      "sha256": "b765c3d4cc3d4e1645b570cd864c74991dec9b848c2870ea543e3d4d3141b709"
+    },
+    {
+      "bytes": 123456,
+      "path": "results/ensemble_var/CHEMBL261_Ki__umap__xgb__sigma.parquet",
+      "rows": 2331,
+      "sha256": "52d669f2c6481e7fe1bb83a88fb97d6c7f3b8c032159fe757fb6b32f0585d5d5"
+    },
+    {
+      "bytes": 167415,
+      "path": "results/ensemble_var/CHEMBL279_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 3094,
+      "sha256": "9353405e50a8cb3f985b680d00fd079275163ee93b1c6b666f14351fdc1933b7"
+    },
+    {
+      "bytes": 74423,
+      "path": "results/ensemble_var/CHEMBL279_IC50__butina__ens_var.parquet",
+      "rows": 3094,
+      "sha256": "3b888caf56633583f6de90e0f175b59a09a88758e6506baaec61c1f2ae7992de"
+    },
+    {
+      "bytes": 172953,
+      "path": "results/ensemble_var/CHEMBL279_IC50__butina__rf__sigma.parquet",
+      "rows": 3094,
+      "sha256": "0736457c658eb5d26b7bf02f74cc71fe20f58b4116d8e2e921b026abd44b2bd8"
+    },
+    {
+      "bytes": 166634,
+      "path": "results/ensemble_var/CHEMBL279_IC50__butina__xgb__sigma.parquet",
+      "rows": 3094,
+      "sha256": "3d52130408704df006a4a36782b2300400f4f53634989c619a9a49b6cde3e4e9"
+    },
+    {
+      "bytes": 163245,
+      "path": "results/ensemble_var/CHEMBL279_IC50__random__dmpnn__sigma.parquet",
+      "rows": 3101,
+      "sha256": "5bcae8f5be4e259d90dfc0f5038e2015f439023271e91fa92c7348ad27f23888"
+    },
+    {
+      "bytes": 74611,
+      "path": "results/ensemble_var/CHEMBL279_IC50__random__ens_var.parquet",
+      "rows": 3101,
+      "sha256": "1d9a9fc7167fbfa04f75df79f6a1df4a7e7d7c79b4e9be5f5ad73ecac44d8115"
+    },
+    {
+      "bytes": 169032,
+      "path": "results/ensemble_var/CHEMBL279_IC50__random__rf__sigma.parquet",
+      "rows": 3101,
+      "sha256": "9622ab9c8f663c4e51d22759018b131888767b7dc5a85b004cf5ba59dd26c5b0"
+    },
+    {
+      "bytes": 162707,
+      "path": "results/ensemble_var/CHEMBL279_IC50__random__xgb__sigma.parquet",
+      "rows": 3101,
+      "sha256": "8ad09781f4db055c888f53d1b68c6f8b57906a9fb4ed51bfae137a1826602178"
+    },
+    {
+      "bytes": 167262,
+      "path": "results/ensemble_var/CHEMBL279_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 3102,
+      "sha256": "cb82052ed937771c265d0217624b5ca4cbedd9ee061cb26702ff8ff70558554e"
+    },
+    {
+      "bytes": 74513,
+      "path": "results/ensemble_var/CHEMBL279_IC50__scaffold__ens_var.parquet",
+      "rows": 3102,
+      "sha256": "957f36efea89d249bdfa572242e81f80b6d7c74779d3ef7ecd0a32599a11d8aa"
+    },
+    {
+      "bytes": 173220,
+      "path": "results/ensemble_var/CHEMBL279_IC50__scaffold__rf__sigma.parquet",
+      "rows": 3102,
+      "sha256": "bb317fa1067971b6fa188a7d4924c7be39dba66588d922b7d1acdec93aece3f8"
+    },
+    {
+      "bytes": 166844,
+      "path": "results/ensemble_var/CHEMBL279_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 3102,
+      "sha256": "1b82ea7652a48a8a64e38d03d64e4727d6869a98189091c612e401417d39d85b"
+    },
+    {
+      "bytes": 177656,
+      "path": "results/ensemble_var/CHEMBL279_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 3336,
+      "sha256": "52bc6dbbaa40fc118f2ee28192837ea746dc303ee28dedf7ee62254987998be5"
+    },
+    {
+      "bytes": 79878,
+      "path": "results/ensemble_var/CHEMBL279_IC50__temporal__ens_var.parquet",
+      "rows": 3336,
+      "sha256": "13a99869a6c293b2328d98bfb6e6b61f63756fceb571880f704d1c167bf4b67e"
+    },
+    {
+      "bytes": 183851,
+      "path": "results/ensemble_var/CHEMBL279_IC50__temporal__rf__sigma.parquet",
+      "rows": 3336,
+      "sha256": "a741c33602cab026870b91050231f0d3bbe9df66fec7bee35c6e186fbb0c0445"
+    },
+    {
+      "bytes": 176900,
+      "path": "results/ensemble_var/CHEMBL279_IC50__temporal__xgb__sigma.parquet",
+      "rows": 3336,
+      "sha256": "d8e760548bb8af6dd5f7350b8fafbff2c3ab1e9dcf8297d2be9e51c484e735c8"
+    },
+    {
+      "bytes": 172087,
+      "path": "results/ensemble_var/CHEMBL279_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 3273,
+      "sha256": "13c06bb3e534123e441c2b84f9d09cf760624478ffaacaf3194470abcee24ee3"
+    },
+    {
+      "bytes": 78446,
+      "path": "results/ensemble_var/CHEMBL279_IC50__umap__ens_var.parquet",
+      "rows": 3273,
+      "sha256": "49c184af85d268170cc89dfda75a25e621cc293a67f2aa9338f8ce71e07bb794"
+    },
+    {
+      "bytes": 177894,
+      "path": "results/ensemble_var/CHEMBL279_IC50__umap__rf__sigma.parquet",
+      "rows": 3273,
+      "sha256": "2aad6f1f638e66482d99a8a21adbe640c8c0bb3fdd0a7ac666f4e45fc16bc205"
+    },
+    {
+      "bytes": 171018,
+      "path": "results/ensemble_var/CHEMBL279_IC50__umap__xgb__sigma.parquet",
+      "rows": 3273,
+      "sha256": "79787315df9b6b0ede28d1cd481cd71d188c6b5ea9e7e9681e4cae73badaa9c4"
+    },
+    {
+      "bytes": 85214,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1500,
+      "sha256": "d304c9c8602490810ddc1965480515a750c39aef4851ca22b5a940112da74547"
+    },
+    {
+      "bytes": 86445,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__butina__rf__sigma.parquet",
+      "rows": 1500,
+      "sha256": "2550b723cf920a5fd5e037c6fcca3767194bbcab863ba9b430046d2d40b6780c"
+    },
+    {
+      "bytes": 83518,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__butina__xgb__sigma.parquet",
+      "rows": 1500,
+      "sha256": "5fcf9976c9a78d383853e3d9f8615b43552a8dcff388150c4274a462dc2f8b71"
+    },
+    {
+      "bytes": 84365,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1554,
+      "sha256": "24d7b27d2fba4f9f75459afa0f6a4f8ca578c52b396111a508d97273dcdc38cd"
+    },
+    {
+      "bytes": 83572,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__random__rf__sigma.parquet",
+      "rows": 1554,
+      "sha256": "a9af1feab14c532017928e2e3ee35abc55bea241dd8f621f7285ad35afbf8a2f"
+    },
+    {
+      "bytes": 80786,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__random__xgb__sigma.parquet",
+      "rows": 1554,
+      "sha256": "75a14f597e20b211813420c9c2c8f5df0ff49f8d57fcb5a6e4e391d5a4bac10a"
+    },
+    {
+      "bytes": 87405,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1553,
+      "sha256": "9c9ba9b8fadef8551b9bde05bd87cc678b976e59bd1293ffe167059f64260859"
+    },
+    {
+      "bytes": 88727,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1553,
+      "sha256": "6ba6812ef175e7295e179cab5d2178da5cf8673639d24b8db51f40c328d08583"
+    },
+    {
+      "bytes": 85754,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1553,
+      "sha256": "fc585dcd9aea8cffe19620ac0b1689dfde84bebdd3c8c4d201856db4c8a41a4f"
+    },
+    {
+      "bytes": 112833,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 2092,
+      "sha256": "265040b4007c06fa1748ac2ab6f2860f870093cf429e55e87c3b0d3713f55675"
+    },
+    {
+      "bytes": 113413,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__temporal__rf__sigma.parquet",
+      "rows": 2092,
+      "sha256": "5ae67aaa58719c141a23f589c590c5a709d0cc5a00fc839932859d5742001176"
+    },
+    {
+      "bytes": 109332,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__temporal__xgb__sigma.parquet",
+      "rows": 2092,
+      "sha256": "6b8e2688bd3e5d14515b9de5fc4b5bf5fa33a8f45019874a38410aa5623bb954"
+    },
+    {
+      "bytes": 90002,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1617,
+      "sha256": "53ac5d3240eb0d38eb29bc66a1a799b202ad5153f2d85f18210fe1dbe01079af"
+    },
+    {
+      "bytes": 90909,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__umap__rf__sigma.parquet",
+      "rows": 1617,
+      "sha256": "223fc23154cdfce66a7d481898d236acc14aa33b6c199a393ce88061c2ac6581"
+    },
+    {
+      "bytes": 87773,
+      "path": "results/ensemble_var/CHEMBL2835_IC50__umap__xgb__sigma.parquet",
+      "rows": 1617,
+      "sha256": "2bd9f4059eacd3b56d145ccbd7183cd8c97defa5f161401d06cfeded35e5bffd"
+    },
+    {
+      "bytes": 88476,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1544,
+      "sha256": "b34ae07e1045a93b6d9cb32d8f9027cfdcc116120f6fef1696c538e97a1871d4"
+    },
+    {
+      "bytes": 90528,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__butina__rf__sigma.parquet",
+      "rows": 1544,
+      "sha256": "2ea51783d4522f746e21423b3b1805d632d8a84b7a053953d41ae409e52c4bfd"
+    },
+    {
+      "bytes": 87446,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__butina__xgb__sigma.parquet",
+      "rows": 1544,
+      "sha256": "47bbd7a4957d3d7394e607e4ae05ccb6627adf7d1f9f78c464dde0098efd8b2d"
+    },
+    {
+      "bytes": 87658,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1584,
+      "sha256": "e3ece1ac748422eef9e37f270f9d565da3f6be7c68f92a66140b09bf7d74858b"
+    },
+    {
+      "bytes": 89489,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__random__rf__sigma.parquet",
+      "rows": 1584,
+      "sha256": "3b67ff30e414f7179437f111521af3e0223d7854bda47cbce8ec515dfec2f38d"
+    },
+    {
+      "bytes": 86406,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__random__xgb__sigma.parquet",
+      "rows": 1584,
+      "sha256": "587ae6afc73acd4a2d28732480299c1c0d234008013325a83d3b465f3dd97773"
+    },
+    {
+      "bytes": 90068,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1585,
+      "sha256": "eea5e0df682c8bb42632ec238ff9253bc0bfb3c2c231cc608faf4f59412ba99d"
+    },
+    {
+      "bytes": 92414,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1585,
+      "sha256": "031f39e7767cabfc0a06588462f3b0a3d7e5d13bbc8d650442b3beb12dded0ab"
+    },
+    {
+      "bytes": 89260,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1585,
+      "sha256": "a461915034eceb7d8a73166a534355a5765245ede5a1b4cde22ab3394020d737"
+    },
+    {
+      "bytes": 101465,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1839,
+      "sha256": "1c3a8f9d66df4f0fb5d6e7900272a5122b9878c5153adaa48d6bf4e6e09f6fb0"
+    },
+    {
+      "bytes": 103699,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__temporal__rf__sigma.parquet",
+      "rows": 1839,
+      "sha256": "8e74818d42fd82fc561d3c51554f9c6661535b53bc8033bb6bc80cb1e5b3419a"
+    },
+    {
+      "bytes": 100069,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1839,
+      "sha256": "a6c1ecc80210e31a6fc20cda68b3fc086523d47a2a4e3f44bf2820eafdf0c686"
+    },
+    {
+      "bytes": 89854,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1591,
+      "sha256": "55ea8777eb11f8cc1981b7ef2b78a2181dd89e5ddc4ed8f6b5cd65ad4b088e90"
+    },
+    {
+      "bytes": 91574,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__umap__rf__sigma.parquet",
+      "rows": 1591,
+      "sha256": "a0b0ce43804fcc19b57d189fbd4f5b8890e3af21110b9b4109e4e7986192cdcc"
+    },
+    {
+      "bytes": 88382,
+      "path": "results/ensemble_var/CHEMBL2842_IC50__umap__xgb__sigma.parquet",
+      "rows": 1591,
+      "sha256": "c0e1da37bcd984e9f7e32ab49c78ecaef2fe8d93d4aab7f754af2c9a93dce969"
+    },
+    {
+      "bytes": 83005,
+      "path": "results/ensemble_var/CHEMBL284_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1440,
+      "sha256": "912e4c1ff6db37a8ccda536ff0e0f591b07f6a06fa49b4b3204fb07e43c3baac"
+    },
+    {
+      "bytes": 84283,
+      "path": "results/ensemble_var/CHEMBL284_IC50__butina__rf__sigma.parquet",
+      "rows": 1440,
+      "sha256": "a1f03383de4d1c57fafddb2ce0d52ccb42212b5db6b9605509d571bdb2b17a0e"
+    },
+    {
+      "bytes": 81414,
+      "path": "results/ensemble_var/CHEMBL284_IC50__butina__xgb__sigma.parquet",
+      "rows": 1440,
+      "sha256": "a517ef1bffe45b8d931ef1457b217e990f6ceef30312c6d56e027f8807ce646d"
+    },
+    {
+      "bytes": 81409,
+      "path": "results/ensemble_var/CHEMBL284_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1458,
+      "sha256": "9761b8f761a038a5c0e271078b15d1a6a7fb339319a14e646d77e619002da3ac"
+    },
+    {
+      "bytes": 82517,
+      "path": "results/ensemble_var/CHEMBL284_IC50__random__rf__sigma.parquet",
+      "rows": 1458,
+      "sha256": "f9f25a082fb773678093846b7c5a0dcf419ed2c63432232058a68010475671cb"
+    },
+    {
+      "bytes": 79666,
+      "path": "results/ensemble_var/CHEMBL284_IC50__random__xgb__sigma.parquet",
+      "rows": 1458,
+      "sha256": "c4c067efd06fd766a21a4ea1c67a15cfec57878b5e59e8abfe1e5adb8bf58dd6"
+    },
+    {
+      "bytes": 83496,
+      "path": "results/ensemble_var/CHEMBL284_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1460,
+      "sha256": "1658af7cc19c70e0a6675304eab9539077886e4942fa17e881e7a65db199df23"
+    },
+    {
+      "bytes": 85753,
+      "path": "results/ensemble_var/CHEMBL284_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1460,
+      "sha256": "6af27c0124ad8183e7184faf042127bd4a6e742ae1c1a0fd22c541302f98c029"
+    },
+    {
+      "bytes": 82821,
+      "path": "results/ensemble_var/CHEMBL284_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1460,
+      "sha256": "7261249e969a368e2b80fc6ce28845b77ae1116ef15b12b9d35c86dbdf3a8252"
+    },
+    {
+      "bytes": 76737,
+      "path": "results/ensemble_var/CHEMBL284_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1311,
+      "sha256": "24d064c118ba04d606e67e9008650e352d0fc83bd3eabf42e9ff80400f9eed47"
+    },
+    {
+      "bytes": 78211,
+      "path": "results/ensemble_var/CHEMBL284_IC50__temporal__rf__sigma.parquet",
+      "rows": 1311,
+      "sha256": "44d386f671df310c33b787c4a8212c2a130994bd6fb8c40a772b5cff502a33d5"
+    },
+    {
+      "bytes": 75649,
+      "path": "results/ensemble_var/CHEMBL284_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1311,
+      "sha256": "afbd795965f1a657ae46aaa03cf3f0e74fc4a44740411bfe38dc7fabb08a4eeb"
+    },
+    {
+      "bytes": 78517,
+      "path": "results/ensemble_var/CHEMBL284_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1367,
+      "sha256": "d08cd02b187aa68d0fe3a49e75cb131f2321cadc70c91db9dbcd797db56f0e7d"
+    },
+    {
+      "bytes": 80125,
+      "path": "results/ensemble_var/CHEMBL284_IC50__umap__rf__sigma.parquet",
+      "rows": 1367,
+      "sha256": "3ac9761d92b4a37246d771ac64f52974e060ce6c6c5b336e49c3500094ac8f1f"
+    },
+    {
+      "bytes": 77447,
+      "path": "results/ensemble_var/CHEMBL284_IC50__umap__xgb__sigma.parquet",
+      "rows": 1367,
+      "sha256": "3ee44941edcea90587eb20ef3fe35425f8905a1dd25178fe9a8c209c336078ce"
+    },
+    {
+      "bytes": 107602,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1959,
+      "sha256": "b3ad331a09d0165a7933061817cdb118da45738892b3c7b100ff20d92da107cf"
+    },
+    {
+      "bytes": 109853,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__butina__rf__sigma.parquet",
+      "rows": 1959,
+      "sha256": "d9fbb34348cd49926213e03be87a4fab2417c1f2ebd6ba81d18a830d2adc4bb7"
+    },
+    {
+      "bytes": 105926,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__butina__xgb__sigma.parquet",
+      "rows": 1959,
+      "sha256": "e5e5b5a8b04c1ded96f573e52f1db19ad9c8bc121a4843996010e97212176b4e"
+    },
+    {
+      "bytes": 105566,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1985,
+      "sha256": "27d494c35c5a405a3d66dc510157a131ff28742d8b09d398b9137088622a869d"
+    },
+    {
+      "bytes": 106321,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__random__rf__sigma.parquet",
+      "rows": 1985,
+      "sha256": "51935cf6b0c15b10f9658380e798f7d0c92bfbede47fda0079c57428493c7e34"
+    },
+    {
+      "bytes": 102600,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__random__xgb__sigma.parquet",
+      "rows": 1985,
+      "sha256": "c4464f8de0707ead1f9f49f825497a2f24247833b5470b50bb8df44602d5c3ff"
+    },
+    {
+      "bytes": 108578,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1984,
+      "sha256": "0dc43505df975eddc113d5b772f1e688a1a7f96168b7c9ff26f1c41a00886337"
+    },
+    {
+      "bytes": 111178,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1984,
+      "sha256": "76f122a438e76998cbfc6445c838707d7a6cabcfd5e2c39cee724a3d3bc0b75b"
+    },
+    {
+      "bytes": 107274,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1984,
+      "sha256": "d8351d9ee1f0582e26f9b5ae6c4cdf2cc8cae4e65c8ea184f2ddb354f159cb80"
+    },
+    {
+      "bytes": 113291,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 2116,
+      "sha256": "49cc1eba5d686753aabf4b2808cf11ab0d4b3856288743806950753adfe712bb"
+    },
+    {
+      "bytes": 114460,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__temporal__rf__sigma.parquet",
+      "rows": 2116,
+      "sha256": "6447788a6ee22b7c143600d80ed5ed47edf0b80178f55f55833203f3cd575b65"
+    },
+    {
+      "bytes": 110262,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__temporal__xgb__sigma.parquet",
+      "rows": 2116,
+      "sha256": "9e25ad2f4a0b4dc0ed555c70dbb45694b31f793cafe883746198bddcb0d71e50"
+    },
+    {
+      "bytes": 102981,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1911,
+      "sha256": "a0668fff148f677ebe7ff607de04e1afa505aa1689e8543be99a168c74b7a328"
+    },
+    {
+      "bytes": 104614,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__umap__rf__sigma.parquet",
+      "rows": 1911,
+      "sha256": "f0f8fdfd20d74bdff0d39979df7e4f045d8e50fe5b8153f7b35ffdae8553ddbb"
+    },
+    {
+      "bytes": 100752,
+      "path": "results/ensemble_var/CHEMBL2971_IC50__umap__xgb__sigma.parquet",
+      "rows": 1911,
+      "sha256": "68e26dd790885c6d7ffa63e06ce123e659c67751acb48827cf9eadcb29edb4cc"
+    },
+    {
+      "bytes": 133415,
+      "path": "results/ensemble_var/CHEMBL325_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 2436,
+      "sha256": "6e27fe976b9f6cb5bb24b488b83ae1492f982083e8864b251a810d65ddda1b72"
+    },
+    {
+      "bytes": 137355,
+      "path": "results/ensemble_var/CHEMBL325_IC50__butina__rf__sigma.parquet",
+      "rows": 2436,
+      "sha256": "3624984dd9a493cd48c0a89d3e998e21ef9b0f06e40d8f722df087767017ef32"
+    },
+    {
+      "bytes": 132360,
+      "path": "results/ensemble_var/CHEMBL325_IC50__butina__xgb__sigma.parquet",
+      "rows": 2436,
+      "sha256": "e578dc54924c425c4eb73b8472e34596084cdd4e96e8b81c41806383aab4ee6a"
+    },
+    {
+      "bytes": 130301,
+      "path": "results/ensemble_var/CHEMBL325_IC50__random__dmpnn__sigma.parquet",
+      "rows": 2437,
+      "sha256": "25887ff6f07cb5177694803ca469079629948b162ccd5f07fbfe3c9ba55412dc"
+    },
+    {
+      "bytes": 134352,
+      "path": "results/ensemble_var/CHEMBL325_IC50__random__rf__sigma.parquet",
+      "rows": 2437,
+      "sha256": "f93ba535b50309ce22783571f2819cd1e5b6c6db2f233f98669417807b2f7335"
+    },
+    {
+      "bytes": 129443,
+      "path": "results/ensemble_var/CHEMBL325_IC50__random__xgb__sigma.parquet",
+      "rows": 2437,
+      "sha256": "f216b37d2136629f9d1c1f7f4ca5085de5d1554586f9cb7dae60ed06dbe6dbc0"
+    },
+    {
+      "bytes": 132904,
+      "path": "results/ensemble_var/CHEMBL325_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 2438,
+      "sha256": "af13b1e086121f848f5dd684adef1fdab4c18e47ff16a29d6fc0a524547586c1"
+    },
+    {
+      "bytes": 137274,
+      "path": "results/ensemble_var/CHEMBL325_IC50__scaffold__rf__sigma.parquet",
+      "rows": 2438,
+      "sha256": "e51767ba7453ea8df07285b3777d04e855f14031771674e5c41720939285bc62"
+    },
+    {
+      "bytes": 132328,
+      "path": "results/ensemble_var/CHEMBL325_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 2438,
+      "sha256": "cbf86c6b9240a99bbc5ecb5b6751d0edf444b974884896ba9367e4c3477dbdff"
+    },
+    {
+      "bytes": 131367,
+      "path": "results/ensemble_var/CHEMBL325_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 2437,
+      "sha256": "b148b3882d7d97322a2485372c0781f814813f86b303a7270eac6ef1339b4026"
+    },
+    {
+      "bytes": 135587,
+      "path": "results/ensemble_var/CHEMBL325_IC50__temporal__rf__sigma.parquet",
+      "rows": 2437,
+      "sha256": "e73da68cc1547ec8a0aa2ac2cf69c01d6a979bc4ef308e798639462396719248"
+    },
+    {
+      "bytes": 130608,
+      "path": "results/ensemble_var/CHEMBL325_IC50__temporal__xgb__sigma.parquet",
+      "rows": 2437,
+      "sha256": "c8b461b2299b192c090e093a25bd43a7d9178a0ce0cf4d8ad445be76315960e9"
+    },
+    {
+      "bytes": 133645,
+      "path": "results/ensemble_var/CHEMBL325_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 2496,
+      "sha256": "fe444a8769839e1e7dbe606449d9316b31abde0a8c6c5ccb737c62fac7b0ad7e"
+    },
+    {
+      "bytes": 138013,
+      "path": "results/ensemble_var/CHEMBL325_IC50__umap__rf__sigma.parquet",
+      "rows": 2496,
+      "sha256": "5a8ed60cf960044d02c1832283537d4e05a317377bdbdeabc704e92c63af2c6f"
+    },
+    {
+      "bytes": 132863,
+      "path": "results/ensemble_var/CHEMBL325_IC50__umap__xgb__sigma.parquet",
+      "rows": 2496,
+      "sha256": "5d9910e389e778ea4b56db62ce15b82beae89835488970004f42a5ba13acbb1f"
+    },
+    {
+      "bytes": 111235,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 2008,
+      "sha256": "9aa0a235990dce4366c163be9b50d9477289609b6c7370fb2001369868252f6e"
+    },
+    {
+      "bytes": 114548,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__butina__rf__sigma.parquet",
+      "rows": 2008,
+      "sha256": "71e1a57e751d6d51ee9ccb7c0a03ac24314978719e19c7545b6da259de3c5697"
+    },
+    {
+      "bytes": 110502,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__butina__xgb__sigma.parquet",
+      "rows": 2008,
+      "sha256": "4ccb2924a83685d4a5ddbab373ddb2e0618b01412f42ab1fe66743d7f6815402"
+    },
+    {
+      "bytes": 108878,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__random__dmpnn__sigma.parquet",
+      "rows": 2021,
+      "sha256": "392d0fe3a355d6db620b0eafffc4fb7455fc62bc6c1a328ead0f6a57f5a9c237"
+    },
+    {
+      "bytes": 111965,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__random__rf__sigma.parquet",
+      "rows": 2021,
+      "sha256": "c9eb048a581f3321f999dd0a2fada13545dcc7238fbd44b7eaed54e61ccbc365"
+    },
+    {
+      "bytes": 107980,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__random__xgb__sigma.parquet",
+      "rows": 2021,
+      "sha256": "9e308add9d0203a610b175c11a07a79ae0f4ad7d47b999b0a9d3b09bb0bf7d45"
+    },
+    {
+      "bytes": 111310,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 2022,
+      "sha256": "3903a21ebeaaad9891b3c3243caa5f6dcd65d6c5f083d3fcbe7bfccc5fb6bd53"
+    },
+    {
+      "bytes": 114972,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__scaffold__rf__sigma.parquet",
+      "rows": 2022,
+      "sha256": "66b30edcc146709b4c512efc7a943a245c6505affd7316db51b9042387c280bb"
+    },
+    {
+      "bytes": 110946,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 2022,
+      "sha256": "2ba18e8e9bec8000566b96580d25e05afb2fbc3fd4e61e52e6ee80280b59168b"
+    },
+    {
+      "bytes": 107304,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1937,
+      "sha256": "695601576fa7180ce6c03856be555d5caa81617b32ba3fae0ee0d8225d5f4fa0"
+    },
+    {
+      "bytes": 109874,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__temporal__rf__sigma.parquet",
+      "rows": 1937,
+      "sha256": "cd2116e862813a848bee95b334fd7dac603461fca3ab5e7829527722c3494df9"
+    },
+    {
+      "bytes": 106044,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1937,
+      "sha256": "0c6ca5bd00aca9e63fbed0b3f298eb31f09ba12858e55d802379893a1662f532"
+    },
+    {
+      "bytes": 111219,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 2031,
+      "sha256": "7feaf004d8b1642839ca4a5fb5526b5c9aab4d5df5703b91def3ded1ff42d50e"
+    },
+    {
+      "bytes": 114375,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__umap__rf__sigma.parquet",
+      "rows": 2031,
+      "sha256": "af277075553bd571129326e3cfe43151bad32f76a8b11ecee14cceec2545695c"
+    },
+    {
+      "bytes": 110312,
+      "path": "results/ensemble_var/CHEMBL4005_IC50__umap__xgb__sigma.parquet",
+      "rows": 2031,
+      "sha256": "22a5cdcb8c5f89a0f0b71fb35393ec594bdd364adac08d1c8b142298bb27a79f"
+    },
+    {
+      "bytes": 123261,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 2229,
+      "sha256": "cd777592d88e0cd7b915faba55787c2d40623101614da9002fd150985897b056"
+    },
+    {
+      "bytes": 126332,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__butina__rf__sigma.parquet",
+      "rows": 2229,
+      "sha256": "cfc347fcd33beffcbf852944080f625c321d3dd8aa59e971f79cc1b54ba9e81a"
+    },
+    {
+      "bytes": 121861,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__butina__xgb__sigma.parquet",
+      "rows": 2229,
+      "sha256": "18429a9c094ee3b0269f185f5d40cc01ef86e7350f400f86056c92bafc264353"
+    },
+    {
+      "bytes": 118445,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__random__dmpnn__sigma.parquet",
+      "rows": 2222,
+      "sha256": "ee311f24ddcebad556436c34cd1b25d8df8d87a06546bcab9e943e9dc7fb8870"
+    },
+    {
+      "bytes": 121598,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__random__rf__sigma.parquet",
+      "rows": 2222,
+      "sha256": "762a18e984003a6490316e8419105f8d93dabcfae54e6de94adafeb973626758"
+    },
+    {
+      "bytes": 117126,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__random__xgb__sigma.parquet",
+      "rows": 2222,
+      "sha256": "d6f2e538e756be71efe8fc2e7e5af8b00aad26974d03543b3162893736a929b4"
+    },
+    {
+      "bytes": 121328,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 2224,
+      "sha256": "dca4481c7de86d8a93cad7dc7da2d8d513c1dc68204e0247c7a9d8014ff90cfc"
+    },
+    {
+      "bytes": 124943,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__scaffold__rf__sigma.parquet",
+      "rows": 2224,
+      "sha256": "056aed60f78c009b3b369b47a51e4115a476f92ad8a67d0a02bf3814158a2127"
+    },
+    {
+      "bytes": 120448,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 2224,
+      "sha256": "2be2e80541cc5405d04fef61b70d4a511b1831793a4cb976897e1be78ab74149"
+    },
+    {
+      "bytes": 101552,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1878,
+      "sha256": "e69a8c1032686d3c4afe43dfe6abdc12a5b0a043e6f9686efa6774f7f7e6f8cc"
+    },
+    {
+      "bytes": 103724,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__temporal__rf__sigma.parquet",
+      "rows": 1878,
+      "sha256": "6351c24eb3ae8504a79c8cd930c4527d0201475636a32fad9e33cd6b9b8fcd40"
+    },
+    {
+      "bytes": 99942,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1878,
+      "sha256": "d12a8ea9eed3a9a99d9dfee18ecda1beec7982d4bd04910f288c1437a6dae9f3"
+    },
+    {
+      "bytes": 113676,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 2109,
+      "sha256": "ea04a4938952ae1d7c7e4256da92c91710861d4f7544271a9e0b36d590c06cb5"
+    },
+    {
+      "bytes": 115022,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__umap__rf__sigma.parquet",
+      "rows": 2109,
+      "sha256": "d62ba73e2f947dafbd12ed891cea154144c56096965740620cfd8d0db4216740"
+    },
+    {
+      "bytes": 110816,
+      "path": "results/ensemble_var/CHEMBL4296_IC50__umap__xgb__sigma.parquet",
+      "rows": 2109,
+      "sha256": "96b4f1942f3012ed9ec248b955daed7c634eefba450bff9f900a0e05e7ef485f"
+    },
+    {
+      "bytes": 80479,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1393,
+      "sha256": "da06d1984edf5df05e14d82e0519ce1b95818ddc9f868f022420dfe3067bc091"
+    },
+    {
+      "bytes": 82647,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__butina__rf__sigma.parquet",
+      "rows": 1393,
+      "sha256": "ff449cad5099b36b20ac3a26b10e14e7f826bf63953879086dfb9687938737a3"
+    },
+    {
+      "bytes": 79835,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__butina__xgb__sigma.parquet",
+      "rows": 1393,
+      "sha256": "17fa8c73e88841a4faa7d2dc3f0ea1424bd1cf98610602440c8337a331164561"
+    },
+    {
+      "bytes": 79995,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1424,
+      "sha256": "81746a33e09565188e4fcc31f471b67f376d3b6b2d67aadc82f69577dd29eb76"
+    },
+    {
+      "bytes": 82122,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__random__rf__sigma.parquet",
+      "rows": 1424,
+      "sha256": "959919a64c2a00e8ef3e4aad6407a4519881626958eac1ea8bd58856142d2d70"
+    },
+    {
+      "bytes": 79264,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__random__xgb__sigma.parquet",
+      "rows": 1424,
+      "sha256": "9a24f31657dbfaa76628b64628a71950b6d6c25a87cd6889137097853dc78e50"
+    },
+    {
+      "bytes": 81844,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1424,
+      "sha256": "fcb10af1127938cd4a55c5f826e90b9ca92eae093de06b8ee50de2ee85d7fdba"
+    },
+    {
+      "bytes": 84241,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1424,
+      "sha256": "67b861bd24abb6346b14712b57490f7366ee319272257b5d33ff16d59f94f832"
+    },
+    {
+      "bytes": 81393,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1424,
+      "sha256": "5a03f9cbc3f9b3e814bd42a92d56db74d1735e0d52495b404e43d7ddff852942"
+    },
+    {
+      "bytes": 109901,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 2027,
+      "sha256": "b6a6c7fbe02477ae4b822ae5d83136eec8088acb276f80ba1552947c034236db"
+    },
+    {
+      "bytes": 113214,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__temporal__rf__sigma.parquet",
+      "rows": 2027,
+      "sha256": "7802c14f8109461116db6f857423adceaf3fa879ed008c53a82025641b1e7218"
+    },
+    {
+      "bytes": 109101,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__temporal__xgb__sigma.parquet",
+      "rows": 2027,
+      "sha256": "c2036f49b225b7aa88cd5d57683195d9c3a623b086855135fbeb3f6925aafd26"
+    },
+    {
+      "bytes": 78066,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1359,
+      "sha256": "ed4fc4792b3faa1f8cfc06b5a86fd20735ecb9390fc7e2944aa3c02318ed7bb1"
+    },
+    {
+      "bytes": 80090,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__umap__rf__sigma.parquet",
+      "rows": 1359,
+      "sha256": "e78d796c1a2e670106f602614192e5067f7e7e86f016d7628c7371e58281f033"
+    },
+    {
+      "bytes": 77372,
+      "path": "results/ensemble_var/CHEMBL4409_IC50__umap__xgb__sigma.parquet",
+      "rows": 1359,
+      "sha256": "d71b20bac679b21b295878aa815cc0a23602e100a8a6e94e24c18e78151ae989"
+    },
+    {
+      "bytes": 142301,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 2583,
+      "sha256": "7852111492166c5758cbce72c48c6cc120c98407ee89ce0c1b64af0ad57b28c6"
+    },
+    {
+      "bytes": 62913,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__butina__ens_var.parquet",
+      "rows": 2583,
+      "sha256": "95f80958455a44a8fe8bd25d1f79f1aeaaa44e1fde92ac1aca88bb8ab7d614d1"
+    },
+    {
+      "bytes": 145343,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__butina__rf__sigma.parquet",
+      "rows": 2583,
+      "sha256": "fe0017cea20011bbe40408087e1e1604a4bbe3527ccf1ee33bbd871973c64031"
+    },
+    {
+      "bytes": 140208,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__butina__xgb__sigma.parquet",
+      "rows": 2583,
+      "sha256": "6f742eb468e51dd4e392d58cb666afcdd69aab175d9afc348b6b42bf0174c00e"
+    },
+    {
+      "bytes": 136721,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__random__dmpnn__sigma.parquet",
+      "rows": 2560,
+      "sha256": "15d428866c7e6d7fbc3c4cc3721645dbb53d920ab71033fe191e8cbd8d046a17"
+    },
+    {
+      "bytes": 62445,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__random__ens_var.parquet",
+      "rows": 2560,
+      "sha256": "7b481ee320baef154ec69c9362290bb55d239bab7036138ab7bcdd7cb78e0942"
+    },
+    {
+      "bytes": 139182,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__random__rf__sigma.parquet",
+      "rows": 2560,
+      "sha256": "01a9626c38e969c27cc5a0c5dbdef3a85e2638d8f1501b3977dfccab0d7abd76"
+    },
+    {
+      "bytes": 134198,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__random__xgb__sigma.parquet",
+      "rows": 2560,
+      "sha256": "bed7fac901d26c59f5837d617215911b356c5bae021b7572162ba08f1dfe1430"
+    },
+    {
+      "bytes": 139748,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 2560,
+      "sha256": "22e5d5043373df61d126595deebafdce0214a7ec8b61a36e746c8a1f412b4eaf"
+    },
+    {
+      "bytes": 62385,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__scaffold__ens_var.parquet",
+      "rows": 2560,
+      "sha256": "8af86590d91df0d17050ea1eaf468c5f5c0d96c5f54156afe5b865ee1b85db88"
+    },
+    {
+      "bytes": 143500,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__scaffold__rf__sigma.parquet",
+      "rows": 2560,
+      "sha256": "9c88b0bbfe22e4bfdafcf750ec5de5de1924b0d3c80bd719125a2f4d60629e92"
+    },
+    {
+      "bytes": 138371,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 2560,
+      "sha256": "3e743ad7eaa4a678eb48ecf3119d2298c4bafb88068aac1eb1890df4f5fd1d10"
+    },
+    {
+      "bytes": 150154,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 2769,
+      "sha256": "86173c429b3d16d7cc47e352d78aeb9a8e60fa1084f5fb9786f6f8cd17b17005"
+    },
+    {
+      "bytes": 67211,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__temporal__ens_var.parquet",
+      "rows": 2769,
+      "sha256": "36177b7280f23e289608567516be9402e7fc47c83ebdf70889cef17e1cc8744e"
+    },
+    {
+      "bytes": 152607,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__temporal__rf__sigma.parquet",
+      "rows": 2769,
+      "sha256": "b23bf195650b10d755daa98120ca4a44b15d6de61eab641dc274d017b76c4155"
+    },
+    {
+      "bytes": 147247,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__temporal__xgb__sigma.parquet",
+      "rows": 2769,
+      "sha256": "c8024060a821e2688d8f611da72da68dc61e93277acff2ecc0bbb0d48e962783"
+    },
+    {
+      "bytes": 133647,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 2421,
+      "sha256": "2df676d29dad0025dbe80afc27922b3fc1103c721a039d57b543529e03ea4fb9"
+    },
+    {
+      "bytes": 59240,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__umap__ens_var.parquet",
+      "rows": 2421,
+      "sha256": "319bde64c4e2993aff1e99dbdff1baa5e2142f1369bd284bb52c8bf879d7c31e"
+    },
+    {
+      "bytes": 137134,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__umap__rf__sigma.parquet",
+      "rows": 2421,
+      "sha256": "c0ab49d21134324d1caa006883fd73c65fc2b4c53fafb9f4d8484ab219ba2ab3"
+    },
+    {
+      "bytes": 132333,
+      "path": "results/ensemble_var/CHEMBL4822_IC50__umap__xgb__sigma.parquet",
+      "rows": 2421,
+      "sha256": "9f09971435303e581971e2dc2f163e5d055adcd23934435d01cc7c6f911c6ff8"
+    },
+    {
+      "bytes": 86442,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__butina__dmpnn__sigma.parquet",
+      "rows": 1477,
+      "sha256": "2ee37ddc789000940878b727d79f466b5ad411d19f573ddf4c10342d3358cc0f"
+    },
+    {
+      "bytes": 89133,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__butina__rf__sigma.parquet",
+      "rows": 1477,
+      "sha256": "7580d7b855a13076661ad68e037f80b60f9bf0aa2584b730ee38ae0382dfe845"
+    },
+    {
+      "bytes": 86011,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__butina__xgb__sigma.parquet",
+      "rows": 1477,
+      "sha256": "8cc1b8ef413039708bf98a626ce777cb70501e3f7aa0fd0b18f62878d55b28bd"
+    },
+    {
+      "bytes": 83947,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__random__dmpnn__sigma.parquet",
+      "rows": 1484,
+      "sha256": "09366649b0f1f86e9a5a26b43373385dd35d096a972fdbd2a9c46fbb9e2b11dc"
+    },
+    {
+      "bytes": 86615,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__random__rf__sigma.parquet",
+      "rows": 1484,
+      "sha256": "08355b0115ca81cb8203e022ed0e78d78bd4c75236d10c6c608c24e1f9111af4"
+    },
+    {
+      "bytes": 83652,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__random__xgb__sigma.parquet",
+      "rows": 1484,
+      "sha256": "a8be8fe8d9fd6942d548ba772b129a25c0daebe18059f74157ef123ecbd8cadc"
+    },
+    {
+      "bytes": 86172,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__scaffold__dmpnn__sigma.parquet",
+      "rows": 1483,
+      "sha256": "0b4ea05275d93ee7dc3cb30c3bdde53c9fa1979ffc8f80b529b5dd3a61b84957"
+    },
+    {
+      "bytes": 88976,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__scaffold__rf__sigma.parquet",
+      "rows": 1483,
+      "sha256": "70d87f94f4e8aaa5fd8d1e6be304e1ea986470cf9ce6de819c1ee64cafd9f0cf"
+    },
+    {
+      "bytes": 85966,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__scaffold__xgb__sigma.parquet",
+      "rows": 1483,
+      "sha256": "a67a3aaaf56f7990226e69693495eb3621d56b9b62d065549202966512bbda79"
+    },
+    {
+      "bytes": 74898,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__temporal__dmpnn__sigma.parquet",
+      "rows": 1271,
+      "sha256": "0829f40ed189abc08818bf04c96bb4360402c325378e884408f304b0ff60a97b"
+    },
+    {
+      "bytes": 77082,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__temporal__rf__sigma.parquet",
+      "rows": 1271,
+      "sha256": "eb0424df1d862f5e55d538ece9692b5283fb9e2785f1990e6acd1d0b7608d825"
+    },
+    {
+      "bytes": 74508,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__temporal__xgb__sigma.parquet",
+      "rows": 1271,
+      "sha256": "1fe25838383936341b5726796e91316e69d8a834353761161e165dc9662d31b2"
+    },
+    {
+      "bytes": 83898,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__umap__dmpnn__sigma.parquet",
+      "rows": 1441,
+      "sha256": "e8118869ed2393c46e72f43fa50fbb31262581acc0dec55f8bcc9926e22edaa9"
+    },
+    {
+      "bytes": 86435,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__umap__rf__sigma.parquet",
+      "rows": 1441,
+      "sha256": "92b9e47df1e12e9c99519cf667eb2f959126cd34d26b9b19a05e5c58abee1b18"
+    },
+    {
+      "bytes": 83497,
+      "path": "results/ensemble_var/CHEMBL5145_IC50__umap__xgb__sigma.parquet",
+      "rows": 1441,
+      "sha256": "4cca6ea7696203ebdc9dad1532f27258c620260420341cd4582fb2febaac1ee4"
+    },
+    {
+      "bytes": 144795,
+      "path": "results/ensemble_var/ames__butina__dmpnn__sigma.parquet",
+      "rows": 2874,
+      "sha256": "d9fb5d6e5c93624703b05ed29ebb41a184f956cf4ee6755cd251b05841e78299"
+    },
+    {
+      "bytes": 128702,
+      "path": "results/ensemble_var/ames__butina__rf__sigma.parquet",
+      "rows": 2874,
+      "sha256": "3c5b01e28124d1ece5c4a78580e8e6237b93ba06bece628f373876da4b91bac3"
+    },
+    {
+      "bytes": 144951,
+      "path": "results/ensemble_var/ames__butina__xgb__sigma.parquet",
+      "rows": 2874,
+      "sha256": "c2bd5fd571fc791a05d93f3bd4a0b653df97fc8f2074eebb123bf6090a5598a8"
+    },
+    {
+      "bytes": 143671,
+      "path": "results/ensemble_var/ames__random__dmpnn__sigma.parquet",
+      "rows": 2877,
+      "sha256": "d25d2896afe7a8deb371ed5bfcea16e9c8dd782f092330e8204e4cbed3e30ac0"
+    },
+    {
+      "bytes": 134005,
+      "path": "results/ensemble_var/ames__random__rf__sigma.parquet",
+      "rows": 2877,
+      "sha256": "99e3db08c3a77f6894965d5ae5d028f8cbbdb231097ac36aae5dcaf33051f2c9"
+    },
+    {
+      "bytes": 144738,
+      "path": "results/ensemble_var/ames__random__xgb__sigma.parquet",
+      "rows": 2877,
+      "sha256": "d3f5c2c5f1fd990f80c1a480dcbf7437764afcfdaa978cc1e92c1cba6a33da38"
+    },
+    {
+      "bytes": 144488,
+      "path": "results/ensemble_var/ames__scaffold__dmpnn__sigma.parquet",
+      "rows": 2877,
+      "sha256": "1b40c7daea29011c81f8aa1c64bf6d3e64a26bf2a8834430b1e6b3b08efe1b1b"
+    },
+    {
+      "bytes": 130064,
+      "path": "results/ensemble_var/ames__scaffold__rf__sigma.parquet",
+      "rows": 2877,
+      "sha256": "a61a089a4caa89ca1b5cda0ac87279ea15f11f448fc5095c985a10c2025c32be"
+    },
+    {
+      "bytes": 144454,
+      "path": "results/ensemble_var/ames__scaffold__xgb__sigma.parquet",
+      "rows": 2877,
+      "sha256": "219d70700755a16631645747e81b19ead8c66b1452905e96a5e0d66f0e2018b5"
+    },
+    {
+      "bytes": 151108,
+      "path": "results/ensemble_var/ames__umap__dmpnn__sigma.parquet",
+      "rows": 3031,
+      "sha256": "861575f069dd5de6441e680623fbab8a1ce43cdd5949af55c336243681f1b17d"
+    },
+    {
+      "bytes": 137273,
+      "path": "results/ensemble_var/ames__umap__rf__sigma.parquet",
+      "rows": 3031,
+      "sha256": "b9d53f08a01a41c7ce22ca3e63ff6d9e4fdb0003c9d556abbf72ccb0b8a3fbb3"
+    },
+    {
+      "bytes": 150369,
+      "path": "results/ensemble_var/ames__umap__xgb__sigma.parquet",
+      "rows": 3031,
+      "sha256": "c2c80eae6b1e03d169c442024459286b1ca3f96d7b86eb9b03bf7613ac8e60dd"
+    },
+    {
+      "bytes": 45502,
+      "path": "results/ensemble_var/bbb_martins__butina__dmpnn__sigma.parquet",
+      "rows": 778,
+      "sha256": "bfafdbfc19e20cff212170627de03ea23d8a1c66aa1ea064c2fe2e61d6d3b1eb"
+    },
+    {
+      "bytes": 47498,
+      "path": "results/ensemble_var/bbb_martins__butina__rf__sigma.parquet",
+      "rows": 778,
+      "sha256": "a9a519b4ffdddc66f4b45f72dc6b3fce0c0b0b27bf6cdbc2169fc947a1c2c159"
+    },
+    {
+      "bytes": 47582,
+      "path": "results/ensemble_var/bbb_martins__butina__xgb__sigma.parquet",
+      "rows": 778,
+      "sha256": "078c29f513039fff82e6e750c93689c5804c145071b98c292ccfe88774a3e358"
+    },
+    {
+      "bytes": 45873,
+      "path": "results/ensemble_var/bbb_martins__random__dmpnn__sigma.parquet",
+      "rows": 779,
+      "sha256": "4c651afc169794fc759ac1da49be572aad466b5199d7559a15e92d95b94247de"
+    },
+    {
+      "bytes": 47945,
+      "path": "results/ensemble_var/bbb_martins__random__rf__sigma.parquet",
+      "rows": 779,
+      "sha256": "8fe2bee21c6a4369c3707b24504b0d0d6dfd5192749a6b53cc617b18da9c149a"
+    },
+    {
+      "bytes": 48176,
+      "path": "results/ensemble_var/bbb_martins__random__xgb__sigma.parquet",
+      "rows": 779,
+      "sha256": "425dcd3bcacf2d5239a250dcbee717c6f25a845d97d502b0fc4ff6468a2c1c90"
+    },
+    {
+      "bytes": 46483,
+      "path": "results/ensemble_var/bbb_martins__scaffold__dmpnn__sigma.parquet",
+      "rows": 780,
+      "sha256": "363ccc6350ea8cc62f961a872ef779c3b4ac75a858a77cb3e86384e064d0a80a"
+    },
+    {
+      "bytes": 48697,
+      "path": "results/ensemble_var/bbb_martins__scaffold__rf__sigma.parquet",
+      "rows": 780,
+      "sha256": "240b7debc8bc4ed14f46eff2d60db03e4236f39e2762bd996d1633d421f750ff"
+    },
+    {
+      "bytes": 48126,
+      "path": "results/ensemble_var/bbb_martins__scaffold__xgb__sigma.parquet",
+      "rows": 780,
+      "sha256": "4ef51035d6f0b7c45b6f88c47163e5eecd82b06f44f4afd08cfd953dd89bab1a"
+    },
+    {
+      "bytes": 49253,
+      "path": "results/ensemble_var/bbb_martins__umap__dmpnn__sigma.parquet",
+      "rows": 828,
+      "sha256": "a61d79b99c14e9e6c71978c734c22542ed97478426849e886372fbb6b744ae0c"
+    },
+    {
+      "bytes": 50133,
+      "path": "results/ensemble_var/bbb_martins__umap__rf__sigma.parquet",
+      "rows": 828,
+      "sha256": "83b366524b16fbe369f33b9499fef81db524024f209de10a9a31e3f09c77e5e4"
+    },
+    {
+      "bytes": 49239,
+      "path": "results/ensemble_var/bbb_martins__umap__xgb__sigma.parquet",
+      "rows": 828,
+      "sha256": "e5baea79d0991aba5ae7ba7ea6bcd732dfb6c8de599ebaa7bcc547a2bd997f05"
+    },
+    {
+      "bytes": 21597,
+      "path": "results/ensemble_var/bioavailability_ma__butina__dmpnn__sigma.parquet",
+      "rows": 256,
+      "sha256": "0bad7c01796fc7d579ec2cfde1e521c9fdab4d7f5ce3681ce59d2b1b715d813e"
+    },
+    {
+      "bytes": 22142,
+      "path": "results/ensemble_var/bioavailability_ma__butina__rf__sigma.parquet",
+      "rows": 256,
+      "sha256": "a672be435b4b2d35250c06e08d4e5223f7066bfa71c8ebcc3bd94bd72270f527"
+    },
+    {
+      "bytes": 22033,
+      "path": "results/ensemble_var/bioavailability_ma__butina__xgb__sigma.parquet",
+      "rows": 256,
+      "sha256": "bb5ae31b8d4d6f69fdddc65c40ecc9c7b69b1eec04f64720e498887a44c2e5b5"
+    },
+    {
+      "bytes": 21862,
+      "path": "results/ensemble_var/bioavailability_ma__random__dmpnn__sigma.parquet",
+      "rows": 256,
+      "sha256": "11e25fed16bae76421f09904466cc1e420cddb41029bef0b8b0e698f6097e8e1"
+    },
+    {
+      "bytes": 22145,
+      "path": "results/ensemble_var/bioavailability_ma__random__rf__sigma.parquet",
+      "rows": 256,
+      "sha256": "dc7aebc2e5f6b66559bf33f71c0d5ef7f47ce21c2689423eeeef6c7e450a0bb6"
+    },
+    {
+      "bytes": 22069,
+      "path": "results/ensemble_var/bioavailability_ma__random__xgb__sigma.parquet",
+      "rows": 256,
+      "sha256": "f285444ae1b26fbb9790f6769d6668a777735d6524f3d6e26486eea14b527c33"
+    },
+    {
+      "bytes": 21597,
+      "path": "results/ensemble_var/bioavailability_ma__scaffold__dmpnn__sigma.parquet",
+      "rows": 256,
+      "sha256": "40138a25ef2a1bb52a7664fd0ff57500ccbded15ddff57777018793b9cad0edf"
+    },
+    {
+      "bytes": 22241,
+      "path": "results/ensemble_var/bioavailability_ma__scaffold__rf__sigma.parquet",
+      "rows": 256,
+      "sha256": "0c813d9034ee6083aca0389eaf5c3947c547118929173fb52db60bc07ea99dce"
+    },
+    {
+      "bytes": 22079,
+      "path": "results/ensemble_var/bioavailability_ma__scaffold__xgb__sigma.parquet",
+      "rows": 256,
+      "sha256": "e714543d4ffc39987504c7e861b0d88c16b795673352daa4d1ef1ca4ff4cd515"
+    },
+    {
+      "bytes": 21486,
+      "path": "results/ensemble_var/bioavailability_ma__umap__dmpnn__sigma.parquet",
+      "rows": 264,
+      "sha256": "fc1e78e55d52581fef6bc7761ae46dba94fad0b690d06c9fe13f073e4e64b6b6"
+    },
+    {
+      "bytes": 22531,
+      "path": "results/ensemble_var/bioavailability_ma__umap__rf__sigma.parquet",
+      "rows": 264,
+      "sha256": "065ad09181c52454c59def7a09f1bb0ffdb24855c5ab11930d759823faa430c2"
+    },
+    {
+      "bytes": 22480,
+      "path": "results/ensemble_var/bioavailability_ma__umap__xgb__sigma.parquet",
+      "rows": 264,
+      "sha256": "64f2b598faedd04aa7ff1e1f259ed19877f3f9b0ad1eb82bef30c98cd4ec046b"
+    },
+    {
+      "bytes": 29130,
+      "path": "results/ensemble_var/caco2_wang__butina__dmpnn__sigma.parquet",
+      "rows": 358,
+      "sha256": "7f121c0c9c4f07de37ca58ce08429a31f375ab5510f138d04ec8a0dc29f7d84a"
+    },
+    {
+      "bytes": 29636,
+      "path": "results/ensemble_var/caco2_wang__butina__rf__sigma.parquet",
+      "rows": 358,
+      "sha256": "85929138e3f6a72536cc687c1b206e1282e83e45e9e4e1a2644c65096a77c09a"
+    },
+    {
+      "bytes": 28948,
+      "path": "results/ensemble_var/caco2_wang__butina__xgb__sigma.parquet",
+      "rows": 358,
+      "sha256": "0599bccaf7c52d21e678a6b11f3a374a57740584752fced2577e41c79bd749a4"
+    },
+    {
+      "bytes": 28813,
+      "path": "results/ensemble_var/caco2_wang__random__dmpnn__sigma.parquet",
+      "rows": 357,
+      "sha256": "102ab60043f0b0b3e5351425d159452420d6d9b10ffa62219aaca94941458c5f"
+    },
+    {
+      "bytes": 28934,
+      "path": "results/ensemble_var/caco2_wang__random__rf__sigma.parquet",
+      "rows": 357,
+      "sha256": "2b55f6d75656028f70e02c28895226c2518fec06edf2a22ca058460597af05b7"
+    },
+    {
+      "bytes": 28258,
+      "path": "results/ensemble_var/caco2_wang__random__xgb__sigma.parquet",
+      "rows": 357,
+      "sha256": "7198332b6862695abaf4af5cc2b5e3067ff0d53ec944324936f9384e1fdf58c7"
+    },
+    {
+      "bytes": 29409,
+      "path": "results/ensemble_var/caco2_wang__scaffold__dmpnn__sigma.parquet",
+      "rows": 357,
+      "sha256": "68f4840fa1ab71e1358aa88b4ce09e4795ac0374c0ebec26a65d9054bd377ee2"
+    },
+    {
+      "bytes": 29946,
+      "path": "results/ensemble_var/caco2_wang__scaffold__rf__sigma.parquet",
+      "rows": 357,
+      "sha256": "8ecf6a33feda2811d3fddd405c6c43a7cce63a9b569f3d8522dfbf6b969031ba"
+    },
+    {
+      "bytes": 29278,
+      "path": "results/ensemble_var/caco2_wang__scaffold__xgb__sigma.parquet",
+      "rows": 357,
+      "sha256": "5c10026d8346826853e68cbbbe927937b860b398c3526a72f06a9eb3cd383353"
+    },
+    {
+      "bytes": 27126,
+      "path": "results/ensemble_var/caco2_wang__umap__dmpnn__sigma.parquet",
+      "rows": 336,
+      "sha256": "4e395074d2abecab16b10ef0c577463508ef3164a3937c8d0dc198b65db0a4e6"
+    },
+    {
+      "bytes": 26885,
+      "path": "results/ensemble_var/caco2_wang__umap__rf__sigma.parquet",
+      "rows": 336,
+      "sha256": "0229b644ac8dc4c2572324f37c15f83c208da4162817295223fa78a17f63a542"
+    },
+    {
+      "bytes": 26321,
+      "path": "results/ensemble_var/caco2_wang__umap__xgb__sigma.parquet",
+      "rows": 336,
+      "sha256": "4e6fb47306ee1d23e5ef81d07f0a91ee934dd0cbd9ba623134e006ea7061e71a"
+    },
+    {
+      "bytes": 31388,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__butina__dmpnn__sigma.parquet",
+      "rows": 408,
+      "sha256": "e4e5e42d3e44c606a610f7942428f6fcf44d5a9c40be15ba9ad4effa855e9f5e"
+    },
+    {
+      "bytes": 31919,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__butina__rf__sigma.parquet",
+      "rows": 408,
+      "sha256": "6f95a59d62b92541222efdfa1048632a7df95be83d13d5ca65791dc9f1c7b9ff"
+    },
+    {
+      "bytes": 31205,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__butina__xgb__sigma.parquet",
+      "rows": 408,
+      "sha256": "4bed7e57a29f17316f917a75015c6af417296b68bd0bd3dab18726260de615f6"
+    },
+    {
+      "bytes": 31743,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__random__dmpnn__sigma.parquet",
+      "rows": 408,
+      "sha256": "72fa9eb4d297569145fc18090765c409f4b4ee81d859b79fcc1d00fb90bd92b1"
+    },
+    {
+      "bytes": 32168,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__random__rf__sigma.parquet",
+      "rows": 408,
+      "sha256": "051fc31646dd0b62652c7a21cfa60a258fde184a3cf1240d66bd9a5b3cc77d5e"
+    },
+    {
+      "bytes": 31519,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__random__xgb__sigma.parquet",
+      "rows": 408,
+      "sha256": "46ae24b472f6efdbb4790c9133c179ef2dc94055ae87513f06ad43e0cf083cbc"
+    },
+    {
+      "bytes": 31622,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__scaffold__dmpnn__sigma.parquet",
+      "rows": 408,
+      "sha256": "4f24ec57c555285553d05144d0c700dc9953e0d2bb59f5b21cf23edbdc861100"
+    },
+    {
+      "bytes": 32161,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__scaffold__rf__sigma.parquet",
+      "rows": 408,
+      "sha256": "35de07dc738ed56772c3790e6e3f7ba2741215efbac6e90cf6457ff5832e3f46"
+    },
+    {
+      "bytes": 31553,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__scaffold__xgb__sigma.parquet",
+      "rows": 408,
+      "sha256": "eeeb036ef027ed59a115f0cd0eff1405358c50746300b7b85ea0162e72408eec"
+    },
+    {
+      "bytes": 30366,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__umap__dmpnn__sigma.parquet",
+      "rows": 391,
+      "sha256": "6042fce9ac07240c2c8cbc3adc1b677a57e68707e1b94a649583889f49d4792f"
+    },
+    {
+      "bytes": 30794,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__umap__rf__sigma.parquet",
+      "rows": 391,
+      "sha256": "3f942fcb97e6b1de1a72f33752a93a94afd0ca224bd533ab6d612423c1051820"
+    },
+    {
+      "bytes": 30201,
+      "path": "results/ensemble_var/clearance_hepatocyte_az__umap__xgb__sigma.parquet",
+      "rows": 391,
+      "sha256": "b4dab797c609955939315c24c45aeccef0ed0879c32d55c64a7303e158d48b46"
+    },
+    {
+      "bytes": 32893,
+      "path": "results/ensemble_var/clearance_microsome_az__butina__dmpnn__sigma.parquet",
+      "rows": 442,
+      "sha256": "b78e230cec850c8b22c2c7b01eeb6c3c3dfcea5e3fa658c35c85865d902ccc3c"
+    },
+    {
+      "bytes": 33391,
+      "path": "results/ensemble_var/clearance_microsome_az__butina__rf__sigma.parquet",
+      "rows": 442,
+      "sha256": "76347fe51122ae7e80fefd411d7ed471a5e8465dd41e8427e02623c26cc3fcc7"
+    },
+    {
+      "bytes": 32696,
+      "path": "results/ensemble_var/clearance_microsome_az__butina__xgb__sigma.parquet",
+      "rows": 442,
+      "sha256": "be21f5f65e47f5f24b5a4f56d2ccf2bd27116f4f377d2490a6b30fb2f120b034"
+    },
+    {
+      "bytes": 32878,
+      "path": "results/ensemble_var/clearance_microsome_az__random__dmpnn__sigma.parquet",
+      "rows": 441,
+      "sha256": "e66fb4329583dd13321078c80f2979b92e3d59fcc060a4f960a7970376a37eb9"
+    },
+    {
+      "bytes": 33317,
+      "path": "results/ensemble_var/clearance_microsome_az__random__rf__sigma.parquet",
+      "rows": 441,
+      "sha256": "b81c4e7303b0b58c37cf670c732f6011bc2e8c845ae382ca2a2f2f7dac705ace"
+    },
+    {
+      "bytes": 32621,
+      "path": "results/ensemble_var/clearance_microsome_az__random__xgb__sigma.parquet",
+      "rows": 441,
+      "sha256": "c5f6e318aed05235f05f493ad82e6eb2e5315810d4ae7c4f9343efb91ab99afb"
+    },
+    {
+      "bytes": 33204,
+      "path": "results/ensemble_var/clearance_microsome_az__scaffold__dmpnn__sigma.parquet",
+      "rows": 441,
+      "sha256": "f083d41ba7de94e0d937e9174493b3ece2c95f409f7b44674b4f892891b79b02"
+    },
+    {
+      "bytes": 33785,
+      "path": "results/ensemble_var/clearance_microsome_az__scaffold__rf__sigma.parquet",
+      "rows": 441,
+      "sha256": "f45a0f3723d31c465abf421f7a1dc9d707f16eeec59602ccc0562c76d067a523"
+    },
+    {
+      "bytes": 33135,
+      "path": "results/ensemble_var/clearance_microsome_az__scaffold__xgb__sigma.parquet",
+      "rows": 441,
+      "sha256": "7b7c4f4188a89ce888a93835c1bf8963a03fc94d9c24f7e2b68d5948401e8297"
+    },
+    {
+      "bytes": 31765,
+      "path": "results/ensemble_var/clearance_microsome_az__umap__dmpnn__sigma.parquet",
+      "rows": 431,
+      "sha256": "9776fd81c6068b94d3b2d5521ee435751c622985a59f79dcb9216dae93433b31"
+    },
+    {
+      "bytes": 32195,
+      "path": "results/ensemble_var/clearance_microsome_az__umap__rf__sigma.parquet",
+      "rows": 431,
+      "sha256": "89367831e9f2daf3e2e2c1c8fc55727a7302bf55bbc712ea4b941d72e0f567dd"
+    },
+    {
+      "bytes": 31491,
+      "path": "results/ensemble_var/clearance_microsome_az__umap__xgb__sigma.parquet",
+      "rows": 431,
+      "sha256": "b5762e713df15ec663a31cc654f3d80eb3e118177044fe7eb914cc5c24d5c432"
+    },
+    {
+      "bytes": 23020,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__butina__dmpnn__sigma.parquet",
+      "rows": 266,
+      "sha256": "44db8b57e52a0c559b12c3b2e1134976a54603ddbebf567f1a3e91b96c46dca5"
+    },
+    {
+      "bytes": 22923,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__butina__rf__sigma.parquet",
+      "rows": 266,
+      "sha256": "acf77cc8ef2eda48a39bd3b3aa2d61d6c9a61d666344bf27dd82e74b01879bf4"
+    },
+    {
+      "bytes": 22851,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__butina__xgb__sigma.parquet",
+      "rows": 266,
+      "sha256": "4a3633429ce7e370d7ee46c65a51f6a22e6c6ce26749f1c0def8272faf9cb473"
+    },
+    {
+      "bytes": 23259,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__random__dmpnn__sigma.parquet",
+      "rows": 266,
+      "sha256": "f286b662f2465e2f82d26bfbe22028714e9519dc302cdb9075ff195703164848"
+    },
+    {
+      "bytes": 22975,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__random__rf__sigma.parquet",
+      "rows": 266,
+      "sha256": "1291000aa97f27d2bd2a2c7b80258d4621ffae8889c5640f6b283b89b2027d55"
+    },
+    {
+      "bytes": 23093,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__random__xgb__sigma.parquet",
+      "rows": 266,
+      "sha256": "8d3e7ffed6194da77b30ad58e83c38306c268f46130ff206a4772db415fe626a"
+    },
+    {
+      "bytes": 23142,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__scaffold__dmpnn__sigma.parquet",
+      "rows": 266,
+      "sha256": "21b842c70283b34dd485fb053048312b3ca3bb54cea4f77f87ace31952297801"
+    },
+    {
+      "bytes": 23153,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__scaffold__rf__sigma.parquet",
+      "rows": 266,
+      "sha256": "a9f507e2e3964016e174271ca3d1caea0fc41ad6b624a892a8b9735a67495e2f"
+    },
+    {
+      "bytes": 23004,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__scaffold__xgb__sigma.parquet",
+      "rows": 266,
+      "sha256": "668f969af4908ab5116c8473dc6454079bfa7f066cead8a6bfe2823653060c6c"
+    },
+    {
+      "bytes": 21869,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__umap__dmpnn__sigma.parquet",
+      "rows": 251,
+      "sha256": "b838ad329181969eaba34ce3a48dcfcd086910831272ebb66183d1d3499ce27b"
+    },
+    {
+      "bytes": 21864,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__umap__rf__sigma.parquet",
+      "rows": 251,
+      "sha256": "32d8bd4e64b92dc9459b278914fa093d542f0d237b598d474dec689d6066e3fa"
+    },
+    {
+      "bytes": 21887,
+      "path": "results/ensemble_var/cyp2c9_substrate_carbonmangels__umap__xgb__sigma.parquet",
+      "rows": 251,
+      "sha256": "178897b6f3344df073083db76e8376270a354d8f1846df59350458153570daf8"
+    },
+    {
+      "bytes": 239272,
+      "path": "results/ensemble_var/cyp2c9_veith__butina__dmpnn__sigma.parquet",
+      "rows": 4802,
+      "sha256": "f0d7ebd2df4ee868ccdf24e3ba55f02e0f18fcf893e6d7350d5637b7cda052a6"
+    },
+    {
+      "bytes": 230525,
+      "path": "results/ensemble_var/cyp2c9_veith__butina__rf__sigma.parquet",
+      "rows": 4802,
+      "sha256": "22c17b46594caef66599c16d5174da3abbcc5579ad520bcdc9678394931f1e5e"
+    },
+    {
+      "bytes": 241779,
+      "path": "results/ensemble_var/cyp2c9_veith__butina__xgb__sigma.parquet",
+      "rows": 4802,
+      "sha256": "9033f03950e901e94aa9e160920bb2f56adea4a07e6d9f2d46104d8148bd9093"
+    },
+    {
+      "bytes": 243076,
+      "path": "results/ensemble_var/cyp2c9_veith__random__dmpnn__sigma.parquet",
+      "rows": 4801,
+      "sha256": "2e4e1c2a18f2704b7dfb03b917d5bc4c2a23f9cd7efe8f120eabd58f5a2d100f"
+    },
+    {
+      "bytes": 229094,
+      "path": "results/ensemble_var/cyp2c9_veith__random__rf__sigma.parquet",
+      "rows": 4801,
+      "sha256": "bf25ae692db7344ff7ff47a455f93b662a6aea98d2bc7c83a3b3a7e456253af9"
+    },
+    {
+      "bytes": 243259,
+      "path": "results/ensemble_var/cyp2c9_veith__random__xgb__sigma.parquet",
+      "rows": 4801,
+      "sha256": "f728f2f4cd15b938494a3dd0ece810355214791b8bafa34150f5f3d0459959b1"
+    },
+    {
+      "bytes": 245198,
+      "path": "results/ensemble_var/cyp2c9_veith__scaffold__dmpnn__sigma.parquet",
+      "rows": 4801,
+      "sha256": "586dff9a8f4809e17389707cb509c27ea54e94f67f85139583cb12e80dfa3cf9"
+    },
+    {
+      "bytes": 242765,
+      "path": "results/ensemble_var/cyp2c9_veith__scaffold__rf__sigma.parquet",
+      "rows": 4801,
+      "sha256": "634142620cdccee08399891e1cdda5808fe1f5ff4e958f0820d1585951f3a344"
+    },
+    {
+      "bytes": 245113,
+      "path": "results/ensemble_var/cyp2c9_veith__scaffold__xgb__sigma.parquet",
+      "rows": 4801,
+      "sha256": "98f1698d367d6a8c73a4a45e546f1cd0d7a9b78eae458adbe96f81639ede7e12"
+    },
+    {
+      "bytes": 222937,
+      "path": "results/ensemble_var/cyp2c9_veith__umap__dmpnn__sigma.parquet",
+      "rows": 4474,
+      "sha256": "93bc495ec5b4c4378222f86fed08b97edae730837a24dba7554064f558d05afd"
+    },
+    {
+      "bytes": 184322,
+      "path": "results/ensemble_var/cyp2c9_veith__umap__rf__sigma.parquet",
+      "rows": 4474,
+      "sha256": "e55552a3db741beb985b7bb79d1e6e366edcbd5fd5fef1ee83775274915a5527"
+    },
+    {
+      "bytes": 219838,
+      "path": "results/ensemble_var/cyp2c9_veith__umap__xgb__sigma.parquet",
+      "rows": 4474,
+      "sha256": "a27995f8dda44ecfefc322a4baf993f2bb00550145376480d7cb4397d274fd39"
+    },
+    {
+      "bytes": 22996,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__butina__dmpnn__sigma.parquet",
+      "rows": 265,
+      "sha256": "481539e1c685c8ed63164b779ebbe657262ff2aadf2e4e4a65b55a47c1e7c134"
+    },
+    {
+      "bytes": 23046,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__butina__rf__sigma.parquet",
+      "rows": 265,
+      "sha256": "5eb99553491ed9a419e64c69e04e267e7523e46e37d10e5fb103102fc22d3547"
+    },
+    {
+      "bytes": 22914,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__butina__xgb__sigma.parquet",
+      "rows": 265,
+      "sha256": "78e2a8a6dd9ee4008f6a72672f6eea1187eab8c165d7bf9aa201401d33bf6970"
+    },
+    {
+      "bytes": 23205,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__random__dmpnn__sigma.parquet",
+      "rows": 265,
+      "sha256": "c35391f0ee7f50aac19cb0660fbb82e36af3118bb6b976e157741258b34aec75"
+    },
+    {
+      "bytes": 22954,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__random__rf__sigma.parquet",
+      "rows": 265,
+      "sha256": "ce59ef1d25fe0c441a52fac39127177546fe608d2e06f80087ca1ae7579d5bf2"
+    },
+    {
+      "bytes": 23084,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__random__xgb__sigma.parquet",
+      "rows": 265,
+      "sha256": "895be435bbc1a8f9e5eb63b111c986af5032ad4fe9617ceddb676d11382e43f6"
+    },
+    {
+      "bytes": 23095,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__scaffold__dmpnn__sigma.parquet",
+      "rows": 265,
+      "sha256": "c077095380f0efb19cc8bbcf9fec0a1ddefe7db1e30dca4dd190987cb3753d27"
+    },
+    {
+      "bytes": 22963,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__scaffold__rf__sigma.parquet",
+      "rows": 265,
+      "sha256": "f03765676a3e22ca305bc6f74cd1d39c36bd45065d0fea136fb6d32ad986e4e5"
+    },
+    {
+      "bytes": 22968,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__scaffold__xgb__sigma.parquet",
+      "rows": 265,
+      "sha256": "f54f73a14f9aef063de2dec38834bec5b1bbadc2cc415061a4e66400875ff23f"
+    },
+    {
+      "bytes": 21916,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__umap__dmpnn__sigma.parquet",
+      "rows": 250,
+      "sha256": "e29b45320934455398a60f3f2951bce07dad0dad55493a39d7743ab2dcbcedc4"
+    },
+    {
+      "bytes": 22056,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__umap__rf__sigma.parquet",
+      "rows": 250,
+      "sha256": "63e8ba2696b2328948a2fc744978b752ed6ebbb17ec37847643cd7292b857277"
+    },
+    {
+      "bytes": 21929,
+      "path": "results/ensemble_var/cyp2d6_substrate_carbonmangels__umap__xgb__sigma.parquet",
+      "rows": 250,
+      "sha256": "1724b3708214c576b11c1d29ace0575ee989f492cb332c5baf30127f6f5f55cf"
+    },
+    {
+      "bytes": 263208,
+      "path": "results/ensemble_var/cyp2d6_veith__butina__dmpnn__sigma.parquet",
+      "rows": 5217,
+      "sha256": "79ced21d3f8a10a41439d9752c4a6f5790433b9136f66d66640c13463a8db00b"
+    },
+    {
+      "bytes": 257941,
+      "path": "results/ensemble_var/cyp2d6_veith__butina__rf__sigma.parquet",
+      "rows": 5217,
+      "sha256": "91d8c6251a3e41ead652f519e3ce9e364c3c839cc3dbd24b91b4e0d51d002e25"
+    },
+    {
+      "bytes": 262446,
+      "path": "results/ensemble_var/cyp2d6_veith__butina__xgb__sigma.parquet",
+      "rows": 5217,
+      "sha256": "a570f4875f4b5e578dae8d6d270ec2050f493a9cdd2c66d63745cca5848e1425"
+    },
+    {
+      "bytes": 262527,
+      "path": "results/ensemble_var/cyp2d6_veith__random__dmpnn__sigma.parquet",
+      "rows": 5216,
+      "sha256": "41584ea8b34696022555441f536b515963502499bca8ed6f928868a046f3d63d"
+    },
+    {
+      "bytes": 249439,
+      "path": "results/ensemble_var/cyp2d6_veith__random__rf__sigma.parquet",
+      "rows": 5216,
+      "sha256": "1556ea7ab06f91b8fbabc77fe679f0595dca79e5ff7a12aa28c1f9b21ccb1725"
+    },
+    {
+      "bytes": 263494,
+      "path": "results/ensemble_var/cyp2d6_veith__random__xgb__sigma.parquet",
+      "rows": 5216,
+      "sha256": "2e9024020c37c9520407c8c2b98dcae56eee99f1288375df45119ce3e067af5f"
+    },
+    {
+      "bytes": 263865,
+      "path": "results/ensemble_var/cyp2d6_veith__scaffold__dmpnn__sigma.parquet",
+      "rows": 5216,
+      "sha256": "4b921733169f32a7628603894cc0ec0497e72dc4b674233178781d8ccd57b550"
+    },
+    {
+      "bytes": 266972,
+      "path": "results/ensemble_var/cyp2d6_veith__scaffold__rf__sigma.parquet",
+      "rows": 5216,
+      "sha256": "7299c536ff6d281d78b0c114fd0f9b025ef59ba96e599a5281394b21d390f605"
+    },
+    {
+      "bytes": 265350,
+      "path": "results/ensemble_var/cyp2d6_veith__scaffold__xgb__sigma.parquet",
+      "rows": 5216,
+      "sha256": "e4e7379e6ea31decb2d5aec7a271f193a2a7b6e1e549fad12c59503f9ff3c725"
+    },
+    {
+      "bytes": 267095,
+      "path": "results/ensemble_var/cyp2d6_veith__umap__dmpnn__sigma.parquet",
+      "rows": 5379,
+      "sha256": "792011b5c3a5c6eea6eac5e2cd2b6266f29a876f6d34dcc9d766602bedd9a344"
+    },
+    {
+      "bytes": 237050,
+      "path": "results/ensemble_var/cyp2d6_veith__umap__rf__sigma.parquet",
+      "rows": 5379,
+      "sha256": "8c97d92011a51681d0679789eefa6c4f61026e912b8a4d26c2aca877c8c579cf"
+    },
+    {
+      "bytes": 264156,
+      "path": "results/ensemble_var/cyp2d6_veith__umap__xgb__sigma.parquet",
+      "rows": 5379,
+      "sha256": "fa066f7c75eb76fc77a609652e7e8eec28fbc253db873bec4ce48558e4861c97"
+    },
+    {
+      "bytes": 22904,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__butina__dmpnn__sigma.parquet",
+      "rows": 267,
+      "sha256": "2606b8af208896035a7826ce8ba789a3377dc1367c7eed95a890813fd696bb55"
+    },
+    {
+      "bytes": 23263,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__butina__rf__sigma.parquet",
+      "rows": 267,
+      "sha256": "040dd3ce04ac381d5c5931c6ae917778ea579a6fef79d74a0152dd40b20fe39e"
+    },
+    {
+      "bytes": 22895,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__butina__xgb__sigma.parquet",
+      "rows": 267,
+      "sha256": "904e83f0e333d0d155aa83a86effe9d0f2eba206cbdff52cae69900b41125f35"
+    },
+    {
+      "bytes": 23035,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__random__dmpnn__sigma.parquet",
+      "rows": 267,
+      "sha256": "4817094b79ff2b7d03551093c605adad5f6849907490feb1f0aa62047e3d3202"
+    },
+    {
+      "bytes": 23347,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__random__rf__sigma.parquet",
+      "rows": 267,
+      "sha256": "e76a8399568ae0ff0664511d5d5837e6036b3af1eb4ed2fcf5a898ab5fd78bd7"
+    },
+    {
+      "bytes": 22973,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__random__xgb__sigma.parquet",
+      "rows": 267,
+      "sha256": "8dd6b4dc781d060a399559482a396cd1c666443317df73104a1650ef69b82b55"
+    },
+    {
+      "bytes": 23095,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__scaffold__dmpnn__sigma.parquet",
+      "rows": 267,
+      "sha256": "e9976a9828e187033b6253edd19a8326a2f7b91747514a5d3aa321d7be8b7f1c"
+    },
+    {
+      "bytes": 23443,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__scaffold__rf__sigma.parquet",
+      "rows": 267,
+      "sha256": "3c914c44f1682d7c7aa6540d4a437983bad79c818f0343fdfb807d5a2fb90640"
+    },
+    {
+      "bytes": 23002,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__scaffold__xgb__sigma.parquet",
+      "rows": 267,
+      "sha256": "cbe33dd52e9897da5996583a0c232ca2784202011e5ae1c025fe4f02d7da37cd"
+    },
+    {
+      "bytes": 23433,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__umap__dmpnn__sigma.parquet",
+      "rows": 279,
+      "sha256": "4081e92f1ccd72717bee05355fb7909c3837b1a290efd71e206022515494118f"
+    },
+    {
+      "bytes": 23772,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__umap__rf__sigma.parquet",
+      "rows": 279,
+      "sha256": "60dbfe765f0dfb3d5247ee6955552dde29b379de2b5cd4de42b6ab39205f3be3"
+    },
+    {
+      "bytes": 23338,
+      "path": "results/ensemble_var/cyp3a4_substrate_carbonmangels__umap__xgb__sigma.parquet",
+      "rows": 279,
+      "sha256": "e9c4f8a796e1597e15b58f9d8bfc45e8b738ba869d8beae60f06b56a6c02ad04"
+    },
+    {
+      "bytes": 243552,
+      "path": "results/ensemble_var/cyp3a4_veith__butina__dmpnn__sigma.parquet",
+      "rows": 4899,
+      "sha256": "b8bc00c7790a2a825892a8fa9f5acb522d823202b4f14ccb8f7dc059a2d3b5d4"
+    },
+    {
+      "bytes": 228017,
+      "path": "results/ensemble_var/cyp3a4_veith__butina__rf__sigma.parquet",
+      "rows": 4899,
+      "sha256": "b8703e1e447fdaad6634c8008208851e200099570270b7630763edbc2dd00269"
+    },
+    {
+      "bytes": 246240,
+      "path": "results/ensemble_var/cyp3a4_veith__butina__xgb__sigma.parquet",
+      "rows": 4899,
+      "sha256": "6492832b1c983235f288cdd1ec8f67849a39c7aacf52744a874d8012be69b273"
+    },
+    {
+      "bytes": 248036,
+      "path": "results/ensemble_var/cyp3a4_veith__random__dmpnn__sigma.parquet",
+      "rows": 4900,
+      "sha256": "73aa4ad80745b910cc89dae517fa64d00db3852ac0503741b05a4930612e264d"
+    },
+    {
+      "bytes": 232159,
+      "path": "results/ensemble_var/cyp3a4_veith__random__rf__sigma.parquet",
+      "rows": 4900,
+      "sha256": "ee2c4a9fa467382818e664109343667d0503e6903fc249a97cebc99b382aef5e"
+    },
+    {
+      "bytes": 247527,
+      "path": "results/ensemble_var/cyp3a4_veith__random__xgb__sigma.parquet",
+      "rows": 4900,
+      "sha256": "6808b4d67dc28cf9d6fc1f1005cc0bafe74da8ab27605591e8ba1a21a33e147c"
+    },
+    {
+      "bytes": 248581,
+      "path": "results/ensemble_var/cyp3a4_veith__scaffold__dmpnn__sigma.parquet",
+      "rows": 4900,
+      "sha256": "acefcd6de6d5899a0397d9c8e5453e48243bba439706cee0eaf955597d4aa8e7"
+    },
+    {
+      "bytes": 240360,
+      "path": "results/ensemble_var/cyp3a4_veith__scaffold__rf__sigma.parquet",
+      "rows": 4900,
+      "sha256": "2089ac06891581e8aecb214cfc8cf3a4460486f46df1a53815f052ef4c470029"
+    },
+    {
+      "bytes": 249014,
+      "path": "results/ensemble_var/cyp3a4_veith__scaffold__xgb__sigma.parquet",
+      "rows": 4900,
+      "sha256": "22c704f78ad83a63ff27fe626487bca0f98e32cd40c3f1dbfca2cc657b56fdee"
+    },
+    {
+      "bytes": 243958,
+      "path": "results/ensemble_var/cyp3a4_veith__umap__dmpnn__sigma.parquet",
+      "rows": 4969,
+      "sha256": "f658ddbcb7d96a529457e31561c34c1b84d5c894939fbcb206ece6cd0dac659b"
+    },
+    {
+      "bytes": 201433,
+      "path": "results/ensemble_var/cyp3a4_veith__umap__rf__sigma.parquet",
+      "rows": 4969,
+      "sha256": "7001e3bb5da6e1840190c707c50382d2900c8cfb46369c45cd1d784fed9c8313"
+    },
+    {
+      "bytes": 244819,
+      "path": "results/ensemble_var/cyp3a4_veith__umap__xgb__sigma.parquet",
+      "rows": 4969,
+      "sha256": "9ff5afbf5d98ebec5c8b9dd424790ab73cd6a404fdbfd021b8df3059dcef023f"
+    },
+    {
+      "bytes": 18725,
+      "path": "results/ensemble_var/dili__butina__dmpnn__sigma.parquet",
+      "rows": 187,
+      "sha256": "42b0b223fbd33ec04516fc2d12e725bfcab47cd071b9318fec658540e7c0c83b"
+    },
+    {
+      "bytes": 18808,
+      "path": "results/ensemble_var/dili__butina__rf__sigma.parquet",
+      "rows": 187,
+      "sha256": "95566cf26686793b34c788d66cdf67917d151e400c7bd98e90387a49638148b8"
+    },
+    {
+      "bytes": 18705,
+      "path": "results/ensemble_var/dili__butina__xgb__sigma.parquet",
+      "rows": 187,
+      "sha256": "210ff3c77611cde465dbef191ace6bdd1c267eaca367369bb67e6659f587febb"
+    },
+    {
+      "bytes": 18861,
+      "path": "results/ensemble_var/dili__random__dmpnn__sigma.parquet",
+      "rows": 187,
+      "sha256": "a75e2d0425b55b2f6de8e4c06c9f17524b7159f9974d2882a57e45188c99079a"
+    },
+    {
+      "bytes": 18947,
+      "path": "results/ensemble_var/dili__random__rf__sigma.parquet",
+      "rows": 187,
+      "sha256": "040c889ea83ed17862d9f23d4df2e520fff02605f670470f0971b2a0302328f7"
+    },
+    {
+      "bytes": 18845,
+      "path": "results/ensemble_var/dili__random__xgb__sigma.parquet",
+      "rows": 187,
+      "sha256": "06e973a211d1ea748785ca19ab19725fef139b4136bfe2a8dcc210cc74f1df17"
+    },
+    {
+      "bytes": 18724,
+      "path": "results/ensemble_var/dili__scaffold__dmpnn__sigma.parquet",
+      "rows": 187,
+      "sha256": "1e5f509a3239936dba46202715f783c9af7ecd51b19be40e8abbdfba0282382a"
+    },
+    {
+      "bytes": 18865,
+      "path": "results/ensemble_var/dili__scaffold__rf__sigma.parquet",
+      "rows": 187,
+      "sha256": "030622ad83ef8b20b250f59639c5d6c06d22aebf39ad8e90a31cdcb1e9c633d0"
+    },
+    {
+      "bytes": 18702,
+      "path": "results/ensemble_var/dili__scaffold__xgb__sigma.parquet",
+      "rows": 187,
+      "sha256": "13e412bb378ca7da07a66440466e4c833be357323ad3986ee990030fe02f765e"
+    },
+    {
+      "bytes": 18954,
+      "path": "results/ensemble_var/dili__umap__dmpnn__sigma.parquet",
+      "rows": 198,
+      "sha256": "4d5da928232b580da84e5315aad0d30a6f96a319721f8eb9186eb3d12f933342"
+    },
+    {
+      "bytes": 19427,
+      "path": "results/ensemble_var/dili__umap__rf__sigma.parquet",
+      "rows": 198,
+      "sha256": "21a8854c455cd8df704a3ed5a30022eeca4e961e632f555ccdae2b9e6c4d7582"
+    },
+    {
+      "bytes": 19214,
+      "path": "results/ensemble_var/dili__umap__xgb__sigma.parquet",
+      "rows": 198,
+      "sha256": "4ded273b3420c4177b2f131228e5923b035f630f2ed36b8a0fbf8ad8dd742acd"
+    },
+    {
+      "bytes": 23663,
+      "path": "results/ensemble_var/half_life_obach__butina__dmpnn__sigma.parquet",
+      "rows": 267,
+      "sha256": "e9336357959be22328051eab372e67f10fff9371ec2014f06393d9ab7a711a41"
+    },
+    {
+      "bytes": 23996,
+      "path": "results/ensemble_var/half_life_obach__butina__rf__sigma.parquet",
+      "rows": 267,
+      "sha256": "642fc5b9de18d372c05633b2171e50b826e458ff938cc2ab878395c831aa5c9c"
+    },
+    {
+      "bytes": 23612,
+      "path": "results/ensemble_var/half_life_obach__butina__xgb__sigma.parquet",
+      "rows": 267,
+      "sha256": "48caec2d45228b805c7f2f4968783cd786ba2879422a92260a3b9d35ee7d6c31"
+    },
+    {
+      "bytes": 23800,
+      "path": "results/ensemble_var/half_life_obach__random__dmpnn__sigma.parquet",
+      "rows": 266,
+      "sha256": "7c8d8dcf91ec467cfe5d3d9c91afd89652cd606184452793ffa875f80c74fc73"
+    },
+    {
+      "bytes": 24052,
+      "path": "results/ensemble_var/half_life_obach__random__rf__sigma.parquet",
+      "rows": 266,
+      "sha256": "40297bd41d63e34e2e2ef702cdd1d421b23a07c228be204279ec29162e5a3232"
+    },
+    {
+      "bytes": 19837,
+      "path": "results/ensemble_var/half_life_obach__random__xgb__sigma.parquet",
+      "rows": 266,
+      "sha256": "7fc56bd0037958ddb6e9eaf2b4726e1c565e85f7c50dcaee197196632f46b26e"
+    },
+    {
+      "bytes": 23750,
+      "path": "results/ensemble_var/half_life_obach__scaffold__dmpnn__sigma.parquet",
+      "rows": 266,
+      "sha256": "047141fcce35498d44aa1a15259cc9af0735a23d1ced83777843e0f78185192a"
+    },
+    {
+      "bytes": 24085,
+      "path": "results/ensemble_var/half_life_obach__scaffold__rf__sigma.parquet",
+      "rows": 266,
+      "sha256": "2f6629824ecf6b528292f32c29a4000ae83f193b28c40b99261bf2061f11b08d"
+    },
+    {
+      "bytes": 23705,
+      "path": "results/ensemble_var/half_life_obach__scaffold__xgb__sigma.parquet",
+      "rows": 266,
+      "sha256": "653ccba06da570f2733a01275fdc764a13295a16b68e065bc39d6b457fd0ffac"
+    },
+    {
+      "bytes": 23744,
+      "path": "results/ensemble_var/half_life_obach__umap__dmpnn__sigma.parquet",
+      "rows": 271,
+      "sha256": "d827c204d65720db8a45d9103c8721521a44f4761378b2f5b3160260c7f4ca11"
+    },
+    {
+      "bytes": 24005,
+      "path": "results/ensemble_var/half_life_obach__umap__rf__sigma.parquet",
+      "rows": 271,
+      "sha256": "a89ad35135685696574e28e3ae17cf6beb8c537aa8d15ef119d396da4ba21c83"
+    },
+    {
+      "bytes": 23653,
+      "path": "results/ensemble_var/half_life_obach__umap__xgb__sigma.parquet",
+      "rows": 271,
+      "sha256": "ec14c24fdf52eb3eed03fcc2a9d75f9470c3942980c760edcf18dbc7ea362cdf"
+    },
+    {
+      "bytes": 19903,
+      "path": "results/ensemble_var/hia_hou__butina__dmpnn__sigma.parquet",
+      "rows": 231,
+      "sha256": "1a3940e27036ea557ec2bcdf0496caa52ce0b911788c468277ee74f8fab492ef"
+    },
+    {
+      "bytes": 20221,
+      "path": "results/ensemble_var/hia_hou__butina__rf__sigma.parquet",
+      "rows": 231,
+      "sha256": "776a5673d3fd69edb1e142acb192a0e3a051e58989caf3e46b8d4b8b1d185421"
+    },
+    {
+      "bytes": 20650,
+      "path": "results/ensemble_var/hia_hou__butina__xgb__sigma.parquet",
+      "rows": 231,
+      "sha256": "6eff512ddaaf82114b08b548982867ff212df98daf0d8661bb834dc4f3cf6b95"
+    },
+    {
+      "bytes": 20389,
+      "path": "results/ensemble_var/hia_hou__random__dmpnn__sigma.parquet",
+      "rows": 231,
+      "sha256": "84363243d83c9f16f03fe25b3d5a3a0c746b2a453077a2814342c506c5b52c8f"
+    },
+    {
+      "bytes": 20096,
+      "path": "results/ensemble_var/hia_hou__random__rf__sigma.parquet",
+      "rows": 231,
+      "sha256": "5acd1824715d88217bd4b8d1be8bef5380d9d5413503ceca57720e92fe1335e6"
+    },
+    {
+      "bytes": 20729,
+      "path": "results/ensemble_var/hia_hou__random__xgb__sigma.parquet",
+      "rows": 231,
+      "sha256": "e71a7b708b778539dcbed74d4fa18ed7b1504587a89bbe4f992812e047c73114"
+    },
+    {
+      "bytes": 20259,
+      "path": "results/ensemble_var/hia_hou__scaffold__dmpnn__sigma.parquet",
+      "rows": 231,
+      "sha256": "1203e97bc6d511d941f09a7b255c3c2811e769298283804fa27e2e50e2cdfd2d"
+    },
+    {
+      "bytes": 20294,
+      "path": "results/ensemble_var/hia_hou__scaffold__rf__sigma.parquet",
+      "rows": 231,
+      "sha256": "251174173eb909ad379ad56ac4b779b5da065784dc00a9e7eb47b43361e845bc"
+    },
+    {
+      "bytes": 20782,
+      "path": "results/ensemble_var/hia_hou__scaffold__xgb__sigma.parquet",
+      "rows": 231,
+      "sha256": "bfb0b5eb5e740c10d43e3947a135adc34266f70441083ecda0ce822c1ead0a67"
+    },
+    {
+      "bytes": 19111,
+      "path": "results/ensemble_var/hia_hou__umap__dmpnn__sigma.parquet",
+      "rows": 227,
+      "sha256": "f230c009546b71e302b2d591eb0666a11837bac57c9ef88f048944eb10ae3521"
+    },
+    {
+      "bytes": 20496,
+      "path": "results/ensemble_var/hia_hou__umap__rf__sigma.parquet",
+      "rows": 227,
+      "sha256": "762baef1dda729af1fd56e05ccec1fdff7434e060f478c3c902eda94396a8823"
+    },
+    {
+      "bytes": 20542,
+      "path": "results/ensemble_var/hia_hou__umap__xgb__sigma.parquet",
+      "rows": 227,
+      "sha256": "c74b5070bd6007e2178e86bdc851d302969e27937447c4126a5ebba4ac78e642"
+    },
+    {
+      "bytes": 160978,
+      "path": "results/ensemble_var/ld50_zhu__butina__dmpnn__sigma.parquet",
+      "rows": 2938,
+      "sha256": "9246fad824ef433bba074c9256d62f54723d52047cfba6d3589bc2c37b339b22"
+    },
+    {
+      "bytes": 166653,
+      "path": "results/ensemble_var/ld50_zhu__butina__rf__sigma.parquet",
+      "rows": 2938,
+      "sha256": "4b6a2d69f2d398ea3c0785591713166c84770cbc8f4a87773762372a3f5c5a14"
+    },
+    {
+      "bytes": 160969,
+      "path": "results/ensemble_var/ld50_zhu__butina__xgb__sigma.parquet",
+      "rows": 2938,
+      "sha256": "7a09def490628e4bb27538605565b5580948b9eb78b9554f09c9a42af16a703c"
+    },
+    {
+      "bytes": 161822,
+      "path": "results/ensemble_var/ld50_zhu__random__dmpnn__sigma.parquet",
+      "rows": 2936,
+      "sha256": "892c74c6fa53e088f551a3209af6624ae00e96d36f42f7c7d325bf17f6fa700e"
+    },
+    {
+      "bytes": 167260,
+      "path": "results/ensemble_var/ld50_zhu__random__rf__sigma.parquet",
+      "rows": 2936,
+      "sha256": "95b73555ad30e6213cd4190ca6dd4bb6c936dce738d26d33c1053adf1daf9ee9"
+    },
+    {
+      "bytes": 161688,
+      "path": "results/ensemble_var/ld50_zhu__random__xgb__sigma.parquet",
+      "rows": 2936,
+      "sha256": "7dd03748674ead4de34dbdb2adead38ae69c9fb18280d88f9a6c0ad7b02faecd"
+    },
+    {
+      "bytes": 161133,
+      "path": "results/ensemble_var/ld50_zhu__scaffold__dmpnn__sigma.parquet",
+      "rows": 2934,
+      "sha256": "58102dfaf57a7c38f8284aa908c688f7e2f48a8e0dc2b7c54093c0b17a1fe131"
+    },
+    {
+      "bytes": 166803,
+      "path": "results/ensemble_var/ld50_zhu__scaffold__rf__sigma.parquet",
+      "rows": 2934,
+      "sha256": "a13e9e3b873a73705b8de16ce5b9e38b6db0050a76bd422403c548f2160002a8"
+    },
+    {
+      "bytes": 161002,
+      "path": "results/ensemble_var/ld50_zhu__scaffold__xgb__sigma.parquet",
+      "rows": 2934,
+      "sha256": "c1457eb1caed618fa906a686214121c1b3479b4781822f205e50508aaeb24f7a"
+    },
+    {
+      "bytes": 154186,
+      "path": "results/ensemble_var/ld50_zhu__umap__dmpnn__sigma.parquet",
+      "rows": 2804,
+      "sha256": "220c3c5b528f4ef8135aa290f1cc5407bedb378d52f8ea4939d539f460d9325a"
+    },
+    {
+      "bytes": 159576,
+      "path": "results/ensemble_var/ld50_zhu__umap__rf__sigma.parquet",
+      "rows": 2804,
+      "sha256": "b7d667dcb3dcc57bcbfae0ae1c6e05ef53878211c35f94b5239c013b021475d3"
+    },
+    {
+      "bytes": 154092,
+      "path": "results/ensemble_var/ld50_zhu__umap__xgb__sigma.parquet",
+      "rows": 2804,
+      "sha256": "5fe5de6e7ed68cbd7804577d802edcd48981361e528422ac96efe7de89d05463"
+    },
+    {
+      "bytes": 94892,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__butina__dmpnn__sigma.parquet",
+      "rows": 1681,
+      "sha256": "a92cfa138bb5d5b40f702147e301f882a77b7cfca32946a09bdffd7412475646"
+    },
+    {
+      "bytes": 97299,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__butina__rf__sigma.parquet",
+      "rows": 1681,
+      "sha256": "5a7cb6b4b57fee4bda2dfa226f6a98eeeebb6a4e35f650e6b83d319564d39f15"
+    },
+    {
+      "bytes": 94357,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__butina__xgb__sigma.parquet",
+      "rows": 1681,
+      "sha256": "a348b211b143d8752f6f02b8def76e915bc64e2626a9dc9e48926f1b1cc4f378"
+    },
+    {
+      "bytes": 95585,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__random__dmpnn__sigma.parquet",
+      "rows": 1680,
+      "sha256": "4fe4156cb3b341250ba726858b6ae31852a16098a8c830a49ed822ea3783ebd3"
+    },
+    {
+      "bytes": 97945,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__random__rf__sigma.parquet",
+      "rows": 1680,
+      "sha256": "9c54e0fe65db9ecd8ef4d1337a487d8b9968c2f7beb39fba850a025b92f08685"
+    },
+    {
+      "bytes": 95043,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__random__xgb__sigma.parquet",
+      "rows": 1680,
+      "sha256": "2807698c15589d19cdaddf87f3a7938c338671435d1395154ab058f481941335"
+    },
+    {
+      "bytes": 95751,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__scaffold__dmpnn__sigma.parquet",
+      "rows": 1680,
+      "sha256": "5f39f3108f1333f5356db373573ed0f2ef187e8e6ce2142538df1baf4722ce8e"
+    },
+    {
+      "bytes": 98701,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__scaffold__rf__sigma.parquet",
+      "rows": 1680,
+      "sha256": "d4713759db351e166d9d00c7f52adc9a1bfb935d0896d887d4078889da6d27ba"
+    },
+    {
+      "bytes": 95728,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__scaffold__xgb__sigma.parquet",
+      "rows": 1680,
+      "sha256": "babcb786adf96abe43ff2cc931b5715fb8f4896f2f676406a2f8600ce021bbb6"
+    },
+    {
+      "bytes": 94607,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__umap__dmpnn__sigma.parquet",
+      "rows": 1700,
+      "sha256": "ddbd68286b9b67048f69e35d944ff253c7ebb43dcc4c5ed1903553b5cc05d6c5"
+    },
+    {
+      "bytes": 96865,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__umap__rf__sigma.parquet",
+      "rows": 1700,
+      "sha256": "ede7c26f44c9cde85a3e820ea3d6f7b917724bcdce04daed78e07b9194f74983"
+    },
+    {
+      "bytes": 93843,
+      "path": "results/ensemble_var/lipophilicity_astrazeneca__umap__xgb__sigma.parquet",
+      "rows": 1700,
+      "sha256": "fbb1696c86376a8047856e93165f443da2f2c2e7e31a7faebb6feb17ca81db96"
+    },
+    {
+      "bytes": 33600,
+      "path": "results/ensemble_var/pgp_broccatelli__butina__dmpnn__sigma.parquet",
+      "rows": 486,
+      "sha256": "65eff5fe86e819ed2d9afa92a1fc5aad48ba04ad285c09db3b7af19f700ee50a"
+    },
+    {
+      "bytes": 33048,
+      "path": "results/ensemble_var/pgp_broccatelli__butina__rf__sigma.parquet",
+      "rows": 486,
+      "sha256": "ec4209e5caa9a044d2fad441586161502f7a3827841cca6e6ebc84e536419056"
+    },
+    {
+      "bytes": 33451,
+      "path": "results/ensemble_var/pgp_broccatelli__butina__xgb__sigma.parquet",
+      "rows": 486,
+      "sha256": "abc45768bba05e457e6b2673e5df1b2b66926bc9035579c5895e6d62144c8954"
+    },
+    {
+      "bytes": 33352,
+      "path": "results/ensemble_var/pgp_broccatelli__random__dmpnn__sigma.parquet",
+      "rows": 485,
+      "sha256": "ce622d8d1c069fa8d611e5d93d0dcce4c706eeff24e4ae372a903aaa8184b9e7"
+    },
+    {
+      "bytes": 32583,
+      "path": "results/ensemble_var/pgp_broccatelli__random__rf__sigma.parquet",
+      "rows": 485,
+      "sha256": "427ff20f537e356de163e1fecd38cb7ccd766d8c9f2ae7b7f84181663943fd42"
+    },
+    {
+      "bytes": 33067,
+      "path": "results/ensemble_var/pgp_broccatelli__random__xgb__sigma.parquet",
+      "rows": 485,
+      "sha256": "4ca93e6c39e028ee7ab9ee462663ce814c0f75bf5f1fff6cd3035195a95be566"
+    },
+    {
+      "bytes": 33756,
+      "path": "results/ensemble_var/pgp_broccatelli__scaffold__dmpnn__sigma.parquet",
+      "rows": 485,
+      "sha256": "d82daf30ce7d2d32e2ee0f778264404d8e7923b8b52a11ee1ed874fc4cd44ddb"
+    },
+    {
+      "bytes": 33205,
+      "path": "results/ensemble_var/pgp_broccatelli__scaffold__rf__sigma.parquet",
+      "rows": 485,
+      "sha256": "1686b3737be658e6624c7210eb62e8e3032fcd0f310058634c26a5ef851b481f"
+    },
+    {
+      "bytes": 33731,
+      "path": "results/ensemble_var/pgp_broccatelli__scaffold__xgb__sigma.parquet",
+      "rows": 485,
+      "sha256": "2bb1fee7b97289331e908b512b07970a84b997e52cfbddfde4d4338f197b66c1"
+    },
+    {
+      "bytes": 32253,
+      "path": "results/ensemble_var/pgp_broccatelli__umap__dmpnn__sigma.parquet",
+      "rows": 461,
+      "sha256": "03bb80b4c218e0a073976b57d54f1cadb7c4ca88dbd4d33c87bc08b0823d2c1b"
+    },
+    {
+      "bytes": 32396,
+      "path": "results/ensemble_var/pgp_broccatelli__umap__rf__sigma.parquet",
+      "rows": 461,
+      "sha256": "043bd6814249a6395869b4139fdb90886e41f2ca25b988ecd23b1af8291b1b65"
+    },
+    {
+      "bytes": 32122,
+      "path": "results/ensemble_var/pgp_broccatelli__umap__xgb__sigma.parquet",
+      "rows": 461,
+      "sha256": "42b8d82be0ddcc371b2db0e23745ae6f1b35c7a6049034fe42c05633eb0071f2"
+    },
+    {
+      "bytes": 43056,
+      "path": "results/ensemble_var/ppbr_az__butina__dmpnn__sigma.parquet",
+      "rows": 646,
+      "sha256": "dcca5d528c5b51c9a6d277804fc1427ec611461c582db362f6f8897d31b29bf1"
+    },
+    {
+      "bytes": 44204,
+      "path": "results/ensemble_var/ppbr_az__butina__rf__sigma.parquet",
+      "rows": 646,
+      "sha256": "179c6f408e8d3b21ab6dde6a0a8f427fe537f30e26b5ba309a2553fce21133cd"
+    },
+    {
+      "bytes": 42922,
+      "path": "results/ensemble_var/ppbr_az__butina__xgb__sigma.parquet",
+      "rows": 646,
+      "sha256": "ae2a971109b67cca654e39f0b0c9d1307fee52edce70a4347ca077ef4c6b349a"
+    },
+    {
+      "bytes": 43268,
+      "path": "results/ensemble_var/ppbr_az__random__dmpnn__sigma.parquet",
+      "rows": 646,
+      "sha256": "04ee6317e6bc178e757ecd0c93bbf35294817c3cbb3bb03c657295854de6e0c1"
+    },
+    {
+      "bytes": 44355,
+      "path": "results/ensemble_var/ppbr_az__random__rf__sigma.parquet",
+      "rows": 646,
+      "sha256": "d4e5075ae906f7d74345b0fd30896fc833fa05a89dc66b3d6a9bb2c66b93be14"
+    },
+    {
+      "bytes": 43085,
+      "path": "results/ensemble_var/ppbr_az__random__xgb__sigma.parquet",
+      "rows": 646,
+      "sha256": "6233519c8b2b3f3e88874c71a98f0e01e9caf7259f552ebd156459d22bd22b1b"
+    },
+    {
+      "bytes": 43486,
+      "path": "results/ensemble_var/ppbr_az__scaffold__dmpnn__sigma.parquet",
+      "rows": 646,
+      "sha256": "6294233706e31fdbdbbba19b1caec0b8aef21e8a08bf221cdf65ca688e7df10c"
+    },
+    {
+      "bytes": 44752,
+      "path": "results/ensemble_var/ppbr_az__scaffold__rf__sigma.parquet",
+      "rows": 646,
+      "sha256": "e2f828909e05171b1fc4e3270949c9b31dd9221fbe25b8c91f3b2f31497cab46"
+    },
+    {
+      "bytes": 43473,
+      "path": "results/ensemble_var/ppbr_az__scaffold__xgb__sigma.parquet",
+      "rows": 646,
+      "sha256": "a56d07e0024bc6a396d1132a23a02e71d6c67d78be841b6d8b0c0f8c9ebbf711"
+    },
+    {
+      "bytes": 43486,
+      "path": "results/ensemble_var/ppbr_az__umap__dmpnn__sigma.parquet",
+      "rows": 672,
+      "sha256": "f28d76f34dc5393decc6dabdc1c5c66cd6b5d6db9f11f0796d8d802ae8b9e36f"
+    },
+    {
+      "bytes": 44357,
+      "path": "results/ensemble_var/ppbr_az__umap__rf__sigma.parquet",
+      "rows": 672,
+      "sha256": "a9105b4ec273f6d229058e799294c13b3e8cf0b1658a4962245761847244cfc5"
+    },
+    {
+      "bytes": 43029,
+      "path": "results/ensemble_var/ppbr_az__umap__xgb__sigma.parquet",
+      "rows": 672,
+      "sha256": "c7adb81908fdd6dd4f6e0cb2f35fa45eb964847f0cec1cb0d5cb758458a85100"
+    },
+    {
+      "bytes": 217048,
+      "path": "results/ensemble_var/solubility_aqsoldb__butina__dmpnn__sigma.parquet",
+      "rows": 3743,
+      "sha256": "a1d99f3553843eae3d0cf8dc97e18236977321291185c6c829e929f2527be4a9"
+    },
+    {
+      "bytes": 222073,
+      "path": "results/ensemble_var/solubility_aqsoldb__butina__rf__sigma.parquet",
+      "rows": 3743,
+      "sha256": "2f8add2621871acc93b9483d5a701270f39e0aace6b29ee9916bc03314c24bf9"
+    },
+    {
+      "bytes": 216157,
+      "path": "results/ensemble_var/solubility_aqsoldb__butina__xgb__sigma.parquet",
+      "rows": 3743,
+      "sha256": "d5f0d6aeef5efc0152b1aa5b276efdc49ace61bb629fd18bddecf6dcfeef8da9"
+    },
+    {
+      "bytes": 212247,
+      "path": "results/ensemble_var/solubility_aqsoldb__random__dmpnn__sigma.parquet",
+      "rows": 3740,
+      "sha256": "3c1945e6fcd3f5fdde7fd5f2e66005a4c89d41380328c955548007e2284433c5"
+    },
+    {
+      "bytes": 217442,
+      "path": "results/ensemble_var/solubility_aqsoldb__random__rf__sigma.parquet",
+      "rows": 3740,
+      "sha256": "755e229413c1f1929a50c109b02270eabf87906c5e765330af28192fd9f39f97"
+    },
+    {
+      "bytes": 211354,
+      "path": "results/ensemble_var/solubility_aqsoldb__random__xgb__sigma.parquet",
+      "rows": 3740,
+      "sha256": "b9472dd75e69aa9de1c4d7682bf32d5c30cc442fbfd115813e9da62872af1507"
+    },
+    {
+      "bytes": 210533,
+      "path": "results/ensemble_var/solubility_aqsoldb__scaffold__dmpnn__sigma.parquet",
+      "rows": 3741,
+      "sha256": "f42020f0f98a46daaaa6547c458866ab75ddd4fc92012267f17f31f56d98c69e"
+    },
+    {
+      "bytes": 216180,
+      "path": "results/ensemble_var/solubility_aqsoldb__scaffold__rf__sigma.parquet",
+      "rows": 3741,
+      "sha256": "7b1a47c856a71e43c0a8ab2ac65772847b37fc37dc1d3b4166ba8b712c2f4468"
+    },
+    {
+      "bytes": 209298,
+      "path": "results/ensemble_var/solubility_aqsoldb__scaffold__xgb__sigma.parquet",
+      "rows": 3741,
+      "sha256": "d2133dc693a68a84b5becbc0eed5ac57034d2c3d28f88026ededc18fbe52fe78"
+    },
+    {
+      "bytes": 224181,
+      "path": "results/ensemble_var/solubility_aqsoldb__umap__dmpnn__sigma.parquet",
+      "rows": 4018,
+      "sha256": "7750f4d1ecf33cffcc8dd08821a9ab48f623efb4024cbce1d89286db2dac5c45"
+    },
+    {
+      "bytes": 230174,
+      "path": "results/ensemble_var/solubility_aqsoldb__umap__rf__sigma.parquet",
+      "rows": 4018,
+      "sha256": "2de61ef07593d32acd24e47c8c1401ed0898202731b52e4e1d20a3ae8d19f4de"
+    },
+    {
+      "bytes": 223191,
+      "path": "results/ensemble_var/solubility_aqsoldb__umap__xgb__sigma.parquet",
+      "rows": 4018,
+      "sha256": "4b9fdff7791398c4484fb77964b30eea60bc9bf8590d3ec13478d6c9f89b7e8b"
+    },
+    {
+      "bytes": 32757,
+      "path": "results/ensemble_var/vdss_lombardo__butina__dmpnn__sigma.parquet",
+      "rows": 444,
+      "sha256": "fe9d5adc8524b9e98d6de55f754e2f0af9e720e76f9c1fb200c3833d86a71c3d"
+    },
+    {
+      "bytes": 33301,
+      "path": "results/ensemble_var/vdss_lombardo__butina__rf__sigma.parquet",
+      "rows": 444,
+      "sha256": "43c28cb2df192dd6e2bf8296af236508657eebc70227387d7215bf77ecc7ff88"
+    },
+    {
+      "bytes": 31911,
+      "path": "results/ensemble_var/vdss_lombardo__butina__xgb__sigma.parquet",
+      "rows": 444,
+      "sha256": "e0bf8aba8e9e738103abcfa8f9676ee20a9f5684a6a76600f0678cd96e2305c9"
+    },
+    {
+      "bytes": 33173,
+      "path": "results/ensemble_var/vdss_lombardo__random__dmpnn__sigma.parquet",
+      "rows": 444,
+      "sha256": "829f1d4970ad8f2d1024598867d173014e44972127cd2662917cc39b2cbf0872"
+    },
+    {
+      "bytes": 33744,
+      "path": "results/ensemble_var/vdss_lombardo__random__rf__sigma.parquet",
+      "rows": 444,
+      "sha256": "f8b6b9d579d3af515bf87aa797e5e87cfa8bf2060e35817d2efa0308177a2b58"
+    },
+    {
+      "bytes": 33006,
+      "path": "results/ensemble_var/vdss_lombardo__random__xgb__sigma.parquet",
+      "rows": 444,
+      "sha256": "f5cd94b7193b6fbd9ef430beb706dfc5ecbbbf8cbc9a7b1ab17b1e85faf8defb"
+    },
+    {
+      "bytes": 33305,
+      "path": "results/ensemble_var/vdss_lombardo__scaffold__dmpnn__sigma.parquet",
+      "rows": 444,
+      "sha256": "9606480e2cc651f0537982fb97ffc3fd4333e06fc76d8b141024f7481c15297d"
+    },
+    {
+      "bytes": 33860,
+      "path": "results/ensemble_var/vdss_lombardo__scaffold__rf__sigma.parquet",
+      "rows": 444,
+      "sha256": "714c1db9b47ef6478d7e3cccc7ee1858c1cc1f349ffb8e222c1b4c923d332250"
+    },
+    {
+      "bytes": 33187,
+      "path": "results/ensemble_var/vdss_lombardo__scaffold__xgb__sigma.parquet",
+      "rows": 444,
+      "sha256": "6e5aef8042af9fe1d203b7dbd2feb65f54bfb8a13188b5750620bea761866808"
+    },
+    {
+      "bytes": 34123,
+      "path": "results/ensemble_var/vdss_lombardo__umap__dmpnn__sigma.parquet",
+      "rows": 474,
+      "sha256": "f51154fa727684707b9e2ea8634ea344ee0a12e1e823b701852591def38ba1e5"
+    },
+    {
+      "bytes": 34702,
+      "path": "results/ensemble_var/vdss_lombardo__umap__rf__sigma.parquet",
+      "rows": 474,
+      "sha256": "18efb0e03f9de7cd866eb5a40e058e518174b26fecb545bc1a0b67c49dd95f81"
+    },
+    {
+      "bytes": 33800,
+      "path": "results/ensemble_var/vdss_lombardo__umap__xgb__sigma.parquet",
+      "rows": 474,
+      "sha256": "3e7145441bfc96b1492ef4a38af5d75b38375e5b59819c18d34c3a571bfb2d2b"
+    },
+    {
+      "bytes": 453204,
+      "path": "results/metrics/p5_conditional_by_estimator.parquet",
+      "rows": 497430,
+      "sha256": "7910e20ca69ef8f0ff80f1ead80d58154286b580b93353714df66c89c3d69883"
+    },
+    {
+      "bytes": 328147,
+      "path": "results/metrics/p5_coverage_by_activity.parquet",
+      "rows": 497430,
+      "sha256": "9c33614e3ed94b538e61d627e7398e1f8390a24ec7f613b21a80baeec88d5d7c"
+    },
+    {
+      "bytes": 248289,
+      "path": "results/metrics/p5_mondrian_molecules.parquet",
+      "rows": 497430,
+      "sha256": "91bbd8914308d04ed5eb9eb00ea8c6bbbf1bf0338fae023a7818cb0f5ae05449"
+    },
+    {
+      "bytes": 62837,
+      "path": "results/metrics/p5_sigma_summary.csv",
+      "rows": 702,
+      "sha256": "652d838fd990973f128d0edccebd8539b946a7708ef6e45c6d6104ab715669b1"
+    },
+    {
+      "bytes": 50554,
+      "path": "results/metrics/p5_sigma_vs_error.csv",
+      "rows": 558,
+      "sha256": "f3d7bbc15fd84f566d22a2bffde6811c5b4c08daf3d467768ca2bdd192350107"
+    },
+    {
+      "bytes": 212642,
+      "path": "results/metrics/p5_validation_crepes.csv",
+      "rows": 1770,
+      "sha256": "960b1f6f05277609f1f876b8723ea94de78413f942c6cd6210ff9abe6a8dfa2f"
+    },
+    {
+      "bytes": 123912,
+      "path": "results/metrics/p5_validation_mapie.csv",
+      "rows": 1095,
+      "sha256": "c4cd458729ed0e41799d68faf1eea8f0ecc034a7a9833f8c866b2b248af80695"
+    },
+    {
+      "bytes": 327,
+      "path": "src/conformal/__init__.py",
+      "rows": null,
+      "sha256": "d53100632b582d8ab4b7791b3f5f67c1942d27ee559bbefbd41142d6070e3803"
+    },
+    {
+      "bytes": 5807,
+      "path": "src/conformal/classification.py",
+      "rows": null,
+      "sha256": "5c058a57b58674d37eb5f780bd3ea4b4ffe5d49445d6624908c29d6c0e0bf52b"
+    },
+    {
+      "bytes": 3779,
+      "path": "src/conformal/core.py",
+      "rows": null,
+      "sha256": "4a6ccb7f7b34dd7cb3ee08d348c7c21e9cbaef1abbc74576e7cf680ed946abd3"
+    },
+    {
+      "bytes": 5904,
+      "path": "src/conformal/difficulty.py",
+      "rows": null,
+      "sha256": "7413ee7f824901e2b12a6e4e7305bf4abf259d8dfe9d2666a9b838ea774cd6b0"
+    },
+    {
+      "bytes": 10147,
+      "path": "src/conformal/lock_phase5.py",
+      "rows": null,
+      "sha256": "b75941465461c73a08d6a047e807742b303c33443959e2ad2a840a899bba0522"
+    },
+    {
+      "bytes": 8023,
+      "path": "src/conformal/mondrian.py",
+      "rows": null,
+      "sha256": "52071ff9c01d85e1042d0a4f499ea07ba54ad375116f567d4778ca4d3091f87a"
+    },
+    {
+      "bytes": 5310,
+      "path": "src/conformal/normalised.py",
+      "rows": null,
+      "sha256": "cabcaf39bad0c89b84a587eb9090575533f910adcd1dabe0fb4fb3ae3a93be27"
+    },
+    {
+      "bytes": 7983,
+      "path": "src/conformal/sweep.py",
+      "rows": null,
+      "sha256": "aef54e8d5e5ea1d3f682e0ce870012ad6861442a7f88b0bc24c5db292af2b675"
+    },
+    {
+      "bytes": 4449,
+      "path": "src/conformal/validate.py",
+      "rows": null,
+      "sha256": "7a778ee23475f88d6e36ba26cc3ef3d9d8086dfa53faf6fe4d011523df653694"
+    },
+    {
+      "bytes": 5411,
+      "path": "tests/test_phase5.py",
+      "rows": null,
+      "sha256": "3b36ea313679c01a61f5d1c3f327686c9d79dffdca1306ff52c17e396699731a"
+    }
+  ],
+  "configs": [],
+  "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
+  "git_commit": "3fd6a9f43a727586285d16ecb1f7a41f8155dcae-dirty",
+  "notes": "Phase 5 locked. Conformal outputs frozen. Coverage and efficiency for 39,294 cells over 6 variants and 3 nominal levels.",
+  "phase": "5",
+  "written": "2026-12-14T04:36:38+00:00"
+}

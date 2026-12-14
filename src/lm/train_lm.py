@@ -289,7 +289,12 @@ def main() -> None:
     if a.splits:
         pairs = pairs[pairs.split.isin(a.splits)]
 
-    order = (pairs.endpoint_id.value_counts().index.tolist())
+    # Largest endpoints first, so an interruption costs the cheap runs rather
+    # than cyp2d6_veith. value_counts() orders by how many SPLITS an endpoint
+    # has, which is 4 or 5 for every endpoint and therefore nearly arbitrary.
+    order = (sizes[sizes.n_units.notna()].groupby("endpoint_id").n_units.max()
+             .sort_values(ascending=False).index.tolist())
+    order = [e for e in order if e in set(pairs.endpoint_id)]
     mine = [e for i, e in enumerate(order) if i % a.nshards == a.shard]
     pairs = pairs[pairs.endpoint_id.isin(mine)]
     print(f"commit {hashing.git_commit()[:12]} | shard {a.shard}/{a.nshards} | "

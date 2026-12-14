@@ -1,0 +1,35 @@
+# Phase 7 language-model arm. Values settled by the 7.2 memory pilot are marked
+# PILOT and must not be guessed: the lock requires the measured number.
+max_length: 512          # D32: 8 molecules truncate here; they cannot be dropped
+grad_accum: 1
+# Batch size is chosen by a DECLARED rule from measured token lengths, not
+# adjusted per run. Lock condition 7 forbids an out-of-memory masked by a silent
+# batch-size change; a deterministic pre-registered rule is not that.
+long_token_threshold: 256
+learning_rate: 3.0e-4    # LoRA tolerates a higher lr than full fine-tuning
+weight_decay: 0.01
+max_epochs: 30
+patience: 5
+warmup_frac: 0.1
+precision: bf16
+seed_offset: 7919        # matches the Phase 4 carve convention
+
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.05
+  bias: none
+
+models:
+  chemberta:
+    key: chemberta_77m_mtr
+    target_modules: [query, key, value, dense]
+    trust_remote_code: false
+    batch_size: 64          # 1,296 MiB / 3.19 s-epoch on the largest endpoint
+    long_batch_size: 16     # 834 MiB / 7.01 s-epoch where p99 tokens > 256
+  molformer:
+    key: molformer_xl
+    target_modules: [query, key, value, dense]   # verified by module inspection
+    trust_remote_code: true
+    batch_size: 32          # 3,220 MiB / 32.07 s-epoch; 64 spills to host RAM
+    long_batch_size: 8      # 2,294 MiB / 59.98 s-epoch; 16 and 12 are no faster

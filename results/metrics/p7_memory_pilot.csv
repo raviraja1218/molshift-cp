@@ -1,0 +1,15 @@
+model,endpoint_id,n,task,batch_size,tokens_p99,peak_vram_mb,sec_per_epoch,status,error
+chemberta,cyp2d6_veith,13039,classification,16,86,248.0,10.45387289500286,ok,
+chemberta,cyp2d6_veith,13039,classification,32,86,530.0,4.7661708329978865,ok,
+chemberta,cyp2d6_veith,13039,classification,64,86,1296.0,3.1868772105008247,ok,
+chemberta,CHEMBL4296_IC50,5554,regression,16,502,834.0,7.010260098002618,ok,
+chemberta,CHEMBL4296_IC50,5554,regression,32,502,1356.0,8.924670879001496,ok,
+chemberta,CHEMBL4296_IC50,5554,regression,64,502,2940.0,10.49388374550108,ok,
+molformer,cyp2d6_veith,13039,classification,16,86,1676.0,53.577653288000874,ok,
+molformer,cyp2d6_veith,13039,classification,32,86,3220.0,32.06972279800175,ok,
+molformer,cyp2d6_veith,13039,classification,64,86,6920.0,49.40949034999721,ok,
+molformer,CHEMBL4296_IC50,5554,regression,16,502,4430.0,60.03504782350137,ok,
+molformer,CHEMBL4296_IC50,5554,regression,32,502,7426.0,187.320678985001,ok,
+molformer,CHEMBL4296_IC50,5554,regression,64,502,,,oom,CUDA out of memory. Tried to allocate 48.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Includ
+molformer,CHEMBL4296_IC50,5554,regression,8,502,2294.0,59.983152205000806,ok,
+molformer,CHEMBL4296_IC50,5554,regression,12,502,3302.0,66.13736790099938,ok,

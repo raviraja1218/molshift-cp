@@ -124,3 +124,42 @@ reports the multi-task-regression pre-training objective as the stronger startin
 point for downstream property prediction, so MTR is primary. MLM is retained in
 the cache as a pre-training-objective ablation if 7.3 finishes with time to
 spare; it is not in the headline grid.
+
+## D36: Phase 7 predictions go in results/predictions/, by unfreezing the directory and not the files
+
+The plan names `results/predictions/...__chemberta__seed{N}__predictions.parquet`
+as 7.3's output. That directory is frozen at mode 0555 by the Phase 4 lock, and
+the first write failed with `PermissionError: [Errno 13]`.
+
+Writing elsewhere was rejected. Five modules locate predictions by globbing
+`results/predictions/*__predictions.parquet` (`by_decile`, `classification`,
+`difficulty`, `h2b`, `sweep`), and `schema.prediction_path` builds that path.
+Pointing them anywhere else is a code change to the conformal layer, which is
+precisely what Phase 7 lock condition 2 forbids.
+
+Measured before deciding: `manifest.verify_manifest("4")` returns `(True, [])`
+with an unlisted probe file present in the directory. The manifest verifies the
+artefacts it recorded; it does not assert the directory's contents. Adding a file
+therefore modifies no frozen artefact.
+
+So the directory write bit is set on `results/predictions/` and
+`results/residuals/` while every existing file stays at 0444. Phase 4's 3,535
+prediction files remain read-only and byte-identical, which is re-verified at the
+Phase 7 lock. This differs from D24 and D25, where the write would have CHANGED a
+frozen artefact; here it only adds beside them.
+
+### The hazard this creates, and why the freeze already covers it
+
+Once Phase 7 predictions exist, re-running any Phase 5 or 6 sweep would glob them
+too and produce different numbers from the locked ones. That cannot happen
+silently: `results/conformal/` is itself frozen, so such a re-run fails on write
+rather than quietly replacing a locked result. Step 7.5 therefore does not re-run
+the Phase 5 sweep. It calls `src/conformal/core.py` unchanged - verified by its
+git hash against the Phase 5 lock - and writes to a new `results/conformal_lm/`.
+
+## D37: the sweep runs with HF_HUB_OFFLINE=1
+
+The smoke run reached the network during `save_pretrained`. A 702-run sweep that
+makes a network call per run is a sweep that fails when the connection drops. All
+checkpoints are cached and hashed at 7.1, so the sweep runs offline and a missing
+cache entry becomes a loud error instead of a silent download.

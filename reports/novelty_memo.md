@@ -181,3 +181,98 @@ indices. Guo 2026 is open access under CC BY but ScienceDirect refused both its
 landing page and its PDF, so it is cited from its abstract and marked not read
 in full. Its methods section is the most important thing still unread in this
 project.
+
+---
+
+# Addendum, 2026-12-14: Guo 2026 read in full
+
+The PDF arrived. The paper is closer than its abstract showed, and the verdict
+holds but narrows.
+
+## Design overlap, confirmed from Methods
+
+| | Guo 2026 | MolShift-CP |
+|---|---|---|
+| representation | Morgan/ECFP4, radius 2, 2048 bits | identical |
+| split ratio | 60/20/20 train/cal/test | identical |
+| conformal quantile | higher empirical quantile at min{1, ceil[(n+1)(1-a)]/n} | identical formula |
+| models | RF 5-member ensemble + histogram gradient boosting | rf + xgb (+ D-MPNN) |
+| partitions | 20 scaffold-disjoint, seeds 42-61 | 5 regimes x 51 endpoints |
+| targets | AR, EGFR (CHEMBL203), DRD2 (CHEMBL217), ESR1, PPARG, ABL1 | 30 ChEMBL incl. CHEMBL203, CHEMBL217 |
+
+Two of his six targets are in our endpoint set.
+
+## His Table 3 is our headline at quartile resolution
+
+Standard split conformal, random forest, averaged over 20 partitions:
+
+| training-similarity quartile | coverage | scaffold-balanced | mean width | mean abs error |
+|---|---|---|---|---|
+| Q1 (least similar) | 0.823 | 0.841 | 2.786 | 0.831 |
+| Q2 | 0.886 | 0.897 | 2.786 | 0.691 |
+| Q3 | 0.929 | 0.929 | 2.786 | 0.588 |
+| Q4 (most similar) | 0.953 | 0.950 | 2.786 | 0.511 |
+
+A 13.0-point monotone spread against our 16.6 across deciles. His Section 3.7
+states the conclusion in the words we would use: a single global residual
+quantile "systematically undercovered structurally remote molecules and
+overcovered familiar molecules."
+
+He also has the over/under-compensation result: similarity normalization gives
+width 5.272 in the least-similar quartile and 1.600 in the most-similar, with
+coverage moving to 0.980 and 0.792 respectively.
+
+He also has an ACTIVITY-stratum analysis we lack entirely: coverage 0.859 in the
+lowest activity quartile, 0.984 and 0.961 in the middle two, and 0.787 in the
+highest. He attributes it to regression to the mean and heteroscedasticity.
+
+## What the full read changes
+
+**Confirmed: no i.i.d. control arm.** Section 2.1 - all 20 partitions are
+scaffold-disjoint. He therefore attributes conditional undercoverage to scaffold
+shift and cannot observe that it occurs identically under exchangeability. Our
+random arm shows a LARGER conditional spread (0.9461 to 0.7804) with marginal
+coverage exact at 0.8983. That is a correction to his causal framing, not a
+replication of his result, and it is the single thing this project has that he
+could not have seen.
+
+**His Limitations name our remaining ground**, verbatim: "graph neural networks,
+pretrained molecular encoders, quantile regressors, CV + , jackknife + , and
+temporal validation were not evaluated. Similarity was measured using ECFP4
+Tanimoto proximity and may not capture all relevant forms of domain shift."
+
+**Weakened claim:** he ships a reproducibility package with split-level metrics,
+paired-selection results and conditional-coverage tables. We can still claim
+first release of per-molecule RESIDUALS, but not first release of
+conditional-coverage data.
+
+**Dead on arrival:** similarity-binned local conformal with quartile bins and a
+30-molecule floor (his Section 2.4) is step 5.4, down to the fallback rule. Our
+sensitivity grid is also pre-empted: he varied bins at 2/4/6/8 and floors at
+15/30/50/75 and found no setting removes the coverage-width trade-off.
+
+## Revised verdict: GO, on three claims only
+
+1. **Conditional coverage spread under exchangeability.** Guo has no random arm;
+   our spread is larger there than under any shifted regime. This reframes the
+   phenomenon from a shift effect to a property of the marginal guarantee.
+2. **Breadth he names as missing**: a graph neural network (D-MPNN, 1,170 runs),
+   temporal validation (30 pairs), and cluster regimes beyond scaffold (Butina,
+   UMAP).
+3. **Scale**: 51 endpoints vs 6, 234 pairs, 3 model families, 2.5M
+   molecule-level predictions, per-molecule residuals released.
+
+Everything else in the original plan is now replication. That is not fatal -
+replication at 8x the target count with a GNN and a temporal arm is publishable -
+but it must be framed as confirmation plus one correction, not as a first
+measurement.
+
+## Added to the Phase 6 work list
+
+- **Coverage by activity stratum.** Guo found 0.787 in the highest-activity
+  quartile. We have never looked. If our data shows the same, it is independent
+  confirmation; if not, it is a disagreement worth chasing. Either way a reviewer
+  who has read Guo will ask.
+- **Scaffold-balanced versus molecule-weighted coverage.** Guo reports both and
+  finds reversals (ABL1: 0.911 by molecule, 0.886 by scaffold). We report only
+  molecule-weighted. This is a real gap in our protocol.

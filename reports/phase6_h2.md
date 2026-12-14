@@ -86,3 +86,65 @@ The right one is disclosure. The decile is computable before the label is known,
 [Srivastava & Kassetty 2026](https://arxiv.org/abs/2611.01512) reach the refusal conclusion independently: a novelty gate performs about as well as ranking by point prediction (precision 0.607 against 0.615), and abstention tracks local label variance far more than novelty (Spearman 0.309 and 0.528 against 0.184 and 0.158). Two independent findings that similarity-based refusal underperforms is stronger than one.
 
 Their result also names the analysis still missing here: **local label variance among the k nearest training neighbours**, as a competing predictor. Phase 3 stored k-NN distances but not the neighbour indices, so it requires one more pass over the frozen fingerprints. It is the one addition the Step 2.0 novelty memo recommended and it is not yet done.
+
+## 4. A competing predictor: local label variance
+
+Commit `2a8b65e1a708`. Variance of labels among the k = 10
+nearest training neighbours, matching the definition in
+[Srivastava & Kassetty 2026](https://arxiv.org/abs/2611.01512) so that agreement
+or disagreement is about the finding and not a parameter choice. Computed for
+2,487,150 test molecules over 186 pairs; Phase 3 stored k-NN distances but not
+neighbour indices, so the neighbours were found again from the frozen
+fingerprints.
+
+### The ordering is the reverse of theirs
+
+Median over 2,790 runs:
+
+|                        |   median rho |
+|:-----------------------|-------------:|
+| rho_shift              |       0.1422 |
+| rho_labelvar           |       0.1133 |
+| partial_shift_given_lv |       0.1134 |
+| partial_lv_given_shift |       0.0766 |
+| rho_shift_lv           |       0.2648 |
+
+Shift retains 80% of its association after controlling for label variance
+(+0.1422 to +0.1134); label variance retains 68% after controlling for shift
+(+0.1133 to +0.0766). Srivastava & Kassetty report the opposite pattern -
+novelty collapsing to 0.067 and 0.047 while variance holds at 0.254 and 0.497.
+
+### But we agree where exchangeability holds
+
+| split    |   rho_shift |   rho_labelvar |   partial_shift_given_lv |   partial_lv_given_shift |   rho_shift_lv |
+|:---------|------------:|---------------:|-------------------------:|-------------------------:|---------------:|
+| random   |      0.1581 |         0.1921 |                   0.1067 |                   0.1458 |         0.3145 |
+| scaffold |      0.1671 |         0.137  |                   0.1342 |                   0.0862 |         0.3105 |
+| temporal |      0.0892 |         0.0594 |                   0.0766 |                   0.036  |         0.2544 |
+| butina   |      0.1663 |         0.0922 |                   0.1547 |                   0.0489 |         0.2298 |
+| umap     |      0.0864 |         0.0672 |                   0.0708 |                   0.0397 |         0.2492 |
+
+On **random** splits local label variance is the better predictor (0.1921 against
+0.1581, and partial 0.1458 against 0.1067). With no structural novelty to speak
+of, what is left is local label noise, which is their finding. Under every
+shifted regime shift dominates instead.
+
+### Reconciliation and limits
+
+Their outcome variable is the abstention score - interval width under CQR -
+while the outcome here is actual miscoverage, which width is only a proxy for.
+Their study covers two datasets and one model family, so per-pair correlations
+carry wide uncertainty. Both studies agree the effects are weak: nothing in
+either exceeds rho 0.19 at the pair level.
+
+Binned pooled coverage makes the practical difference plain: deciles of shift
+span 0.8087 to 0.9490
+(spread 0.1655), deciles of local label variance span a spread of 0.1147. Shift
+is the better single binner for disclosure, and the two are only modestly
+correlated with each other (+0.2648), so they carry partly distinct information.
+
+**Neither is strong enough to drive refusal**, which section 3 shows is bounded
+by arithmetic in any case. Both are strong enough for disclosure, and reporting
+the shift decile remains the cheaper of the two - it needs no labels at all,
+whereas local label variance requires the training labels of a molecule's
+neighbours.

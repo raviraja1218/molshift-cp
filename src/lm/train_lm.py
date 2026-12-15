@@ -352,7 +352,10 @@ def main() -> None:
         tok = AutoTokenizer.from_pretrained(
             rec["models"][spec_m["key"]]["path"],
             trust_remote_code=bool(spec_m.get("trust_remote_code", False)))
-        for eid, g in pairs.groupby("endpoint_id", sort=False):
+        rank = {e: i for i, e in enumerate(order)}
+        pairs = pairs.assign(_rank=pairs.endpoint_id.map(rank)).sort_values("_rank")
+        for eid, g in pairs.groupby("_rank", sort=True):
+            eid = g.endpoint_id.iloc[0]
             t_ep = time.perf_counter()
             cache = TokenCache(eid, tok, int(cfg["max_length"]))
             for split in sorted(g.split):

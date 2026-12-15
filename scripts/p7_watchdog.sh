@@ -4,15 +4,15 @@
 set -u
 cd ~/projects/molshift-cp || exit 1
 MODEL="${1:-chemberta}"
-LEDGER=results/metrics/p7_runs.csv
-TOTAL=702
+LEDGER="results/metrics/p7_runs_${MODEL}.csv"
+TOTAL=702   # 234 endpoint-split pairs x 3 seeds
 STALL_MIN=15
 MAX_RESTARTS=10
 restarts=0
 
 launch() {
   nohup env PYTHONPATH=. HF_HUB_OFFLINE=1 python -m src.lm.train_lm \
-    --models "$MODEL" --seeds 0 1 2 >> "logs/p7_sweep_${MODEL}.log" 2>&1 &
+    --models "$MODEL" --seeds 0 1 2 --ledger "$LEDGER" >> "logs/p7_sweep_${MODEL}.log" 2>&1 &
   echo "$(date '+%F %T')  launched pid $!"
 }
 

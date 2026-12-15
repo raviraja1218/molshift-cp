@@ -163,3 +163,47 @@ The smoke run reached the network during `save_pretrained`. A 702-run sweep that
 makes a network call per run is a sweep that fails when the connection drops. All
 checkpoints are cached and hashed at 7.1, so the sweep runs offline and a missing
 cache entry becomes a loud error instead of a silent download.
+
+## D38: two concurrent sweeps collided; the guard belongs in the code
+
+Two ChemBERTa sweeps ran at once on one GPU. The first hung with a live CUDA
+context at 100% utilisation and no ledger write for 180 minutes; the second met
+`AcceleratorError: CUDA error: unspecified launch failure` and marked 250 runs
+failed before anyone looked. This is Phase 4's stale PID 14203 repeating.
+
+No data was lost: all 80 prediction files written before the collision were
+readable, schema-clean, with matching residuals. The ledger absorbed the damage -
+862 rows, 622 of them spurious errors - and was rebuilt from disk truth, the
+original kept as `p7_runs_collision.csv`.
+
+Three fixes, all in code rather than in instructions, because the resume command
+I had written carried no guard and that is what made it a trap:
+
+1. `SweepLock` refuses to start while another sweep holds the lock, and takes
+   over a lock whose pid is gone.
+2. A dead CUDA context aborts the sweep. An unrecoverable context cannot be
+   retried in-process, so continuing only converts one failure into hundreds.
+3. `scripts/p7_watchdog.sh` restarts a sweep whose ledger has been stale for 15
+   minutes, at most ten times, and logs every intervention.
+
+The completed ChemBERTa sweep needed none of them: 702 of 702 runs, zero
+failures, the watchdog never intervened. So the hang was contention, not
+hardware.
+
+## D39: MoLFormer runs the full grid, because ChemBERTa's result is negative
+
+ChemBERTa's coverage sits within 0.6 of a percentage point of the Phase 4
+fingerprint and graph models in every split regime (random +0.0038, scaffold
+-0.0001, temporal +0.0061, butina +0.0046, umap -0.0006 at nominal 0.90).
+
+A negative H4 from one 3.4M-parameter model invites the obvious objection that
+the model was too small to be a fair test of pre-training. MoLFormer is 44.4M
+parameters, 13x larger, with a far larger pre-training corpus. Running it
+converts "one small language model does not help" into "neither a small nor a
+13x larger pre-trained model helps, across 39 endpoints and five regimes" - and
+it supplies the model-size axis Figure 6 needs.
+
+Cost, scaled from ChemBERTa's measured 5.71 h at 10x the per-epoch time: roughly
+57 hours. D28's reduction by split regime stays in reserve and is not taken; the
+grid is ordered largest-endpoint-first, so an interruption leaves whole
+endpoints complete rather than a ragged edge.

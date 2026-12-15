@@ -207,3 +207,27 @@ Cost, scaled from ChemBERTa's measured 5.71 h at 10x the per-epoch time: roughly
 57 hours. D28's reduction by split regime stays in reserve and is not taken; the
 grid is ordered largest-endpoint-first, so an interruption leaves whole
 endpoints complete rather than a ragged edge.
+
+## D40: ESM-2 proteochemometric arm - NO-GO
+
+Step 7.4 is optional and the plan requires an explicit decision rather than
+silence. The decision is no-go, for three reasons.
+
+The main result is locked. H1, H2 and H3 have written verdicts and none of them
+depends on a protein encoder. The plan placed this phase so that it could be cut
+without the paper falling over, and that is now literally true.
+
+It tests a different question. H4 asks whether pre-training on MOLECULES buys
+out-of-distribution calibration. A proteochemometric model adds protein context,
+which changes what is being compared rather than strengthening the comparison -
+and the Phase 2 target survey means the ChEMBL endpoints already span 30 targets
+without a protein encoder.
+
+It costs 10-20 GPU-hours on top of a MoLFormer sweep already projected at 28
+hours, on a laptop that has lost power once and hung once.
+
+The criterion for reversing this, stated so the decision can be audited: 7.5
+produces an ambiguous H4 verdict that needs reinforcement. It does not look that
+way - ChemBERTa is within 0.0061 of the fingerprint baselines in every regime,
+which is a clear answer, not a marginal one. ESM-2 checkpoints are not
+downloaded; 7.1 can fetch them if this is reversed.

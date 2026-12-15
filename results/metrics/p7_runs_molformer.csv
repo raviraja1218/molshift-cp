@@ -1,0 +1,11 @@
+endpoint_id,split,model,seed,n_train_fit,n_train_val,n_cal,n_test,wall_seconds,peak_vram_mb,peak_rss_mb,epochs_run,early_stop_epoch,status,error
+CHEMBL1865_IC50,butina,molformer,0,2305,256,846,854,145.69362477499817,2662.0,nan,14,9,ok,
+CHEMBL1865_IC50,butina,molformer,1,2305,256,846,854,290.15925895399414,2808.0,nan,27,22,ok,
+CHEMBL1865_IC50,butina,molformer,2,2305,256,846,854,160.98002634500153,2672.0,nan,14,9,ok,
+CHEMBL1865_IC50,random,molformer,0,2301,256,852,852,230.0568738719885,3160.0,nan,21,16,ok,
+CHEMBL1865_IC50,random,molformer,1,2301,256,852,852,220.70769983998616,3154.0,nan,20,15,ok,
+CHEMBL1865_IC50,random,molformer,2,2301,256,852,852,159.01603636000073,3114.0,nan,14,9,ok,
+CHEMBL1865_IC50,scaffold,molformer,0,2301,256,852,852,282.1164177370083,3148.0,nan,25,20,ok,
+CHEMBL1865_IC50,scaffold,molformer,1,2301,256,852,852,260.6325891029992,3066.0,nan,23,18,ok,
+CHEMBL1865_IC50,scaffold,molformer,2,2301,256,852,852,264.1152267080033,3210.0,nan,23,18,ok,
+CHEMBL1865_IC50,temporal,molformer,0,2208,245,1233,553,188.40391769900452,3212.0,nan,15,10,ok,

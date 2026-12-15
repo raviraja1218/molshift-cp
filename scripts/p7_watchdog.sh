@@ -17,7 +17,7 @@ launch() {
 }
 
 while true; do
-  rows=$(( $(wc -l < "$LEDGER") - 1 ))
+  rows=$([ -f "$LEDGER" ] && echo $(( $(wc -l < "$LEDGER") - 1 )) || echo 0)
   if [ "$rows" -ge "$TOTAL" ]; then
     echo "$(date '+%F %T')  COMPLETE: $rows rows"; break
   fi

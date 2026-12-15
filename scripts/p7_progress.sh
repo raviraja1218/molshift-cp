@@ -10,15 +10,17 @@ fi
 
 PYTHONPATH=. python - <<'PY'
 import pandas as pd, pathlib, time
-f = pathlib.Path("results/metrics/p7_runs.csv")
+import os
+model = os.environ.get("P7_MODEL", "molformer")
+f = pathlib.Path(f"results/metrics/p7_runs_{model}.csv")
 if not f.exists():
-    print("  no ledger yet"); raise SystemExit
+    print(f"  no ledger for {model} yet"); raise SystemExit
 d = pd.read_csv(f)
 ok = d[d.status == "ok"]
 TOTAL = 702
 age_min = (time.time() - f.stat().st_mtime) / 60
 
-print(f"\n  {len(d)} of {TOTAL} runs   ({100*len(d)/TOTAL:5.1f}%)   "
+print(f"\n  [{model}] {len(d)} of {TOTAL} runs   ({100*len(d)/TOTAL:5.1f}%)   "
       f"last write {age_min:.1f} min ago")
 print(f"  status: {d.status.value_counts().to_dict()}")
 if len(ok):
@@ -34,7 +36,7 @@ if len(bad):
           .head(10).to_string(index=False))
 print(f"\n  endpoints done: {d.endpoint_id.nunique()} of 51")
 print(f"  prediction files on disk: "
-      f"{len(list(pathlib.Path('results/predictions').glob('*__chemberta__*')))}")
+      f"{len(list(pathlib.Path('results/predictions').glob(f'*__{model}__*')))}")
 PY
 
 echo

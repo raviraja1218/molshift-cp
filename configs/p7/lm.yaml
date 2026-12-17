@@ -40,5 +40,6 @@ models:
     target_modules: [query, key, value, dense]   # verified by module inspection
     trust_remote_code: true
     batch_size: 32          # 3,220 MiB / 32.07 s-epoch; 64 spills to host RAM
-    long_batch_size: 8      # 2,294 MiB / 59.98 s-epoch; 16 and 12 are no faster
-    long_token_threshold: 256   # v1 used p99 here and 27 runs spilled
+    long_batch_size: 16     # 4,430 MiB on the longest endpoint, under the 5,632 cap
+    long_token_threshold: 320   # separates the 5 endpoints that breached 5,632
+                                # (max 368-463) from those that never did (270-306)

@@ -40,6 +40,9 @@ print(f"  prediction files on disk: "
 PY
 
 echo
-nvidia-smi --query-gpu=memory.used,memory.total,utilization.gpu,temperature.gpu \
+nvidia-smi --query-gpu=memory.used,memory.total,utilization.gpu,temperature.gpu,power.draw \
   --format=csv,noheader
+printf "throttling: "
+nvidia-smi --query-gpu=clocks_event_reasons.sw_thermal_slowdown,clocks_event_reasons.hw_thermal_slowdown \
+  --format=csv,noheader 2>/dev/null || echo "not reported"
 echo "free RAM: $(awk '/MemAvailable/{printf "%.1f GiB", $2/1048576}' /proc/meminfo)"

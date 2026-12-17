@@ -120,9 +120,11 @@ def pick_batch(cfg: dict, model_name: str, cache) -> tuple[int, int]:
     if cfg.get("batch_size_override"):
         return int(cfg["batch_size_override"]), -1
     spec = cfg["models"][model_name]
-    p99 = int(np.quantile([len(x) for x in cache.ids], 0.99))
-    long = p99 > int(cfg["long_token_threshold"])
-    return int(spec["long_batch_size" if long else "batch_size"]), p99
+    lens = [len(x) for x in cache.ids]
+    stat = max(lens) if cfg.get("long_token_rule", "max") == "max" \
+        else int(np.quantile(lens, 0.99))
+    thr = int(spec.get("long_token_threshold", cfg.get("long_token_threshold", 256)))
+    return int(spec["long_batch_size" if stat > thr else "batch_size"]), stat
 
 
 def build(model_name: str, cfg: dict, task: str):

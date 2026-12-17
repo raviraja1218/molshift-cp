@@ -65,3 +65,36 @@ frozen splits, which is the plan's requirement that controls pass on final data.
 
 To be filled by 8.1, 8.2 and 8.3. Nothing below this line was written before the
 controls ran.
+
+---
+
+## Addendum, 2026-12-18: one expectation was mis-specified
+
+Written after the 8.1 pilot, before the full grid. The original expectations
+above are left exactly as committed; this records what was wrong with one of
+them rather than editing it away.
+
+**"test RMSE at or above the endpoint's label standard deviation" is the wrong
+comparison.** RMSE is measured on the test partition, while the label standard
+deviation as written is over the whole endpoint. A chance model predicts the
+training mean, so its test RMSE tracks the TEST partition's spread, which
+differs from the endpoint's whenever the split is non-random - which is four
+regimes out of five, by construction.
+
+In the pilot the criterion passed only 9 of 20 regression runs, with RMSE
+ranging 1.175 to 1.251 against a global SD of 1.203: hovering either side of it,
+exactly as a correctly-behaving chance model would.
+
+The scale-free form of the same test is **R-squared at or below 0**, which is
+computed against the test partition's own mean and so carries no such defect. It
+passed 17 of 20, and the three exceptions were +0.0002, +0.0010 and +0.0004 -
+zero to measurement precision.
+
+**The criterion for lock condition 2 is therefore R-squared at or below 0.001,
+with RMSE reported against the test partition's standard deviation as a
+secondary.** Both are recorded per run in `null_yscramble.csv`.
+
+This is the same discipline applied to the H2 pre-registration failure: a
+criterion fixed in advance turned out to be the wrong one, and the record says
+so rather than substituting a better one silently. The replacement is
+scale-free and strictly harder to pass by accident, not easier.

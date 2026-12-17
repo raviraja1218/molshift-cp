@@ -52,6 +52,22 @@ def set_seed(seed: int) -> None:
 
 
 LOCK = paths.RESULTS / "metrics" / ".p7_sweep.lock"
+HEARTBEAT = paths.RESULTS / "metrics" / ".p7_heartbeat"
+
+
+def beat(what: str) -> None:
+    """Touch a file every epoch so a watchdog can tell working from hung.
+
+    The ledger is only written when a RUN finishes, and a MoLFormer run on a
+    large endpoint at batch 8 legitimately takes 20 minutes or more. A watchdog
+    watching the ledger therefore kills healthy work: it did exactly that three
+    times, at 1,630 MiB and 36% GPU utilisation. An epoch is the right
+    granularity - the slowest epoch ever measured here was 187 seconds.
+    """
+    try:
+        HEARTBEAT.write_text(f"{time.time():.0f} {what}")
+    except OSError:
+        pass
 
 
 class SweepLock:
@@ -247,6 +263,7 @@ def run_one(eid, split, model_name, seed, cache, spec, cfg, cfg_sha, overwrite=F
                     sched.step()
                 opt.zero_grad(set_to_none=True)
         epochs_run = ep + 1
+        beat(f"{eid} {split} {model_name} s{seed} ep{epochs_run}")
 
         model.eval()
         tot, n = 0.0, 0
@@ -359,6 +376,7 @@ def main() -> None:
         for eid, g in pairs.groupby("_rank", sort=True):
             eid = g.endpoint_id.iloc[0]
             t_ep = time.perf_counter()
+            beat(f"tokenising {eid}")
             cache = TokenCache(eid, tok, int(cfg["max_length"]))
             for split in sorted(g.split):
                 spec = S.load_split(eid, split)

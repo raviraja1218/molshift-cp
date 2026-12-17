@@ -6,7 +6,7 @@ cd ~/projects/molshift-cp || exit 1
 MODEL="${1:-chemberta}"
 LEDGER="results/metrics/p7_runs_${MODEL}.csv"
 TOTAL=702   # 234 endpoint-split pairs x 3 seeds
-STALL_MIN=15
+STALL_MIN=20   # vs a worst observed epoch of 187s
 MAX_RESTARTS=10
 restarts=0
 
@@ -17,7 +17,10 @@ launch() {
 }
 
 while true; do
-  rows=$([ -f "$LEDGER" ] && echo $(( $(wc -l < "$LEDGER") - 1 )) || echo 0)
+  # Count prediction FILES, not ledger rows. Ledger rows include
+  # skipped_exists, so a resumed sweep inflates the count past TOTAL and the
+  # loop would declare COMPLETE while the real work is still pending.
+  rows=$(ls results/predictions/*__"${MODEL}"__*.parquet 2>/dev/null | wc -l)
   if [ "$rows" -ge "$TOTAL" ]; then
     echo "$(date '+%F %T')  COMPLETE: $rows rows"; break
   fi
@@ -29,9 +32,16 @@ while true; do
     echo "$(date '+%F %T')  not running at $rows/$TOTAL; restart $restarts"
     launch
   else
-    age=$(( ($(date +%s) - $(stat -c %Y "$LEDGER")) / 60 ))
+    # Watch the HEARTBEAT, not the ledger. The ledger is written once per
+    # finished run, which can legitimately be 20+ minutes apart.
+    HB=results/metrics/.p7_heartbeat
+    if [ -f "$HB" ]; then
+      age=$(( ($(date +%s) - $(stat -c %Y "$HB")) / 60 ))
+    else
+      age=0
+    fi
     if [ "$age" -ge "$STALL_MIN" ]; then
-      echo "$(date '+%F %T')  STALLED: no ledger write for ${age} min at $rows/$TOTAL"
+      echo "$(date '+%F %T')  STALLED: no heartbeat for ${age} min at $rows/$TOTAL ($(cat "$HB" 2>/dev/null))"
       nvidia-smi --query-gpu=memory.used,utilization.gpu,temperature.gpu \
         --format=csv,noheader
       pkill -f "src.lm.train_lm"; sleep 15

@@ -98,3 +98,67 @@ This is the same discipline applied to the H2 pre-registration failure: a
 criterion fixed in advance turned out to be the wrong one, and the record says
 so rather than substituting a better one silently. The replacement is
 scale-free and strictly harder to pass by accident, not easier.
+
+---
+
+# RESULTS
+
+Nothing below this line was written before the controls ran.
+
+## 8.1 Y-scrambling: PASS
+
+2,340 runs - 234 endpoint-split pairs x {rf, xgb} x 5 seeds - labels permuted
+within each endpoint. Features, splits, shift values and the conformal layer
+untouched.
+
+### Chance accuracy: confirmed
+
+| measure | result |
+|---|---|
+| R-squared, median | **-0.0141** |
+| R-squared, mean | -0.0402 |
+| R-squared, 99th percentile | +0.0035 |
+| R-squared, maximum | +0.0333 |
+| runs above 0.01 | 3 of 1,860 |
+| runs above 0.05 | **0 of 1,860** |
+| classification AUROC, median | **0.5003** (chance = 0.50) |
+| RMSE / test-partition SD | **1.0070** |
+| scrambled RMSE / real RMSE | **1.163** |
+
+70 of 1,860 regression runs exceed the 0.001 criterion. That is
+expected under the null, and the evidence says so four ways:
+
+1. **The distribution is centred below zero**, not at it. Every per-endpoint
+   mean R-squared is negative; the highest is -0.0163.
+2. **The positives are scattered, not concentrated.** Leakage is a property of
+   an endpoint's features, so it would make the SAME endpoint predict above
+   chance in every seed and every split. Zero of 186 endpoint-split cells have
+   all seeds positive; zero endpoints have a majority of runs positive; the
+   worst manages 6 of 50.
+3. **Nothing is large.** The maximum across 1,860 runs is 0.0333, and only
+   3 runs exceed 0.01.
+4. **RMSE tracks the test partition's own spread**, ratio 1.0070 - the
+   definition of predicting the mean - and is 1.16x the real model's RMSE on
+   the same cells.
+
+### Nominal coverage at zero signal: confirmed
+
+The load-bearing expectation, and the one that would have voided the Phase 5 lock.
+
+| nominal | scrambled coverage, random splits | difference |
+|---|---|---|
+| 0.80 | **0.8061** | +0.0061 |
+| 0.90 | **0.9036** | +0.0036 |
+| 0.95 | **0.9525** | +0.0025 |
+
+All three within 0.6 of a percentage point on labels carrying no information.
+When the model knows nothing, calibration residuals are enormous, intervals
+become very wide, and they still cover at the rate claimed. That is the
+conformal implementation correct in the hardest case there is, and a fourth
+independent check on a quantile index this project has found wrong three times
+elsewhere.
+
+### Verdict
+
+**Lock condition 2 PASSES.** No feature-label leakage in curation, splitting or
+featurisation, and the conformal layer is correct at zero signal.

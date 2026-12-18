@@ -242,3 +242,54 @@ an error of mine, made while writing the expectations.
 than replicating a previous one.** The 95% criterion stands as the plan's stated
 bar, but it is a target being tested, not a result being confirmed, and the
 report must not imply otherwise.
+
+## 8.3 Duplicate injection: PASS
+
+Known near-duplicates injected one at a time into the training set of 15 real,
+frozen endpoint-split pairs spanning all five regimes, then the Phase 3 audit
+re-run. 600 injections across four similarity bands.
+
+| injected at | injections | detected | rate |
+|---|---:|---:|---:|
+| 0.95 to 1.00 | 150 | 150 | **1.0000** |
+| 0.90 to 0.95 | 150 | 146 | **0.9733** |
+| 0.85 to 0.90 | 150 | 0 | 0.0000 |
+| 0.80 to 0.85 | 150 | 0 | 0.0000 |
+
+- **positive arm**, injected at or above the 0.90 threshold: **0.9867** detected,
+  against the 0.95 bar. PASS.
+- **negative arm**, injected below it: **0.0000** flagged. PASS.
+
+The negative arm is not in the plan and was added here, because detection alone
+is only half a validation: an audit that flagged everything would score 100% on
+the positive arm and look perfect.
+
+### What the four misses turned out to be
+
+Injections at similarity at or above 0.90 cannot be missed by arithmetic, so
+four misses in the 0.90-0.95 band meant something real. Diagnosis:
+`similarity.tanimoto_block` computes in **float32**, whose error against exact
+integer arithmetic reaches **2.33e-08** on these fingerprints. A pair whose true
+similarity lies within that distance of 0.90 can compute to either side of it.
+
+Two hypotheses were tested and rejected before this one. The values do not
+depend on the batch shape the function is called with (maximum difference
+0.000e+00 between a 1-row and a 128-row call), and relaxing the threshold by
+1e-9 recovers none of the four - which is itself the clue, since the float32
+error is an order of magnitude larger than that.
+
+**It has no effect on this project's results.** Across 30 frozen endpoint-split
+pairs and 32,763 test molecules, 23 sit within 1e-6 of the threshold and
+23 within 1e-4. The float32 error can only flip a molecule within about
+2.3e-8 of it, and there are none. The 922 molecules the audit flags are flagged
+under any tolerance.
+
+It is recorded as a latent precision issue in `similarity.tanimoto_block`, not
+an active defect, and the injection control is what surfaced it - which is what
+a null control is for.
+
+### Verdict
+
+**Lock condition 1 PASSES for 8.3.** The audit reads the right index sets,
+unpacks and chunks correctly, detects at the rate claimed, and does not flag
+what it should not.

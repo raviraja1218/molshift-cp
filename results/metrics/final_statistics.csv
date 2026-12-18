@@ -1,0 +1,10 @@
+id,tier,hypothesis,comparison,test,n,statistic,effect_size,p_raw,direction,p_corrected,correction,family_size,significant_at_0.05
+C1,confirmatory,H2,endpoint-level Spearman: mean test shift vs marginal miscoverage,spearman,186,0.06135419532003972,0.06135419532003972,0.40546375169538124,pre-registered; FAILED,1.0,holm-bonferroni,8.0,False
+P1,prespecified-hypothesis,H1,"coverage-vs-shift slope below zero, per endpoint",wilcoxon signed-rank (one-sample),39,0.0,-1.0,1.8189894035458565e-12,median slope -0.01431,1.4551915228366852e-11,holm-bonferroni,8.0,True
+P2,prespecified-hypothesis,H3,"Mondrian: |conditional spread| vs vanilla, per endpoint",wilcoxon signed-rank (paired),39,0.0,-1.0,3.637978807091713e-12,median -0.1261,2.546585164964199e-11,holm-bonferroni,8.0,True
+P3,prespecified-hypothesis,H3,"weighted: |conditional spread| vs vanilla, per endpoint",wilcoxon signed-rank (paired),39,72.0,-0.8153846153846154,1.2818745744880289e-06,median -0.0243,7.691247446928173e-06,holm-bonferroni,8.0,True
+P4,prespecified-hypothesis,H3,"normalised (shift): |conditional spread| vs vanilla, per endpoint",wilcoxon signed-rank (paired),39,311.0,-0.20256410256410257,0.2766802325968456,median -0.0269,1.0,holm-bonferroni,8.0,False
+P5,prespecified-hypothesis,H3,"normalised (Guo): |conditional spread| vs vanilla, per endpoint",wilcoxon signed-rank (paired),39,354.0,-0.09230769230769231,0.6240096705041651,median -0.0069,1.0,holm-bonferroni,8.0,False
+P6,prespecified-hypothesis,H4,"chemberta coverage vs classical mean, per endpoint",wilcoxon signed-rank (paired),39,300.0,0.23076923076923078,0.21425670166718191,median +0.00224,1.0,holm-bonferroni,8.0,False
+P7,prespecified-hypothesis,H4,"molformer coverage vs classical mean, per endpoint",wilcoxon signed-rank (paired),39,388.0,0.005128205128205128,0.9834906762916944,median +0.00079,1.0,holm-bonferroni,8.0,False
+E1,exploratory,H2,"per-molecule miscoverage risk, decile 9 vs decile 0",risk ratio (descriptive),2487150,4.070364513478165,4.070364513478165,,chosen AFTER the pre-registered form failed,,none (exploratory),,False

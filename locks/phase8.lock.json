@@ -1,0 +1,112 @@
+{
+  "artifacts": [
+    {
+      "bytes": 3812,
+      "path": "reports/phase8_ablations.md",
+      "rows": null,
+      "sha256": "84d76e7d8fa45189d5a58cf6419a58f07ecb406ecdfe20ccb01f613317ac84d5"
+    },
+    {
+      "bytes": 14531,
+      "path": "reports/phase8_nulls.md",
+      "rows": null,
+      "sha256": "abce2f258cc18083bd316731df91ce7b4338b20491bce416021f96ebc92e68de"
+    },
+    {
+      "bytes": 5471,
+      "path": "reports/preregistration_retrospective.md",
+      "rows": null,
+      "sha256": "a57ffea09cbef7c7a4c2e20e208cee259daaefd417b262913b59d1507e6009b4"
+    },
+    {
+      "bytes": 799803,
+      "path": "results/metrics/ablations/calibration_size.csv",
+      "rows": 8370,
+      "sha256": "4c49ef8c7161c5ab777c7449757607630e2349a44aeb54ccffd35addf95c24e3"
+    },
+    {
+      "bytes": 795167,
+      "path": "results/metrics/ablations/shift_k.csv",
+      "rows": 11160,
+      "sha256": "fb373401c7a9f71f7b0fc0779dfea0eca18b133b697e10294e5c681d23af9a80"
+    },
+    {
+      "bytes": 2076,
+      "path": "results/metrics/final_statistics.csv",
+      "rows": 9,
+      "sha256": "80a689e473746d7fd9e661f8f76b7e3dd11f39a19e82dcdcb23c55610a7b11b3"
+    },
+    {
+      "bytes": 4342,
+      "path": "results/metrics/null_duplicate_injection.csv",
+      "rows": 60,
+      "sha256": "d234bb3b7cc27dec1b538d6c45ba6da94586af967c98ad74b298390a327c00f7"
+    },
+    {
+      "bytes": 990,
+      "path": "results/metrics/null_float32_boundary.csv",
+      "rows": 30,
+      "sha256": "ce714666973c1e526ece352212da9df4a78fe9da5dbe167e8c25a6c613589b72"
+    },
+    {
+      "bytes": 381019,
+      "path": "results/metrics/null_shift_permutation.csv",
+      "rows": 2790,
+      "sha256": "1a9b881495f3b855eab732c7f3ae398ff55e30823b9e4da5ef81a7c67b4cecac"
+    },
+    {
+      "bytes": 578410,
+      "path": "results/metrics/null_yscramble.csv",
+      "rows": 2340,
+      "sha256": "241d4f178a1e78e96e4f4a54ee7e0a24e7d2115c72ecc54fc81e86cb534f8b55"
+    },
+    {
+      "bytes": 0,
+      "path": "src/nulls/__init__.py",
+      "rows": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 6222,
+      "path": "src/nulls/ablations.py",
+      "rows": null,
+      "sha256": "b7d0df15ddb0dc35a91b1abbe7b7d6cbb3fbd4a2691a629ae74ec621d304ca42"
+    },
+    {
+      "bytes": 6982,
+      "path": "src/nulls/duplicate_injection.py",
+      "rows": null,
+      "sha256": "eeb38d6f7432214aae4f0f9a653113ba3b43bab00ef413d904b42232782789c6"
+    },
+    {
+      "bytes": 8719,
+      "path": "src/nulls/final_statistics.py",
+      "rows": null,
+      "sha256": "6cee49f14beae04bbaba7c3901f2af8a9a7a8a3495adbfce241ac3564ed5ab1c"
+    },
+    {
+      "bytes": 8636,
+      "path": "src/nulls/lock_phase8.py",
+      "rows": null,
+      "sha256": "b59d0838158c24bfc71c48c8dcda82324356b14f692e44ce81f7603eb1f0859a"
+    },
+    {
+      "bytes": 3922,
+      "path": "src/nulls/shift_permutation.py",
+      "rows": null,
+      "sha256": "57d233c30dc78eefe09a49b9a5c1d99fb7a8785326c2379c27dc241297b58b27"
+    },
+    {
+      "bytes": 9113,
+      "path": "src/nulls/yscramble.py",
+      "rows": null,
+      "sha256": "f88f03cc4f14b872dc3cbcc1a75b51f36d28bbfc3c81d18a6c3296525f823b5f"
+    }
+  ],
+  "configs": [],
+  "env_hash": "c6220ac38c38c48bbc538bbb90336c326f1fe1eda0ed6bde9b2343c48b423713",
+  "git_commit": "0af9268b47dd401bd0a19fddb85584c0292a69fa-dirty",
+  "notes": "Phase 8 locked. Three null controls pass; no conclusion depends on a tested design choice; statistics corrected by Holm-Bonferroni.",
+  "phase": "8",
+  "written": "2026-12-18T07:49:54+00:00"
+}

@@ -308,3 +308,13 @@ so did the discipline of checking a claim I had already committed.
 **Lock condition 1 PASSES for 8.3.** The audit reads the right index sets,
 unpacks and chunks correctly, detects at the rate claimed, and does not flag
 what it should not.
+
+### The error is one-sided
+
+All 23 flips run the same way: float32 MISSES a true near-duplicate, and raises
+zero false positives. Flagged counts go 922 (float32) to 945 (exact), +2.5%.
+
+That direction matters more than the magnitude. The audit under-reports
+leakage, which is the direction that makes the splits look cleaner than they
+are. The project claims its splits are disjoint; an error that flatters that
+claim has to be reported as such, not buried as a rounding detail.

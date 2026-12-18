@@ -222,3 +222,23 @@ are wrapped around predictions that are, in those regimes, not far from
 guessing. That does not weaken the coverage finding - a guarantee that fails is
 still a guarantee that fails - but any claim about practical usefulness has to
 carry it.
+
+---
+
+## Correction, 2026-12-18: the 8.3 expectation cited a measurement that does not exist
+
+The expectations above say the duplicate-injection detection rate should match
+"the Phase 2 threshold" of 95%, implying Phase 2 measured one. It did not. The
+Phase 2 lock carries six conditions - curation completeness, audit checks at
+zero, the excluded assay set, compound counts, stereocentre losses, and ledger
+reconciliation - and duplicate injection is not among them. No injection
+artefact exists on disk.
+
+The 95% figure comes from the plan PDF's *intended* Phase 2 lock condition, which
+this project's Phase 2 lock did not adopt. Citing it as a prior measurement was
+an error of mine, made while writing the expectations.
+
+**8.3 therefore establishes the audit's detection rate for the first time rather
+than replicating a previous one.** The 95% criterion stands as the plan's stated
+bar, but it is a target being tested, not a result being confirmed, and the
+report must not imply otherwise.

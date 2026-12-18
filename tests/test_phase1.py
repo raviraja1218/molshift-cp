@@ -16,6 +16,10 @@ def test_root_resolves_to_project():
     assert (paths.ROOT / "env").is_dir()
 
 
+@pytest.mark.skipif(
+    not paths.DATA_RAW.exists(),
+    reason="local dataset symlink; cannot exist in a fresh clone",
+)
 def test_dataset_symlink_resolves_and_is_readable():
     paths.assert_layout()
     target = paths.DATA_RAW.resolve()

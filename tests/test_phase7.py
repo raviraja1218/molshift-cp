@@ -42,6 +42,8 @@ def test_the_full_grid_exists(model):
     files = list(paths.RESULTS.joinpath("predictions").glob(f"*__{model}__*.parquet"))
     assert len(files) == 702
     ck = paths.RESULTS / "checkpoints" / "lora"
+    if not ck.exists():
+        pytest.skip("LoRA adapters are a Zenodo deposit, not in the repository")
     assert sum(1 for p in ck.iterdir() if p.is_dir() and f"__{model}__" in p.name) == 702
 
 

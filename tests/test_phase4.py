@@ -86,6 +86,10 @@ def test_residuals_reproduce_from_predictions():
     assert rc.score_kind.iloc[0] == "one_minus_p_true"
 
 
+@pytest.mark.skipif(
+    not any((paths.ROOT / "artifacts" / "features").glob("*__desc2d.parquet")),
+    reason="2D descriptors are regenerable from SMILES; Zenodo deposit, not in repo",
+)
 def test_row_index_is_not_a_feature():
     """It sat in the descriptor parquet as a join key and reached column 2048."""
     d = F.load_tabular(EID, verify=False)

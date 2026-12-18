@@ -162,3 +162,63 @@ elsewhere.
 
 **Lock condition 2 PASSES.** No feature-label leakage in curation, splitting or
 featurisation, and the conformal layer is correct at zero signal.
+
+## 8.2 Shift-decile permutation: PASS
+
+The decile LABELS attached to each run's ten bins are permuted, leaving every
+bin's molecule count and coverage exactly as observed, and the slope refitted.
+Binning procedure, bin sizes and within-bin coverage all preserved; only the
+ordering destroyed. 2,790 runs x 200 permutations.
+
+| | slope |
+|---|---:|
+| observed, pooled | **-0.01511** |
+| permuted, pooled | **+0.00001** |
+| permuted 95% range across runs | [-0.00119, +0.00120] |
+| Phase 6 permutation null band | [-0.00827, +0.00879] |
+
+The slope collapses by a factor of **2,071**. Per regime, observed
+slopes run -0.010 to -0.019 while every permuted slope is within 0.00002 of
+zero:
+
+| split    |   slope_observed |   slope_permuted_mean |
+|:---------|-----------------:|----------------------:|
+| butina   |         -0.0188  |                -1e-05 |
+| random   |         -0.01674 |                 1e-05 |
+| scaffold |         -0.01811 |                 2e-05 |
+| temporal |         -0.0107  |                -1e-05 |
+| umap     |         -0.01021 |                 2e-05 |
+
+All three criteria recorded in advance are met: the permuted range contains
+zero, the permuted slope sits inside the Phase 6 null band, and the observed
+slope sits outside it.
+
+This is a different null from the Phase 6 one, which dealt covered molecules
+into fixed bins under a multivariate hypergeometric and so assumed independence
+within a bin. This assumes nothing - it reuses the observed bins untouched - and
+its range is twenty times narrower, which makes it the stricter test.
+
+**H1 is not an artefact of binning.**
+
+## Observation: how little signal survives severe shift
+
+Not a null control, but it came out of the 8.1 comparison and it bears on how
+the coverage results should be read. Scrambled RMSE against real RMSE, both on
+measured rows only, same endpoint-split-model cells:
+
+| split    |   scrambled |   real |   ratio |
+|:---------|------------:|-------:|--------:|
+| butina   |       1.178 |  1.132 |   1.091 |
+| random   |       1.199 |  0.712 |   1.65  |
+| scaffold |       1.178 |  0.955 |   1.268 |
+| temporal |       1.158 |  1.102 |   1.047 |
+| umap     |       1.169 |  1.121 |   1.069 |
+
+On random splits the real model is substantially better than one trained on
+shuffled labels. On temporal and butina it is a few per cent better. Under the
+severe regimes these models retain very little predictive signal, which is worth
+stating plainly: the conformal intervals whose coverage this project measures
+are wrapped around predictions that are, in those regimes, not far from
+guessing. That does not weaken the coverage finding - a guarantee that fails is
+still a guarantee that fails - but any claim about practical usefulness has to
+carry it.

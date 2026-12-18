@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+solubility_aqsoldb,1_raw_records,filter,9982,9982,0,0,TDC export
+solubility_aqsoldb,2_rdkit_parse,filter,9982,9980,2,0,SMILES -> mol
+solubility_aqsoldb,3_standardise,filter,9980,9679,301,0,csp + tautomer canonicalisation
+solubility_aqsoldb,4_stereo_preserved,filter,9679,9679,0,0,0 lost tetrahedral stereo; 3 tautomer steps skipped
+solubility_aqsoldb,5_inchikey_dedup,aggregate,9679,9394,0,285,"285 merged, 0 label conflicts"

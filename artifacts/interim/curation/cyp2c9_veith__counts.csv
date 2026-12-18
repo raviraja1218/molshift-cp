@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+cyp2c9_veith,1_raw_records,filter,12092,12092,0,0,TDC export
+cyp2c9_veith,2_rdkit_parse,filter,12092,12092,0,0,SMILES -> mol
+cyp2c9_veith,3_standardise,filter,12092,12043,49,0,csp + tautomer canonicalisation
+cyp2c9_veith,4_stereo_preserved,filter,12043,12043,0,0,0 lost tetrahedral stereo; 243 tautomer steps skipped
+cyp2c9_veith,5_inchikey_dedup,aggregate,12043,12003,0,40,"40 merged, 3 label conflicts"

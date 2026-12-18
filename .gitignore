@@ -1,6 +1,5 @@
 # data and derived artefacts
 data_raw
-artifacts/
 logs/
 checkpoints/
 results/figures/*.png
@@ -21,4 +20,13 @@ mlruns/
 venv/
 .venv/
 results/ensemble_var/
-results/weighted/
+
+# artifacts: ship the benchmark and the fingerprints, not the regenerable bulk
+artifacts/processed/v1/
+artifacts/features/*__ecfp6.npy
+artifacts/features/*__desc2d.parquet
+artifacts/conformal/
+artifacts/predictions/
+artifacts/residuals/
+artifacts/shift/
+artifacts/splits/

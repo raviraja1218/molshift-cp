@@ -1,0 +1,52 @@
+{
+  "endpoint_id": "cyp3a4_substrate_carbonmangels",
+  "n_rows": 667,
+  "source_parquet": "artifacts/processed/v2/cyp3a4_substrate_carbonmangels.parquet",
+  "source_sha256": "fb329e68a6be1098a3c0ff77a6f7aa5f2a4ce64eac776eb674e98323fed9ea53",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    667,
+    256
+  ],
+  "ecfp4_density": 0.02091,
+  "ecfp6_shape": [
+    667,
+    256
+  ],
+  "ecfp6_density": 0.0283,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 0,
+  "desc_nan_rdkit_columns": {},
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 0,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 9,
+  "desc_null_columns": {},
+  "desc_constant_columns": [
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_azide",
+    "fr_diazo",
+    "fr_dihydropyridine",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_quatN",
+    "fr_thiocyan"
+  ]
+}

@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+caco2_wang,1_raw_records,filter,910,910,0,0,TDC export
+caco2_wang,2_rdkit_parse,filter,910,910,0,0,SMILES -> mol
+caco2_wang,3_standardise,filter,910,910,0,0,csp + tautomer canonicalisation
+caco2_wang,4_stereo_preserved,filter,910,910,0,0,0 lost tetrahedral stereo; 2 tautomer steps skipped
+caco2_wang,5_inchikey_dedup,aggregate,910,892,0,18,"18 merged, 0 label conflicts"

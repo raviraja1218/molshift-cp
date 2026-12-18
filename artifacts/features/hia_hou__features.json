@@ -1,0 +1,54 @@
+{
+  "endpoint_id": "hia_hou",
+  "n_rows": 578,
+  "source_parquet": "artifacts/processed/v2/hia_hou.parquet",
+  "source_sha256": "17433a059d29f1cfa727f3c330164db6cb5d57f631bcda1e4f18d6bdf4e9b3b8",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    578,
+    256
+  ],
+  "ecfp4_density": 0.01973,
+  "ecfp6_shape": [
+    578,
+    256
+  ],
+  "ecfp6_density": 0.02637,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 0,
+  "desc_nan_rdkit_columns": {},
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 0,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 11,
+  "desc_null_columns": {},
+  "desc_constant_columns": [
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_SH",
+    "fr_alkyl_carbamate",
+    "fr_azide",
+    "fr_diazo",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_phos_acid",
+    "fr_phos_ester",
+    "fr_thiocyan"
+  ]
+}

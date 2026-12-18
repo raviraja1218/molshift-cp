@@ -1,0 +1,54 @@
+{
+  "endpoint_id": "clearance_hepatocyte_az",
+  "n_rows": 1020,
+  "source_parquet": "artifacts/processed/v2/clearance_hepatocyte_az.parquet",
+  "source_sha256": "2106e662a52f538d5d6f7238bf7d10aa46f4e6f6f7b3238e0db1e62b019d77e0",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    1020,
+    256
+  ],
+  "ecfp4_density": 0.02488,
+  "ecfp6_shape": [
+    1020,
+    256
+  ],
+  "ecfp6_density": 0.03402,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 0,
+  "desc_nan_rdkit_columns": {},
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 0,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 11,
+  "desc_null_columns": {},
+  "desc_constant_columns": [
+    "NumRadicalElectrons",
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_aldehyde",
+    "fr_azide",
+    "fr_diazo",
+    "fr_dihydropyridine",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_nitroso",
+    "fr_thiocyan"
+  ]
+}

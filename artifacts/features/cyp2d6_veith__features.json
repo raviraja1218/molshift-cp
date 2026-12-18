@@ -1,0 +1,73 @@
+{
+  "endpoint_id": "cyp2d6_veith",
+  "n_rows": 13039,
+  "source_parquet": "artifacts/processed/v2/cyp2d6_veith.parquet",
+  "source_sha256": "7a067d442d56efa5cdb933dcecee3033ce6cd5e15312e153f81c562b31059792",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    13039,
+    256
+  ],
+  "ecfp4_density": 0.02138,
+  "ecfp6_shape": [
+    13039,
+    256
+  ],
+  "ecfp6_density": 0.02914,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 492,
+  "desc_nan_rdkit_columns": {
+    "MaxPartialCharge": 41,
+    "MinPartialCharge": 41,
+    "MaxAbsPartialCharge": 41,
+    "MinAbsPartialCharge": 41,
+    "BCUT2D_MWHI": 41,
+    "BCUT2D_MWLOW": 41,
+    "BCUT2D_CHGHI": 41,
+    "BCUT2D_CHGLO": 41,
+    "BCUT2D_LOGPHI": 41,
+    "BCUT2D_LOGPLOW": 41,
+    "BCUT2D_MRHI": 41,
+    "BCUT2D_MRLOW": 41
+  },
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 12,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 4,
+  "desc_null_columns": {
+    "MaxPartialCharge": 41,
+    "MinPartialCharge": 41,
+    "MaxAbsPartialCharge": 41,
+    "MinAbsPartialCharge": 41,
+    "BCUT2D_MWHI": 41,
+    "BCUT2D_MWLOW": 41,
+    "BCUT2D_CHGHI": 41,
+    "BCUT2D_CHGLO": 41,
+    "BCUT2D_LOGPHI": 41,
+    "BCUT2D_LOGPLOW": 41,
+    "BCUT2D_MRHI": 41,
+    "BCUT2D_MRLOW": 41
+  },
+  "desc_constant_columns": [
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_dihydropyridine",
+    "fr_isocyan"
+  ]
+}

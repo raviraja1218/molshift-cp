@@ -1,0 +1,55 @@
+{
+  "endpoint_id": "ppbr_az",
+  "n_rows": 1614,
+  "source_parquet": "artifacts/processed/v2/ppbr_az.parquet",
+  "source_sha256": "f929a61ec5ffc8bf8e4bb975ca71bd6ea313b773aa388418235dc85d6843bc19",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    1614,
+    256
+  ],
+  "ecfp4_density": 0.02529,
+  "ecfp6_shape": [
+    1614,
+    256
+  ],
+  "ecfp6_density": 0.03441,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 0,
+  "desc_nan_rdkit_columns": {},
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 0,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 12,
+  "desc_null_columns": {},
+  "desc_constant_columns": [
+    "NumRadicalElectrons",
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_aldehyde",
+    "fr_azide",
+    "fr_azo",
+    "fr_diazo",
+    "fr_dihydropyridine",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_nitroso",
+    "fr_thiocyan"
+  ]
+}

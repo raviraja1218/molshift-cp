@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+ld50_zhu,1_raw_records,filter,7385,7385,0,0,TDC export
+ld50_zhu,2_rdkit_parse,filter,7385,7385,0,0,SMILES -> mol
+ld50_zhu,3_standardise,filter,7385,7385,0,0,csp + tautomer canonicalisation
+ld50_zhu,4_stereo_preserved,filter,7385,7385,0,0,0 lost tetrahedral stereo; 0 tautomer steps skipped
+ld50_zhu,5_inchikey_dedup,aggregate,7385,7339,0,46,"46 merged, 0 label conflicts"

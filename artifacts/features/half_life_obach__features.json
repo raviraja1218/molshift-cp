@@ -1,0 +1,51 @@
+{
+  "endpoint_id": "half_life_obach",
+  "n_rows": 664,
+  "source_parquet": "artifacts/processed/v2/half_life_obach.parquet",
+  "source_sha256": "e893b24fdc6480c0a67afd11e4b3a41ba9074d9e7f0ffc61f7822dded34b1df7",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    664,
+    256
+  ],
+  "ecfp4_density": 0.02309,
+  "ecfp6_shape": [
+    664,
+    256
+  ],
+  "ecfp6_density": 0.03107,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 0,
+  "desc_nan_rdkit_columns": {},
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 0,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 8,
+  "desc_null_columns": {},
+  "desc_constant_columns": [
+    "NumRadicalElectrons",
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_diazo",
+    "fr_dihydropyridine",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_thiocyan"
+  ]
+}

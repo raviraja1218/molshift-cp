@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+pgp_broccatelli,1_raw_records,filter,1218,1218,0,0,TDC export
+pgp_broccatelli,2_rdkit_parse,filter,1218,1218,0,0,SMILES -> mol
+pgp_broccatelli,3_standardise,filter,1218,1218,0,0,csp + tautomer canonicalisation
+pgp_broccatelli,4_stereo_preserved,filter,1218,1218,0,0,0 lost tetrahedral stereo; 10 tautomer steps skipped
+pgp_broccatelli,5_inchikey_dedup,aggregate,1218,1212,0,6,"6 merged, 0 label conflicts"

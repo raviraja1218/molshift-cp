@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+bbb_martins,1_raw_records,filter,2030,2030,0,0,TDC export
+bbb_martins,2_rdkit_parse,filter,2030,2030,0,0,SMILES -> mol
+bbb_martins,3_standardise,filter,2030,2028,2,0,csp + tautomer canonicalisation
+bbb_martins,4_stereo_preserved,filter,2028,2028,0,0,0 lost tetrahedral stereo; 7 tautomer steps skipped
+bbb_martins,5_inchikey_dedup,aggregate,2028,1947,0,81,"81 merged, 12 label conflicts"

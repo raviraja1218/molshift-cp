@@ -1,0 +1,9 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+CHEMBL234_Ki,1_raw_activity_records,filter,5508,5508,0,0,"target=CHEMBL234 assay_type=Ki, filters applied in SQL"
+CHEMBL234_Ki,2_pilot_sample,sample,4681,100,0,0,seed=0
+CHEMBL234_Ki,3_aggregate_records,aggregate,126,100,0,26,median pChEMBL per compound
+CHEMBL234_Ki,4_rdkit_parse,filter,100,100,0,0,SMILES -> mol
+CHEMBL234_Ki,5_standardise_parent_tautomer,filter,100,100,0,0,chembl_structure_pipeline + RDKit TautomerEnumerator
+CHEMBL234_Ki,6a_stereo_preserved,filter,100,100,0,0,0 molecules lost stereochemistry
+CHEMBL234_Ki,6_fragment_check,filter,100,100,0,0,0 rows still multi-fragment
+CHEMBL234_Ki,7_inchikey_dedup,aggregate,100,100,0,0,0 compounds merged by InChIKey

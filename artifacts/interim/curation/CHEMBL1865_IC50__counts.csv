@@ -1,0 +1,10 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+CHEMBL1865_IC50,1_raw_activity_records,filter,5036,5036,0,0,4321 compounds
+CHEMBL1865_IC50,1b_assay_offset_filter,filter,5036,5036,0,0,0 of 627 assays dropped: |offset| > 1.0 log with >= 5 shared compounds (whole-blood/cell-based formats and mutant constructs)
+CHEMBL1865_IC50,2_aggregate_records,aggregate,5036,4321,0,715,"median per assay, then median across assays"
+CHEMBL1865_IC50,2b_assay_span_filter,filter,4321,4263,58,0,retained assays still disagree by > 1.0 log
+CHEMBL1865_IC50,3_rdkit_parse,filter,4263,4263,0,0,SMILES -> mol
+CHEMBL1865_IC50,4_standardise,filter,4263,4263,0,0,csp + tautomer canonicalisation
+CHEMBL1865_IC50,5_stereo_preserved,filter,4263,4263,0,0,"0 lost tetrahedral stereo; 5 tautomer steps skipped to protect it; 20 lost double-bond stereo (benign, bond order changed)"
+CHEMBL1865_IC50,6_fragment_check,filter,4263,4263,0,0,0 still multi-fragment
+CHEMBL1865_IC50,7_inchikey_dedup,aggregate,4263,4261,0,2,"2 merged, 0 label conflicts"

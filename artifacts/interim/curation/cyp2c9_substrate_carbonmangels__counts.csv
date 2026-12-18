@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+cyp2c9_substrate_carbonmangels,1_raw_records,filter,669,669,0,0,TDC export
+cyp2c9_substrate_carbonmangels,2_rdkit_parse,filter,669,669,0,0,SMILES -> mol
+cyp2c9_substrate_carbonmangels,3_standardise,filter,669,669,0,0,csp + tautomer canonicalisation
+cyp2c9_substrate_carbonmangels,4_stereo_preserved,filter,669,669,0,0,0 lost tetrahedral stereo; 12 tautomer steps skipped
+cyp2c9_substrate_carbonmangels,5_inchikey_dedup,aggregate,669,666,0,3,"3 merged, 0 label conflicts"

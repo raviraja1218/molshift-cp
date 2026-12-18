@@ -1,0 +1,5 @@
+case,merged,expected,passed,key_a,key_b,why
+salt_form,True,True,True,AFWAVLNIGSUCHI-OAHLLOKOSA-N,AFWAVLNIGSUCHI-OAHLLOKOSA-N,a hydrochloride must collapse onto its parent after salt stripping
+tautomer_pair,True,True,True,UBQKCCHYAOITMY-UHFFFAOYSA-N,UBQKCCHYAOITMY-UHFFFAOYSA-N,2-hydroxypyridine and 2-pyridone are the same compound
+enantiomers,False,False,True,QNAYBMKLOCPYGJ-REOHCLBHSA-N,QNAYBMKLOCPYGJ-UWTATZPHSA-N,enantiomers have different potencies and must stay separate
+bond_stereo,False,False,True,IAQRGUVFOMOMEM-ONEGZZNKSA-N,IAQRGUVFOMOMEM-ARJAWSKDSA-N,cis and trans isomers are different compounds

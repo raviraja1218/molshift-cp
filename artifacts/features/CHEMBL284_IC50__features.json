@@ -1,0 +1,61 @@
+{
+  "endpoint_id": "CHEMBL284_IC50",
+  "n_rows": 3646,
+  "source_parquet": "artifacts/processed/v2/CHEMBL284_IC50.parquet",
+  "source_sha256": "1b57ce71d3c4b50a778d507c90120d4829a278da0ba0e9ec30aa0fa6dc2309c3",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    3646,
+    256
+  ],
+  "ecfp4_density": 0.02543,
+  "ecfp6_shape": [
+    3646,
+    256
+  ],
+  "ecfp6_density": 0.03422,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 0,
+  "desc_nan_rdkit_columns": {},
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 0,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 18,
+  "desc_null_columns": {},
+  "desc_constant_columns": [
+    "NumRadicalElectrons",
+    "NumSpiroAtoms",
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_azo",
+    "fr_barbitur",
+    "fr_benzodiazepine",
+    "fr_diazo",
+    "fr_dihydropyridine",
+    "fr_epoxide",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_lactam",
+    "fr_nitroso",
+    "fr_phos_acid",
+    "fr_phos_ester",
+    "fr_quatN",
+    "fr_thiocyan"
+  ]
+}

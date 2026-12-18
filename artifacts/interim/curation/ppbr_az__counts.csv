@@ -1,0 +1,6 @@
+endpoint_id,stage,kind,n_in,n_out,removed,collapsed,note
+ppbr_az,1_raw_records,filter,1614,1614,0,0,TDC export
+ppbr_az,2_rdkit_parse,filter,1614,1614,0,0,SMILES -> mol
+ppbr_az,3_standardise,filter,1614,1614,0,0,csp + tautomer canonicalisation
+ppbr_az,4_stereo_preserved,filter,1614,1614,0,0,0 lost tetrahedral stereo; 5 tautomer steps skipped
+ppbr_az,5_inchikey_dedup,aggregate,1614,1614,0,0,"0 merged, 0 label conflicts"

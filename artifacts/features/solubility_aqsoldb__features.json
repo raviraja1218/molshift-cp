@@ -1,0 +1,72 @@
+{
+  "endpoint_id": "solubility_aqsoldb",
+  "n_rows": 9394,
+  "source_parquet": "artifacts/processed/v2/solubility_aqsoldb.parquet",
+  "source_sha256": "33c3cb9c6985326a03fe06f5319c8e47a24a99052abe491d4e9be7c1fc9f58c0",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    9394,
+    256
+  ],
+  "ecfp4_density": 0.01288,
+  "ecfp6_shape": [
+    9394,
+    256
+  ],
+  "ecfp6_density": 0.01685,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 1326,
+  "desc_nan_rdkit_columns": {
+    "MaxPartialCharge": 88,
+    "MinPartialCharge": 87,
+    "MaxAbsPartialCharge": 88,
+    "MinAbsPartialCharge": 87,
+    "BCUT2D_MWHI": 122,
+    "BCUT2D_MWLOW": 122,
+    "BCUT2D_CHGHI": 122,
+    "BCUT2D_CHGLO": 122,
+    "BCUT2D_LOGPHI": 122,
+    "BCUT2D_LOGPLOW": 122,
+    "BCUT2D_MRHI": 122,
+    "BCUT2D_MRLOW": 122
+  },
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 12,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 3,
+  "desc_null_columns": {
+    "MaxPartialCharge": 88,
+    "MinPartialCharge": 87,
+    "MaxAbsPartialCharge": 88,
+    "MinAbsPartialCharge": 87,
+    "BCUT2D_MWHI": 122,
+    "BCUT2D_MWLOW": 122,
+    "BCUT2D_CHGHI": 122,
+    "BCUT2D_CHGLO": 122,
+    "BCUT2D_LOGPHI": 122,
+    "BCUT2D_LOGPLOW": 122,
+    "BCUT2D_MRHI": 122,
+    "BCUT2D_MRLOW": 122
+  },
+  "desc_constant_columns": [
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_dihydropyridine"
+  ]
+}

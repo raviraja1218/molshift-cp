@@ -1,0 +1,78 @@
+{
+  "endpoint_id": "lipophilicity_astrazeneca",
+  "n_rows": 4199,
+  "source_parquet": "artifacts/processed/v2/lipophilicity_astrazeneca.parquet",
+  "source_sha256": "0dcff0e774fbfe2a01cf629279a94288884d6b4e62ecf2ba1deabeb0543bbbfd",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    4199,
+    256
+  ],
+  "ecfp4_density": 0.02371,
+  "ecfp6_shape": [
+    4199,
+    256
+  ],
+  "ecfp6_density": 0.03238,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 12,
+  "desc_nan_rdkit_columns": {
+    "MaxPartialCharge": 1,
+    "MinPartialCharge": 1,
+    "MaxAbsPartialCharge": 1,
+    "MinAbsPartialCharge": 1,
+    "BCUT2D_MWHI": 1,
+    "BCUT2D_MWLOW": 1,
+    "BCUT2D_CHGHI": 1,
+    "BCUT2D_CHGLO": 1,
+    "BCUT2D_LOGPHI": 1,
+    "BCUT2D_LOGPLOW": 1,
+    "BCUT2D_MRHI": 1,
+    "BCUT2D_MRLOW": 1
+  },
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 12,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 9,
+  "desc_null_columns": {
+    "MaxPartialCharge": 1,
+    "MinPartialCharge": 1,
+    "MaxAbsPartialCharge": 1,
+    "MinAbsPartialCharge": 1,
+    "BCUT2D_MWHI": 1,
+    "BCUT2D_MWLOW": 1,
+    "BCUT2D_CHGHI": 1,
+    "BCUT2D_CHGLO": 1,
+    "BCUT2D_LOGPHI": 1,
+    "BCUT2D_LOGPLOW": 1,
+    "BCUT2D_MRHI": 1,
+    "BCUT2D_MRLOW": 1
+  },
+  "desc_constant_columns": [
+    "NumRadicalElectrons",
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_azide",
+    "fr_diazo",
+    "fr_dihydropyridine",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_thiocyan"
+  ]
+}

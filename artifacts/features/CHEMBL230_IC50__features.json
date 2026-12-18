@@ -1,0 +1,81 @@
+{
+  "endpoint_id": "CHEMBL230_IC50",
+  "n_rows": 3833,
+  "source_parquet": "artifacts/processed/v2/CHEMBL230_IC50.parquet",
+  "source_sha256": "d3ddf428801daa8fe7814555d1f6cd6a8f73fd97590628f85547d7fb5a9cb1e3",
+  "n_bits": 2048,
+  "bit_order": "np.packbits, bitorder='big'",
+  "generators": {
+    "ecfp4": {
+      "radius": 2,
+      "fpSize": 2048
+    },
+    "ecfp6": {
+      "radius": 3,
+      "fpSize": 2048
+    }
+  },
+  "includeChirality": false,
+  "ecfp4_shape": [
+    3833,
+    256
+  ],
+  "ecfp4_density": 0.02211,
+  "ecfp6_shape": [
+    3833,
+    256
+  ],
+  "ecfp6_density": 0.03016,
+  "n_descriptors": 217,
+  "n_desc_nan_rdkit_cells": 120,
+  "desc_nan_rdkit_columns": {
+    "MaxPartialCharge": 10,
+    "MinPartialCharge": 10,
+    "MaxAbsPartialCharge": 10,
+    "MinAbsPartialCharge": 10,
+    "BCUT2D_MWHI": 10,
+    "BCUT2D_MWLOW": 10,
+    "BCUT2D_CHGHI": 10,
+    "BCUT2D_CHGLO": 10,
+    "BCUT2D_LOGPHI": 10,
+    "BCUT2D_LOGPLOW": 10,
+    "BCUT2D_MRHI": 10,
+    "BCUT2D_MRLOW": 10
+  },
+  "n_desc_overflow_cells": 0,
+  "desc_overflow_columns": {},
+  "float64_columns": [
+    "Ipc"
+  ],
+  "n_desc_with_nulls": 12,
+  "n_desc_all_null": 0,
+  "n_desc_constant": 12,
+  "desc_null_columns": {
+    "MaxPartialCharge": 10,
+    "MinPartialCharge": 10,
+    "MaxAbsPartialCharge": 10,
+    "MinAbsPartialCharge": 10,
+    "BCUT2D_MWHI": 10,
+    "BCUT2D_MWLOW": 10,
+    "BCUT2D_CHGHI": 10,
+    "BCUT2D_CHGLO": 10,
+    "BCUT2D_LOGPHI": 10,
+    "BCUT2D_LOGPLOW": 10,
+    "BCUT2D_MRHI": 10,
+    "BCUT2D_MRLOW": 10
+  },
+  "desc_constant_columns": [
+    "NumRadicalElectrons",
+    "SMR_VSA8",
+    "SlogP_VSA9",
+    "fr_benzodiazepine",
+    "fr_diazo",
+    "fr_dihydropyridine",
+    "fr_isocyan",
+    "fr_isothiocyan",
+    "fr_lactam",
+    "fr_phos_acid",
+    "fr_phos_ester",
+    "fr_quatN"
+  ]
+}

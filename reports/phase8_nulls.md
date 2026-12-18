@@ -278,15 +278,30 @@ depend on the batch shape the function is called with (maximum difference
 1e-9 recovers none of the four - which is itself the clue, since the float32
 error is an order of magnitude larger than that.
 
-**It has no effect on this project's results.** Across 30 frozen endpoint-split
-pairs and 32,763 test molecules, 23 sit within 1e-6 of the threshold and
-23 within 1e-4. The float32 error can only flip a molecule within about
-2.3e-8 of it, and there are none. The 922 molecules the audit flags are flagged
-under any tolerance.
+**CORRECTION, written after the above.** The paragraph originally here claimed
+this had no effect on the project's results, on the grounds that no molecule sat
+within 2.33e-08 of the threshold. That was wrong: 2.33e-08 was the maximum error
+measured on a single row, not the function's worst case, and I asserted the
+conclusion without running the decisive test.
 
-It is recorded as a latent precision issue in `similarity.tanimoto_block`, not
-an active defect, and the injection control is what surfaced it - which is what
-a null control is for.
+Running it: across 30 frozen endpoint-split pairs and 32,763 test molecules, 922
+are flagged at or above 0.90, and **23 of those flags reverse when the same
+similarities are computed in exact integer arithmetic instead of float32**
+(23 the audit misses, 0 it raises wrongly). The error reaches about 1e-7 here,
+not 2.33e-08.
+
+So this is an active defect, small and bounded: roughly 2.5% of near-duplicate
+flags in `results/metrics/leakage_audit.csv` are wrong, in a descriptive
+statistic that no hypothesis test consumes. The continuous shift metric is
+unaffected in kind - it is never thresholded, so float32 error moves a value
+slightly rather than flipping a classification.
+
+The fix is to compute Tanimoto in float64 or exact integer arithmetic. That
+changes a frozen Phase 3 artefact, so it is recorded here and carried to Phase 9
+rather than applied silently.
+
+The injection control surfaced this, which is what a null control is for - and
+so did the discipline of checking a claim I had already committed.
 
 ### Verdict
 

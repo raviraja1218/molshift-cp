@@ -1,0 +1,6 @@
+tables compared 6
+changed []
+added []
+missing []
+figures missing []
+verdict PASS
